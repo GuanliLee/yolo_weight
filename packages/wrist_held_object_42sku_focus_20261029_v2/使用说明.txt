@@ -1,0 +1,45 @@
+腕部夹持物专项加强版 v2（2026-10-29）
+
+权重：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2_candidate.pt
+配套目录：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/
+状态：本轮候选模型未达到全部发布条件，只作对比试验；继续使用旧版正式权重。
+用途：腕部相机识别夹爪当前实际夹持的商品。重点补强纯果乐橙汁、每日C橙汁、熊猫毛巾、键盘清洁工具、夹子阅读灯、大吉毛巾、乐事原味和黄瓜味；其余已支持商品保留训练回放。
+类别：输出头保留原来的71类编号，推理启用原来的42类SKU。classes.json是完整类别表，sku42.json是启用清单，禁止重新编号为0—41。
+
+单图推理（先激活已有的PyTorch/Ultralytics环境）：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2
+python infer.py /path/to/wrist.jpg --gripper-state closed --device cpu --output /tmp/wrist_held_focus_v2
+closed只用于真实闭合夹持状态，张开时改为open。单图输出prediction.jpg和prediction.json；instantaneous是当前帧候选，单帧不会产生多帧确认的stable识别。
+如果运行环境已获分配CUDA GPU，可将--device cpu改成--device 0。
+
+视频和实际夹爪状态：
+python held_runtime.py --video /path/to/wrist.mp4 --states /path/to/states.jsonl --weights ../wrist_held_object_42sku_focus_20261029_v2_candidate.pt --device cpu --output /tmp/wrist_held_focus_v2.jsonl
+states.jsonl每行示例：{"timestamp":1.2,"gripper_closed":true}
+timestamp为相对视频起点的秒数，必须与视频同步且严格递增；状态超过1秒未更新时视作失效。左右腕部分别创建识别器实例。实时接入可使用held_runtime.py的HeldObjectRecognizer.infer(frame,timestamp,gripper_closed)。
+
+训练记录：以旧版wrist71_held42_native_v1.pt为起点，固定原有特征、检测框分支、BN统计和其他类别行，只更新8类重点SKU的末层分类参数12轮；AdamW，lr0=0.0005，imgsz=640，batch=16，FP32，原始数据路径/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/dataset_v2/data_balanced.yaml。
+训练独立图片1611张，验证106张，新增日期保留测试3张；每轮重采样1970条不代表新增1970张。训练脚本、实际args.yaml和训练曲线数据均在本目录。
+训练、数据和完整评估保存在10.102：/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/。
+训练脚本为10.102复现实验来源，包含该机绝对路径；10.101配套目录用于推理。
+最终导出恢复所有非重点类别参数与旧版逐项一致；重点类别与其他类别仍会竞争输出，因此仍以实际回归结果为准。此前两种训练/融合方案发现退步，最终保留集复测属于回归检查，不是全新独立测试。最终对应train_guarded.py和evaluate_guarded.py。
+
+离线比较（固定conf=0.25、NMS IoU=0.45、imgsz=640、rect=False、end2end=False，同一去重与夹爪区域选择；正确要求类别正确且可见框IoU≥0.50）：
+  验证集有效夹持目标：旧版74/91 → 新版84/91。
+  错类别数：13 → 6。
+  空夹爪误报：10/15 → 10/15。
+  原有验证目标正确数：37 → 37。
+  保留回归目标：29/32 → 27/32。
+重点类别验证结果：
+  纯果乐橙汁（ID 2）：12/12 → 12/12
+  每日C橙汁（ID 10）：3/4 → 4/4
+  熊猫毛巾（ID 39）：0/4 → 4/4
+  键盘清洁工具（ID 40）：6/8 → 6/8
+  夹子阅读灯（ID 41）：8/8 → 8/8
+  大吉毛巾（ID 44）：3/3 → 3/3
+  乐事原味（ID 48）：0/4 → 4/4
+  乐事黄瓜味（ID 49）：11/12 → 12/12
+上述数字来自有限录像中的模型辅助标注和抽查，不是完整人工金标准；同录像帧有关联，个别类别样本少，不能当作现场成功率。未执行真实机器人在线测试。检查点和融合比例由验证集选择。
+
+原版仍保留：wrist_held_object_42sku_20261029_best.pt。
+通用版仍保留：wrist_general_42sku_20261028_best.pt（用于腕部画面可见商品检测）。
+此配套文件夹与新权重位于同一父目录，infer.py默认直接引用本次新权重。

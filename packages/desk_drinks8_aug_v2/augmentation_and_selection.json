@@ -1,0 +1,59 @@
+{
+  "photometric": {
+    "brightness_contrast": {
+      "p": 0.4,
+      "contrast": [
+        0.85,
+        1.15
+      ],
+      "brightness_pixels": [
+        -12,
+        12
+      ]
+    },
+    "gamma": {
+      "p": 0.25,
+      "range": [
+        0.85,
+        1.15
+      ]
+    },
+    "gaussian_blur": {
+      "p": 0.1,
+      "kernel": 3,
+      "sigma": [
+        0.3,
+        0.8
+      ]
+    },
+    "sensor_noise": {
+      "p": 0.15,
+      "sigma_pixels": [
+        1.0,
+        4.0
+      ]
+    },
+    "jpeg": {
+      "p": 0.15,
+      "quality": [
+        75,
+        95
+      ]
+    }
+  },
+  "geometry": {
+    "degrees": 7.0,
+    "translate": 0.12,
+    "scale": 0.25,
+    "shear": 1.0,
+    "perspective": 0.0001
+  },
+  "hsv": {
+    "h": 0.004,
+    "s": 0.18,
+    "v": 0.2
+  },
+  "multi_scale": 0.1,
+  "note": "All augmentation applied online only to training images. Geometry uses Ultralytics synchronized polygon transforms; camera appearance changes image pixels only. No grayscale/hue destruction, flips, mosaic, mixup or synthetic occlusion.",
+  "selection": "Validation32 only. Rank checkpoints by the worse minimum per-class recall over rect=True and rect=False, then worse macroF1, then pooled10th-percentile correct-match confidence, then mean maskIoU. Conf=.25/NMS=.60/maskIoU>=.50. Select deployment padding using validation only, before test."
+}

@@ -1,0 +1,247 @@
+{
+  "removed": [
+    {
+      "frame": "h104_aaded232836b4011906c3fa44bad932e_200",
+      "prediction": {
+        "class_id": 14,
+        "confidence": 0.9509842991828918,
+        "bbox": [
+          2.0685665607452393,
+          0.0,
+          287.87310791015625,
+          287.3589172363281
+        ],
+        "view": "0_0",
+        "proposed_id": 14,
+        "old_probability": 0.9891291856765747,
+        "new_probability": 0.9891048073768616,
+        "YOLO_class_id": 10,
+        "YOLO_confidence": 0.5580955147743225,
+        "decision": "guarded_overlap_recovery",
+        "crop_consensus_votes": 9
+      },
+      "reason": "supplementary box is too wide or clipped at full-image border"
+    },
+    {
+      "frame": "h104_ed96fca0863a4fdf8444c39e4ea37760_328",
+      "prediction": {
+        "class_id": 14,
+        "confidence": 0.9765570163726807,
+        "bbox": [
+          394.47059631347656,
+          0.0,
+          640.0,
+          273.7663269042969
+        ],
+        "view": "330_0",
+        "proposed_id": 14,
+        "old_probability": 0.9880362749099731,
+        "new_probability": 0.9882640838623047,
+        "YOLO_class_id": 14,
+        "YOLO_confidence": 0.1418159306049347,
+        "decision": "guarded_overlap_recovery",
+        "crop_consensus_votes": 9
+      },
+      "reason": "supplementary box is too wide or clipped at full-image border"
+    },
+    {
+      "frame": "h104_f688ce7f6861496eb206fa53b259c87d_18",
+      "prediction": {
+        "class_id": 11,
+        "confidence": 0.9845251441001892,
+        "bbox": [
+          384.4112243652344,
+          239.7088165283203,
+          404.5850067138672,
+          262.9156188964844
+        ],
+        "view": "165_0",
+        "proposed_id": 11,
+        "old_probability": 0.977685272693634,
+        "new_probability": 0.9724403619766235,
+        "YOLO_class_id": 7,
+        "YOLO_confidence": 0.2476017028093338,
+        "decision": "guarded_overlap_recovery",
+        "crop_consensus_votes": 9
+      },
+      "reason": "supplementary box is too wide or clipped at full-image border"
+    },
+    {
+      "frame": "h104_e198c966f01640a0874c19fcd4441b2b_37",
+      "prediction": {
+        "class_id": 28,
+        "confidence": 0.9750411510467529,
+        "bbox": [
+          464.6518096923828,
+          281.1962432861328,
+          498.270751953125,
+          328.4766540527344
+        ],
+        "view": "330_170",
+        "proposed_id": 28,
+        "old_probability": 0.986807644367218,
+        "new_probability": 0.9893442988395691,
+        "YOLO_class_id": 65,
+        "YOLO_confidence": 0.051369644701480865,
+        "decision": "guarded_overlap_recovery",
+        "crop_consensus_votes": 9
+      },
+      "reason": "supplementary box is too wide or clipped at full-image border"
+    },
+    {
+      "frame": "h104_e5905613aabf4f1b8d1d93f8cc3aa801_179",
+      "prediction": {
+        "class_id": 64,
+        "confidence": 0.9486746191978455,
+        "bbox": [
+          228.73537063598633,
+          305.3275604248047,
+          259.6954574584961,
+          348.06866455078125
+        ],
+        "view": "165_170",
+        "proposed_id": 64,
+        "old_probability": 0.9167436957359314,
+        "new_probability": 0.9172422885894775,
+        "YOLO_class_id": 64,
+        "YOLO_confidence": 0.1967487335205078,
+        "decision": "guarded_overlap_recovery",
+        "crop_consensus_votes": 9
+      },
+      "reason": "supplementary box is too wide or clipped at full-image border"
+    },
+    {
+      "frame": "h104_0feb76beedf04aeab98c74959afd6d95_226",
+      "prediction": {
+        "class_id": 101,
+        "confidence": 0.9906893968582153,
+        "bbox": [
+          339.42515563964844,
+          334.0143127441406,
+          375.40789794921875,
+          356.08099365234375
+        ],
+        "view": "165_170",
+        "proposed_id": 101,
+        "old_probability": 0.9797059893608093,
+        "new_probability": 0.9799789190292358,
+        "YOLO_class_id": 101,
+        "YOLO_confidence": 0.060591381043195724,
+        "decision": "guarded_overlap_recovery",
+        "crop_consensus_votes": 9
+      },
+      "reason": "supplementary box is too wide or clipped at full-image border"
+    },
+    {
+      "frame": "h104_recent_31a0ab7582af41d182ba86b399ed4bb9_531",
+      "prediction": {
+        "class_id": 11,
+        "confidence": 0.941070556640625,
+        "bbox": [
+          294.04522705078125,
+          201.07447814941406,
+          336.78868103027344,
+          241.69638061523438
+        ],
+        "view": "165_0",
+        "proposed_id": 11,
+        "old_probability": 0.965530276298523,
+        "new_probability": 0.9560046195983887,
+        "YOLO_class_id": 79,
+        "YOLO_confidence": 0.11369764804840088,
+        "decision": "guarded_overlap_recovery",
+        "crop_consensus_votes": 9
+      },
+      "reason": "supplementary box is too wide or clipped at full-image border"
+    },
+    {
+      "frame": "h104_recent_eb578170364947c79abfe04588f43dcc_1321",
+      "prediction": {
+        "class_id": 15,
+        "confidence": 0.9496147632598877,
+        "bbox": [
+          487.2235107421875,
+          382.87957763671875,
+          504.52532958984375,
+          401.68190002441406
+        ],
+        "view": "330_170",
+        "proposed_id": 15,
+        "old_probability": 0.9796437621116638,
+        "new_probability": 0.973134458065033,
+        "YOLO_class_id": 15,
+        "YOLO_confidence": 0.06822406500577927,
+        "decision": "guarded_overlap_recovery",
+        "crop_consensus_votes": 9
+      },
+      "reason": "supplementary box is too wide or clipped at full-image border"
+    },
+    {
+      "frame": "h104_recent_b48e0627bd024951976eb0ad10e012cc_776",
+      "prediction": {
+        "class_id": 15,
+        "confidence": 0.9386505484580994,
+        "bbox": [
+          537.38818359375,
+          332.0232696533203,
+          555.9771728515625,
+          354.1153106689453
+        ],
+        "view": "330_170",
+        "proposed_id": 15,
+        "old_probability": 0.9742343425750732,
+        "new_probability": 0.9662183523178101,
+        "YOLO_class_id": 15,
+        "YOLO_confidence": 0.19860140979290009,
+        "decision": "guarded_overlap_recovery",
+        "crop_consensus_votes": 9
+      },
+      "reason": "supplementary box is too wide or clipped at full-image border"
+    },
+    {
+      "frame": "h104_recent_750f5737344c4d338ffb329b6a906e35_586",
+      "prediction": {
+        "class_id": 50,
+        "confidence": 0.9376622438430786,
+        "bbox": [
+          0.0,
+          0.0485636368393898,
+          215.56768798828125,
+          277.9542541503906
+        ],
+        "view": "0_0",
+        "proposed_id": 50,
+        "old_probability": 0.9377108812332153,
+        "new_probability": 0.9470568299293518,
+        "YOLO_class_id": 61,
+        "YOLO_confidence": 0.06634043157100677,
+        "decision": "guarded_overlap_recovery",
+        "crop_consensus_votes": 9
+      },
+      "reason": "supplementary box is too wide or clipped at full-image border"
+    },
+    {
+      "frame": "sim_random24_head_015",
+      "prediction": {
+        "class_id": 14,
+        "confidence": 0.9791157245635986,
+        "bbox": [
+          614.9816284179688,
+          50.46240997314453,
+          640.0,
+          121.51284790039062
+        ],
+        "view": "330_0",
+        "proposed_id": 14,
+        "old_probability": 0.9958189129829407,
+        "new_probability": 0.9958699345588684,
+        "YOLO_class_id": 53,
+        "YOLO_confidence": 0.08510324358940125,
+        "decision": "guarded_overlap_recovery",
+        "crop_consensus_votes": 9
+      },
+      "reason": "supplementary box is too wide or clipped at full-image border"
+    }
+  ],
+  "rule": "Supplementary box height >= 1.5*width and full-image border margin >=3px; baseline goods untouched; not a general solution for non-elongated objects."
+}

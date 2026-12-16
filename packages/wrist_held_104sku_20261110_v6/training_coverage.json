@@ -1,0 +1,730 @@
+{
+  "0": {
+    "name": "Fanta Grape",
+    "train_images": 67,
+    "train_sources": 22,
+    "dev_images": 22,
+    "dev_sources": 7
+  },
+  "1": {
+    "name": "If Coconut",
+    "train_images": 17,
+    "train_sources": 6,
+    "dev_images": 3,
+    "dev_sources": 3
+  },
+  "2": {
+    "name": "Tropicana",
+    "train_images": 184,
+    "train_sources": 41,
+    "dev_images": 27,
+    "dev_sources": 10
+  },
+  "3": {
+    "name": "Daily C Grape Juice",
+    "train_images": 87,
+    "train_sources": 26,
+    "dev_images": 15,
+    "dev_sources": 5
+  },
+  "4": {
+    "name": "AD Calcium Milk",
+    "train_images": 50,
+    "train_sources": 18,
+    "dev_images": 6,
+    "dev_sources": 3
+  },
+  "5": {
+    "name": "Aojiru",
+    "train_images": 19,
+    "train_sources": 4,
+    "dev_images": 1,
+    "dev_sources": 1
+  },
+  "6": {
+    "name": "Pepsi Real Sugar",
+    "train_images": 63,
+    "train_sources": 23,
+    "dev_images": 15,
+    "dev_sources": 5
+  },
+  "7": {
+    "name": "Wanglaoji",
+    "train_images": 25,
+    "train_sources": 8,
+    "dev_images": 6,
+    "dev_sources": 2
+  },
+  "8": {
+    "name": "Yili Peach Yogurt",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 16,
+    "dev_sources": 5
+  },
+  "9": {
+    "name": "Vita Coconut",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "10": {
+    "name": "Daily C Orange Juice",
+    "train_images": 243,
+    "train_sources": 42,
+    "dev_images": 28,
+    "dev_sources": 11
+  },
+  "11": {
+    "name": "HK Orange Fanta",
+    "train_images": 30,
+    "train_sources": 9,
+    "dev_images": 6,
+    "dev_sources": 2
+  },
+  "12": {
+    "name": "Robuk Velvet Latte",
+    "train_images": 12,
+    "train_sources": 4,
+    "dev_images": 7,
+    "dev_sources": 3
+  },
+  "13": {
+    "name": "NEVER Coconut Latte",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "14": {
+    "name": "Nongfu Spring",
+    "train_images": 42,
+    "train_sources": 14,
+    "dev_images": 9,
+    "dev_sources": 3
+  },
+  "15": {
+    "name": "Sprite",
+    "train_images": 65,
+    "train_sources": 22,
+    "dev_images": 12,
+    "dev_sources": 5
+  },
+  "16": {
+    "name": "Dahongpao Milk Tea",
+    "train_images": 41,
+    "train_sources": 7,
+    "dev_images": 2,
+    "dev_sources": 2
+  },
+  "17": {
+    "name": "Coca-Cola",
+    "train_images": 143,
+    "train_sources": 48,
+    "dev_images": 25,
+    "dev_sources": 8
+  },
+  "18": {
+    "name": "Ginger Ale",
+    "train_images": 47,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "19": {
+    "name": "Pepsi",
+    "train_images": 32,
+    "train_sources": 12,
+    "dev_images": 9,
+    "dev_sources": 3
+  },
+  "20": {
+    "name": "Yili Strawberry Yogurt",
+    "train_images": 41,
+    "train_sources": 14,
+    "dev_images": 9,
+    "dev_sources": 3
+  },
+  "21": {
+    "name": "Fanta Strawberry",
+    "train_images": 28,
+    "train_sources": 10,
+    "dev_images": 5,
+    "dev_sources": 3
+  },
+  "22": {
+    "name": "Bottled Coca-Cola",
+    "train_images": 29,
+    "train_sources": 11,
+    "dev_images": 12,
+    "dev_sources": 6
+  },
+  "23": {
+    "name": "Schweppes C",
+    "train_images": 17,
+    "train_sources": 3,
+    "dev_images": 0,
+    "dev_sources": 0
+  },
+  "24": {
+    "name": "MM Yellow",
+    "train_images": 78,
+    "train_sources": 25,
+    "dev_images": 22,
+    "dev_sources": 8
+  },
+  "25": {
+    "name": "Warheads Watermelon",
+    "train_images": 47,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "26": {
+    "name": "Warheads Blue Raspberry",
+    "train_images": 81,
+    "train_sources": 26,
+    "dev_images": 21,
+    "dev_sources": 7
+  },
+  "27": {
+    "name": "Warheads Mixed",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "28": {
+    "name": "Mirinda Orange",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "29": {
+    "name": "Mirinda Apple",
+    "train_images": 80,
+    "train_sources": 27,
+    "dev_images": 28,
+    "dev_sources": 9
+  },
+  "30": {
+    "name": "MM Red",
+    "train_images": 58,
+    "train_sources": 18,
+    "dev_images": 15,
+    "dev_sources": 7
+  },
+  "31": {
+    "name": "Frozen Pear",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "32": {
+    "name": "Fanta Mixed Berry",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "33": {
+    "name": "Arizona Lemon Tea",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "34": {
+    "name": "Wangzai Milk",
+    "train_images": 64,
+    "train_sources": 22,
+    "dev_images": 18,
+    "dev_sources": 6
+  },
+  "35": {
+    "name": "WeatherClock",
+    "train_images": 64,
+    "train_sources": 18,
+    "dev_images": 2,
+    "dev_sources": 1
+  },
+  "36": {
+    "name": "Sprite Cherry Lime",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "37": {
+    "name": "Arizona Fruit Punch",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "38": {
+    "name": "Fanta Pineapple",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "39": {
+    "name": "PandaTowel",
+    "train_images": 53,
+    "train_sources": 14,
+    "dev_images": 7,
+    "dev_sources": 3
+  },
+  "40": {
+    "name": "KeyCleanTool",
+    "train_images": 254,
+    "train_sources": 55,
+    "dev_images": 32,
+    "dev_sources": 12
+  },
+  "41": {
+    "name": "ClipLight",
+    "train_images": 364,
+    "train_sources": 59,
+    "dev_images": 38,
+    "dev_sources": 14
+  },
+  "42": {
+    "name": "DeskMetalStand",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "43": {
+    "name": "RoseSachet",
+    "train_images": 42,
+    "train_sources": 12,
+    "dev_images": 2,
+    "dev_sources": 1
+  },
+  "44": {
+    "name": "LuckyTowel",
+    "train_images": 65,
+    "train_sources": 12,
+    "dev_images": 3,
+    "dev_sources": 1
+  },
+  "45": {
+    "name": "LeafSpoon",
+    "train_images": 14,
+    "train_sources": 4,
+    "dev_images": 1,
+    "dev_sources": 1
+  },
+  "46": {
+    "name": "HandFan",
+    "train_images": 132,
+    "train_sources": 40,
+    "dev_images": 26,
+    "dev_sources": 9
+  },
+  "47": {
+    "name": "FoldCup",
+    "train_images": 62,
+    "train_sources": 15,
+    "dev_images": 2,
+    "dev_sources": 1
+  },
+  "48": {
+    "name": "Lays Original",
+    "train_images": 190,
+    "train_sources": 42,
+    "dev_images": 18,
+    "dev_sources": 7
+  },
+  "49": {
+    "name": "Lays Cucumber",
+    "train_images": 187,
+    "train_sources": 45,
+    "dev_images": 26,
+    "dev_sources": 9
+  },
+  "50": {
+    "name": "Lays Barbecue",
+    "train_images": 92,
+    "train_sources": 31,
+    "dev_images": 23,
+    "dev_sources": 8
+  },
+  "51": {
+    "name": "Danisa Cookies",
+    "train_images": 45,
+    "train_sources": 15,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "52": {
+    "name": "Pocky Chocolate",
+    "train_images": 108,
+    "train_sources": 35,
+    "dev_images": 27,
+    "dev_sources": 9
+  },
+  "53": {
+    "name": "RITZ Crackers",
+    "train_images": 64,
+    "train_sources": 22,
+    "dev_images": 18,
+    "dev_sources": 6
+  },
+  "54": {
+    "name": "Fruit Roll-ups",
+    "train_images": 83,
+    "train_sources": 32,
+    "dev_images": 16,
+    "dev_sources": 6
+  },
+  "55": {
+    "name": "LOT100 Mango",
+    "train_images": 88,
+    "train_sources": 30,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "56": {
+    "name": "LOT100 Mixed Fruit",
+    "train_images": 121,
+    "train_sources": 43,
+    "dev_images": 38,
+    "dev_sources": 15
+  },
+  "57": {
+    "name": "LOT100 Grape",
+    "train_images": 84,
+    "train_sources": 26,
+    "dev_images": 15,
+    "dev_sources": 7
+  },
+  "58": {
+    "name": "Panda Toy",
+    "train_images": 26,
+    "train_sources": 7,
+    "dev_images": 3,
+    "dev_sources": 3
+  },
+  "59": {
+    "name": "Itoen Oolong",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 22,
+    "dev_sources": 9
+  },
+  "60": {
+    "name": "Cestbon",
+    "train_images": 26,
+    "train_sources": 9,
+    "dev_images": 7,
+    "dev_sources": 3
+  },
+  "61": {
+    "name": "Minute Maid Peach",
+    "train_images": 25,
+    "train_sources": 8,
+    "dev_images": 22,
+    "dev_sources": 8
+  },
+  "62": {
+    "name": "Miranda Peach",
+    "train_images": 53,
+    "train_sources": 22,
+    "dev_images": 9,
+    "dev_sources": 4
+  },
+  "63": {
+    "name": "Ganten",
+    "train_images": 19,
+    "train_sources": 7,
+    "dev_images": 9,
+    "dev_sources": 5
+  },
+  "64": {
+    "name": "Huayang Soda",
+    "train_images": 44,
+    "train_sources": 13,
+    "dev_images": 14,
+    "dev_sources": 6
+  },
+  "65": {
+    "name": "Yineng Juice",
+    "train_images": 54,
+    "train_sources": 18,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "66": {
+    "name": "Arizona Green Tea",
+    "train_images": 13,
+    "train_sources": 3,
+    "dev_images": 0,
+    "dev_sources": 0
+  },
+  "67": {
+    "name": "Arizona Arnold",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "68": {
+    "name": "Arizona Mango",
+    "train_images": 92,
+    "train_sources": 34,
+    "dev_images": 32,
+    "dev_sources": 11
+  },
+  "69": {
+    "name": "Arizona Watermelon",
+    "train_images": 82,
+    "train_sources": 28,
+    "dev_images": 25,
+    "dev_sources": 8
+  },
+  "70": {
+    "name": "Arizona Raspberry Tea",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "71": {
+    "name": "Dr Pepper Soda",
+    "train_images": 45,
+    "train_sources": 15,
+    "dev_images": 6,
+    "dev_sources": 2
+  },
+  "72": {
+    "name": "Dr Pepper Zero Sugar",
+    "train_images": 36,
+    "train_sources": 12,
+    "dev_images": 6,
+    "dev_sources": 2
+  },
+  "73": {
+    "name": "Liquid Death Peach",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "74": {
+    "name": "Liquid Death Sweet Tea",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "75": {
+    "name": "Liquid Death Blueberry",
+    "train_images": 72,
+    "train_sources": 24,
+    "dev_images": 17,
+    "dev_sources": 6
+  },
+  "76": {
+    "name": "Bubbly Raspberry",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "77": {
+    "name": "Celsius Orange",
+    "train_images": 42,
+    "train_sources": 14,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "78": {
+    "name": "Diet Coke",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "79": {
+    "name": "Izze Orange",
+    "train_images": 66,
+    "train_sources": 22,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "80": {
+    "name": "Izze Blackberry",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "81": {
+    "name": "Izze Apple",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "82": {
+    "name": "Izze Grapefruit",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "83": {
+    "name": "Red Bull",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "84": {
+    "name": "Spindrift Lemon",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "85": {
+    "name": "Minute Maid Lemonade",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "86": {
+    "name": "Starry Soda",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "87": {
+    "name": "Coca-Cola Cherry",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "88": {
+    "name": "Strawberry Ginger Ale",
+    "train_images": 20,
+    "train_sources": 9,
+    "dev_images": 4,
+    "dev_sources": 2
+  },
+  "89": {
+    "name": "Monster Black",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 9,
+    "dev_sources": 3
+  },
+  "90": {
+    "name": "Monster White",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "91": {
+    "name": "Monster Violet",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "92": {
+    "name": "Monster Red",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "93": {
+    "name": "Monster Blue",
+    "train_images": 72,
+    "train_sources": 24,
+    "dev_images": 15,
+    "dev_sources": 5
+  },
+  "94": {
+    "name": "Monster Green",
+    "train_images": 75,
+    "train_sources": 25,
+    "dev_images": 17,
+    "dev_sources": 6
+  },
+  "95": {
+    "name": "Vita Extra Coconut",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 9,
+    "dev_sources": 3
+  },
+  "96": {
+    "name": "Premier Protein",
+    "train_images": 48,
+    "train_sources": 16,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "97": {
+    "name": "Tropicana Apple",
+    "train_images": 109,
+    "train_sources": 37,
+    "dev_images": 23,
+    "dev_sources": 8
+  },
+  "98": {
+    "name": "Tropicana Pineapple",
+    "train_images": 64,
+    "train_sources": 23,
+    "dev_images": 12,
+    "dev_sources": 5
+  },
+  "99": {
+    "name": "Lux Soap",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "100": {
+    "name": "Safeguard Soap",
+    "train_images": 60,
+    "train_sources": 20,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "101": {
+    "name": "Dettol Soap",
+    "train_images": 66,
+    "train_sources": 22,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "102": {
+    "name": "Trash Bags",
+    "train_images": 56,
+    "train_sources": 19,
+    "dev_images": 12,
+    "dev_sources": 4
+  },
+  "103": {
+    "name": "MG Pen Set",
+    "train_images": 57,
+    "train_sources": 19,
+    "dev_images": 9,
+    "dev_sources": 3
+  }
+}

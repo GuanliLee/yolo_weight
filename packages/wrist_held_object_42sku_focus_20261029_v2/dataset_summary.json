@@ -1,0 +1,98 @@
+{
+  "unique_images": 1720,
+  "split_counts": {
+    "train": 1611,
+    "val": 106,
+    "test_new": 3
+  },
+  "new_labeled_images": 963,
+  "new_split_counts": {
+    "train": 896,
+    "val": 64,
+    "test_new": 3
+  },
+  "new_annotation_methods": {
+    "independent_vision_empty_spotchecked_batch": 73,
+    "independent_vision_anchor_spotchecked_batch": 296,
+    "strict_same_grasp_optical_flow_from_model_assisted_anchor": 594
+  },
+  "per_focus_class": [
+    {
+      "class_id": 2,
+      "name": "Tropicana",
+      "old_train_images": 9,
+      "added_train_images": 98,
+      "total_train_images": 107,
+      "new_train_source_groups": 12
+    },
+    {
+      "class_id": 10,
+      "name": "Daily C Orange Juice",
+      "old_train_images": 29,
+      "added_train_images": 153,
+      "total_train_images": 182,
+      "new_train_source_groups": 16
+    },
+    {
+      "class_id": 39,
+      "name": "PandaTowel",
+      "old_train_images": 4,
+      "added_train_images": 36,
+      "total_train_images": 40,
+      "new_train_source_groups": 9
+    },
+    {
+      "class_id": 40,
+      "name": "KeyCleanTool",
+      "old_train_images": 26,
+      "added_train_images": 114,
+      "total_train_images": 140,
+      "new_train_source_groups": 13
+    },
+    {
+      "class_id": 41,
+      "name": "ClipLight",
+      "old_train_images": 51,
+      "added_train_images": 197,
+      "total_train_images": 248,
+      "new_train_source_groups": 17
+    },
+    {
+      "class_id": 44,
+      "name": "LuckyTowel",
+      "old_train_images": 3,
+      "added_train_images": 55,
+      "total_train_images": 58,
+      "new_train_source_groups": 9
+    },
+    {
+      "class_id": 48,
+      "name": "Lays Original",
+      "old_train_images": 12,
+      "added_train_images": 99,
+      "total_train_images": 111,
+      "new_train_source_groups": 12
+    },
+    {
+      "class_id": 49,
+      "name": "Lays Cucumber",
+      "old_train_images": 16,
+      "added_train_images": 86,
+      "total_train_images": 102,
+      "new_train_source_groups": 14
+    }
+  ],
+  "training_entries_per_epoch": 1970,
+  "sampling_note": "Repeat focus classes to minimum 120 entries and other classes to minimum 18; repeated entries are not new images.",
+  "source_group_leaks": 0,
+  "original_holdout_used_in_training": false,
+  "new_date_data_role": "test_new only; never training or checkpoint selection",
+  "labels_are_model_assisted_with_visual_review": true,
+  "training_started": true,
+  "visual_review_complete": true,
+  "unique_anchor_frames_visually_reviewed": 107,
+  "propagated_frames_visually_reviewed": 21,
+  "positive_video_precontact_candidates_excluded": 238,
+  "training_completed": true,
+  "training_epochs": 12
+}

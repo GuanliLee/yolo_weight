@@ -1,0 +1,445 @@
+{
+  "phase": "early",
+  "state": "completed",
+  "epochs_completed": 8,
+  "source": "/home/liguanli/wrist104_20261109/head104_focus_20261122/runs/focus_deep/weights/last.pt",
+  "dataset": {
+    "train_images": 2511,
+    "train_full_frames": 2375,
+    "new_accepted_frames": 67,
+    "new_source_episodes": 45,
+    "new_source_scenes": 19,
+    "native_sampled_train_entries": 2678,
+    "existing_reference_crops": 104,
+    "existing_background_patches": 32,
+    "classes": 104,
+    "validation_original_images": 129,
+    "validation_GT_objects": 1169,
+    "validation_unchanged": true,
+    "validation_list_sha256": "675ed88c56ddb1ca470a99b542719d48481b97c631640261274b662fe0690d22",
+    "per_class": {
+      "0": {
+        "train_objects": 271,
+        "new_images": 0
+      },
+      "1": {
+        "train_objects": 195,
+        "new_images": 0
+      },
+      "2": {
+        "train_objects": 193,
+        "new_images": 0
+      },
+      "3": {
+        "train_objects": 207,
+        "new_images": 0
+      },
+      "4": {
+        "train_objects": 230,
+        "new_images": 0
+      },
+      "5": {
+        "train_objects": 233,
+        "new_images": 0
+      },
+      "6": {
+        "train_objects": 160,
+        "new_images": 0
+      },
+      "7": {
+        "train_objects": 220,
+        "new_images": 0
+      },
+      "8": {
+        "train_objects": 50,
+        "new_images": 0
+      },
+      "9": {
+        "train_objects": 185,
+        "new_images": 0
+      },
+      "10": {
+        "train_objects": 28,
+        "new_images": 0
+      },
+      "11": {
+        "train_objects": 319,
+        "new_images": 4
+      },
+      "12": {
+        "train_objects": 149,
+        "new_images": 0
+      },
+      "13": {
+        "train_objects": 163,
+        "new_images": 0
+      },
+      "14": {
+        "train_objects": 236,
+        "new_images": 0
+      },
+      "15": {
+        "train_objects": 413,
+        "new_images": 3
+      },
+      "16": {
+        "train_objects": 182,
+        "new_images": 0
+      },
+      "17": {
+        "train_objects": 246,
+        "new_images": 0
+      },
+      "18": {
+        "train_objects": 142,
+        "new_images": 0
+      },
+      "19": {
+        "train_objects": 110,
+        "new_images": 0
+      },
+      "20": {
+        "train_objects": 36,
+        "new_images": 0
+      },
+      "21": {
+        "train_objects": 167,
+        "new_images": 0
+      },
+      "22": {
+        "train_objects": 174,
+        "new_images": 0
+      },
+      "23": {
+        "train_objects": 154,
+        "new_images": 0
+      },
+      "24": {
+        "train_objects": 364,
+        "new_images": 18
+      },
+      "25": {
+        "train_objects": 225,
+        "new_images": 0
+      },
+      "26": {
+        "train_objects": 244,
+        "new_images": 0
+      },
+      "27": {
+        "train_objects": 179,
+        "new_images": 0
+      },
+      "28": {
+        "train_objects": 198,
+        "new_images": 3
+      },
+      "29": {
+        "train_objects": 226,
+        "new_images": 5
+      },
+      "30": {
+        "train_objects": 338,
+        "new_images": 17
+      },
+      "31": {
+        "train_objects": 253,
+        "new_images": 11
+      },
+      "32": {
+        "train_objects": 292,
+        "new_images": 4
+      },
+      "33": {
+        "train_objects": 186,
+        "new_images": 1
+      },
+      "34": {
+        "train_objects": 171,
+        "new_images": 6
+      },
+      "35": {
+        "train_objects": 84,
+        "new_images": 2
+      },
+      "36": {
+        "train_objects": 181,
+        "new_images": 6
+      },
+      "37": {
+        "train_objects": 173,
+        "new_images": 13
+      },
+      "38": {
+        "train_objects": 273,
+        "new_images": 11
+      },
+      "39": {
+        "train_objects": 34,
+        "new_images": 0
+      },
+      "40": {
+        "train_objects": 155,
+        "new_images": 0
+      },
+      "41": {
+        "train_objects": 89,
+        "new_images": 0
+      },
+      "42": {
+        "train_objects": 6,
+        "new_images": 0
+      },
+      "43": {
+        "train_objects": 49,
+        "new_images": 0
+      },
+      "44": {
+        "train_objects": 119,
+        "new_images": 1
+      },
+      "45": {
+        "train_objects": 159,
+        "new_images": 0
+      },
+      "46": {
+        "train_objects": 344,
+        "new_images": 4
+      },
+      "47": {
+        "train_objects": 94,
+        "new_images": 0
+      },
+      "48": {
+        "train_objects": 177,
+        "new_images": 10
+      },
+      "49": {
+        "train_objects": 231,
+        "new_images": 5
+      },
+      "50": {
+        "train_objects": 304,
+        "new_images": 23
+      },
+      "51": {
+        "train_objects": 127,
+        "new_images": 0
+      },
+      "52": {
+        "train_objects": 170,
+        "new_images": 0
+      },
+      "53": {
+        "train_objects": 156,
+        "new_images": 0
+      },
+      "54": {
+        "train_objects": 195,
+        "new_images": 0
+      },
+      "55": {
+        "train_objects": 85,
+        "new_images": 0
+      },
+      "56": {
+        "train_objects": 68,
+        "new_images": 0
+      },
+      "57": {
+        "train_objects": 78,
+        "new_images": 0
+      },
+      "58": {
+        "train_objects": 510,
+        "new_images": 17
+      },
+      "59": {
+        "train_objects": 359,
+        "new_images": 8
+      },
+      "60": {
+        "train_objects": 202,
+        "new_images": 2
+      },
+      "61": {
+        "train_objects": 351,
+        "new_images": 2
+      },
+      "62": {
+        "train_objects": 307,
+        "new_images": 4
+      },
+      "63": {
+        "train_objects": 271,
+        "new_images": 2
+      },
+      "64": {
+        "train_objects": 64,
+        "new_images": 0
+      },
+      "65": {
+        "train_objects": 384,
+        "new_images": 16
+      },
+      "66": {
+        "train_objects": 312,
+        "new_images": 9
+      },
+      "67": {
+        "train_objects": 135,
+        "new_images": 2
+      },
+      "68": {
+        "train_objects": 168,
+        "new_images": 7
+      },
+      "69": {
+        "train_objects": 240,
+        "new_images": 13
+      },
+      "70": {
+        "train_objects": 69,
+        "new_images": 0
+      },
+      "71": {
+        "train_objects": 263,
+        "new_images": 0
+      },
+      "72": {
+        "train_objects": 240,
+        "new_images": 0
+      },
+      "73": {
+        "train_objects": 187,
+        "new_images": 0
+      },
+      "74": {
+        "train_objects": 204,
+        "new_images": 0
+      },
+      "75": {
+        "train_objects": 172,
+        "new_images": 0
+      },
+      "76": {
+        "train_objects": 223,
+        "new_images": 0
+      },
+      "77": {
+        "train_objects": 194,
+        "new_images": 0
+      },
+      "78": {
+        "train_objects": 229,
+        "new_images": 0
+      },
+      "79": {
+        "train_objects": 211,
+        "new_images": 0
+      },
+      "80": {
+        "train_objects": 242,
+        "new_images": 0
+      },
+      "81": {
+        "train_objects": 238,
+        "new_images": 0
+      },
+      "82": {
+        "train_objects": 120,
+        "new_images": 0
+      },
+      "83": {
+        "train_objects": 229,
+        "new_images": 0
+      },
+      "84": {
+        "train_objects": 180,
+        "new_images": 0
+      },
+      "85": {
+        "train_objects": 208,
+        "new_images": 0
+      },
+      "86": {
+        "train_objects": 242,
+        "new_images": 0
+      },
+      "87": {
+        "train_objects": 244,
+        "new_images": 3
+      },
+      "88": {
+        "train_objects": 95,
+        "new_images": 0
+      },
+      "89": {
+        "train_objects": 243,
+        "new_images": 0
+      },
+      "90": {
+        "train_objects": 352,
+        "new_images": 6
+      },
+      "91": {
+        "train_objects": 230,
+        "new_images": 0
+      },
+      "92": {
+        "train_objects": 225,
+        "new_images": 0
+      },
+      "93": {
+        "train_objects": 254,
+        "new_images": 0
+      },
+      "94": {
+        "train_objects": 221,
+        "new_images": 0
+      },
+      "95": {
+        "train_objects": 120,
+        "new_images": 21
+      },
+      "96": {
+        "train_objects": 155,
+        "new_images": 21
+      },
+      "97": {
+        "train_objects": 152,
+        "new_images": 22
+      },
+      "98": {
+        "train_objects": 182,
+        "new_images": 22
+      },
+      "99": {
+        "train_objects": 211,
+        "new_images": 0
+      },
+      "100": {
+        "train_objects": 104,
+        "new_images": 0
+      },
+      "101": {
+        "train_objects": 125,
+        "new_images": 0
+      },
+      "102": {
+        "train_objects": 198,
+        "new_images": 0
+      },
+      "103": {
+        "train_objects": 79,
+        "new_images": 0
+      }
+    },
+    "label_source": "API + independent crop checks, not human gold",
+    "replay_policy": "All104 old unique files retained, one extra pass per new image plus keyframe Sprite/Cherry contrast replay. Repeats are not new data."
+  },
+  "freeze": 19,
+  "lr": 2.5e-05,
+  "physical_GPU": 6,
+  "feature_BN_stats_frozen": true
+}

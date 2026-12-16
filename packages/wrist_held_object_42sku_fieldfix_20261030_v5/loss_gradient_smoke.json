@@ -1,0 +1,18 @@
+{
+  "head": {
+    "finite": true,
+    "trainable_tensors": 84,
+    "trainable_with_grad": 84,
+    "frozen_with_grad": 0,
+    "teacher_anchors": 33,
+    "teacher_no_grad": true
+  },
+  "neck": {
+    "finite": true,
+    "trainable_tensors": 165,
+    "trainable_with_grad": 165,
+    "frozen_with_grad": 0,
+    "teacher_anchors": 33,
+    "teacher_no_grad": true
+  }
+}

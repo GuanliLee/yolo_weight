@@ -1,0 +1,9 @@
+{
+  "imgsz": 640,
+  "conf": 0.25,
+  "iou": 0.45,
+  "max_det": 100,
+  "rect": false,
+  "end2end": false,
+  "agnostic_nms": false
+}

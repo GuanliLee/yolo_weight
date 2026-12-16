@@ -1,0 +1,39 @@
+{
+  "kind": "four_class_specialists",
+  "selected_tag": "rows_epoch04_recovery3",
+  "label_version": "v2_reviewed",
+  "online_API_required": false,
+  "main": {
+    "detector_weight": "yolo26m_head_104sku_20261122_focus4_row_best.pt",
+    "classifier_weight": "head104_sku_20261122_recall91_candidate.pth",
+    "quality_weight": "head104_box_quality_20261122_best.pth",
+    "policy": {
+      "switch_probability": 0.7,
+      "switch_margin": 0.2,
+      "detector_floor": 0.03,
+      "recovery_probability": 0.95,
+      "nms_iou": 0.7,
+      "containment": 0.9,
+      "reject_background": true
+    },
+    "quality_min": 0.35
+  },
+  "specialist_config": {
+    "confirmation_probability": 0.7,
+    "quality_min": 0.65,
+    "replace_all_focus": false,
+    "prefer_specialist": false,
+    "min_aspect": 1.0,
+    "allowed_predicted_classes": [
+      5,
+      47,
+      58
+    ]
+  },
+  "specialist_predicted_classes": [
+    5,
+    47,
+    58
+  ],
+  "confirmation_classifier_weight": "head104_focus4_20261122_confirmation.pth"
+}

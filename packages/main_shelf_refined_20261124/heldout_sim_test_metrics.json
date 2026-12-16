@@ -1,0 +1,197 @@
+{
+  "frames": 15,
+  "known_objects": 720,
+  "correct": 715,
+  "wrong": 3,
+  "miss": 2,
+  "extra_false_detections": 7,
+  "ignored_predictions": 1,
+  "SKU_recall": 0.9930555555555556,
+  "SKU_precision": 0.9862068965517241,
+  "SKU_F1": 0.9896193771626298,
+  "localized_object_recall": 0.9972222222222222,
+  "whole_frame_all_known_correct_and_no_extra": 9,
+  "validated_class_count": 24,
+  "per_class": {
+    "Itoen Oolong": {
+      "n": 30,
+      "correct": 28,
+      "wrong": 0,
+      "miss": 2,
+      "SKU_recall": 0.9333333333333333
+    },
+    "Cestbon": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Daily C Grape Juice": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Coca-Cola": {
+      "n": 30,
+      "correct": 29,
+      "wrong": 1,
+      "miss": 0,
+      "SKU_recall": 0.9666666666666667
+    },
+    "Pepsi": {
+      "n": 30,
+      "correct": 28,
+      "wrong": 2,
+      "miss": 0,
+      "SKU_recall": 0.9333333333333333
+    },
+    "Daily C Orange Juice": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "AD Calcium Milk": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Fanta Strawberry": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Ganten": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Wanglaoji": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Tropicana": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Arizona Green Tea": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Bottled Coca-Cola": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Nongfu Spring": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Schweppes C": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Minute Maid Peach": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Huayang Soda": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "HK Orange Fanta": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Sprite": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Miranda Peach": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "If Coconut": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Aojiru": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Robuk Velvet Latte": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    },
+    "Dahongpao Milk Tea": {
+      "n": 30,
+      "correct": 30,
+      "wrong": 0,
+      "miss": 0,
+      "SKU_recall": 1.0
+    }
+  },
+  "confusions": [
+    {
+      "target": "Pepsi",
+      "prediction": "HK Orange Fanta",
+      "count": 2
+    },
+    {
+      "target": "Coca-Cola",
+      "prediction": "Miranda Peach",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+[
+  {
+    "id": "7275c82bd9be7aef90fa",
+    "image": "F:\\CodexArtifacts\\lgl\\head104_retention_20261122\\audit_crops\\7275c82bd9be7aef90fa.jpg",
+    "frame_id": "h104_617fccecc4b34357ab3cbbd97c728229_194",
+    "frame_image": "LOCAL_HOME\\Documents\\ChatGPT\\lgl\\experiments\\head104_20261120\\data\\images\\h104_617fccecc4b34357ab3cbbd97c728229_194.jpg",
+    "object_index": 5,
+    "uuid": "617fccecc4b34357ab3cbbd97c728229",
+    "split": "val",
+    "class_id": 37,
+    "bbox": [
+      281.0,
+      483.0,
+      382.0,
+      766.0
+    ],
+    "pixel_bbox": [
+      179.84,
+      231.84,
+      244.48,
+      367.68
+    ],
+    "cohort": "raw104_head",
+    "before": "wrong",
+    "after": "wrong",
+    "before_prediction": 69,
+    "after_prediction": 69,
+    "context_image": "LOCAL_HOME\\Documents\\ChatGPT\\lgl\\experiments\\head104_20261120\\data\\images\\h104_617fccecc4b34357ab3cbbd97c728229_194.jpg",
+    "first_review": {
+      "id": "7275c82bd9be7aef90fa",
+      "actual_class_id": 69,
+      "visible": true,
+      "confidence": 0.98,
+      "evidence": "Arizona can with red body, geometric patterned upper band and watermelon illustration."
+    },
+    "confirmation": {
+      "id": "7275c82bd9be7aef90fa",
+      "class_id": 69,
+      "box_valid": true,
+      "confidence": 0.99,
+      "evidence": "Arizona lettering on red can with geometric patterned bands and visible WATERMELON text."
+    }
+  },
+  {
+    "id": "e8402c4978a73940d12e",
+    "image": "F:\\CodexArtifacts\\lgl\\head104_retention_20261122\\audit_crops\\e8402c4978a73940d12e.jpg",
+    "frame_id": "h104_617fccecc4b34357ab3cbbd97c728229_194",
+    "frame_image": "LOCAL_HOME\\Documents\\ChatGPT\\lgl\\experiments\\head104_20261120\\data\\images\\h104_617fccecc4b34357ab3cbbd97c728229_194.jpg",
+    "object_index": 6,
+    "uuid": "617fccecc4b34357ab3cbbd97c728229",
+    "split": "val",
+    "class_id": 37,
+    "bbox": [
+      331.0,
+      450.0,
+      398.0,
+      690.0
+    ],
+    "pixel_bbox": [
+      211.84,
+      216.0,
+      254.72,
+      331.2
+    ],
+    "cohort": "raw104_head",
+    "before": "wrong",
+    "after": "wrong",
+    "before_prediction": 69,
+    "after_prediction": 69,
+    "context_image": "LOCAL_HOME\\Documents\\ChatGPT\\lgl\\experiments\\head104_20261120\\data\\images\\h104_617fccecc4b34357ab3cbbd97c728229_194.jpg",
+    "first_review": {
+      "id": "e8402c4978a73940d12e",
+      "actual_class_id": 69,
+      "visible": true,
+      "confidence": 0.96,
+      "evidence": "Red Arizona can with white brand lettering, geometric upper band and watermelon graphics."
+    },
+    "confirmation": {
+      "id": "e8402c4978a73940d12e",
+      "class_id": 69,
+      "box_valid": true,
+      "confidence": 0.94,
+      "evidence": "Partially occluded rear can shows Arizona lettering, red body and the distinctive Watermelon geometric patterned band."
+    }
+  },
+  {
+    "id": "6f8685c3ecfdc5babe41",
+    "image": "F:\\CodexArtifacts\\lgl\\head104_retention_20261122\\data\\train_audit_crops\\6f8685c3ecfdc5babe41.jpg",
+    "frame_id": "hf1122_a6eab90b54ee4487a538031bf14b0e84_231",
+    "object_index": 3,
+    "uuid": "a6eab90b54ee4487a538031bf14b0e84",
+    "split": "train",
+    "class_id": 71,
+    "bbox": [
+      610,
+      525,
+      713,
+      775
+    ],
+    "frame_image": "/home/liguanli/wrist104_20261109/head104_focus_20261122/images/hf1122_a6eab90b54ee4487a538031bf14b0e84_231.jpg",
+    "pixel_bbox": [
+      390.4,
+      252.0,
+      456.32,
+      372.0
+    ],
+    "source_rel": "20261104_scene7/episode_000081/episode.hdf5",
+    "local_frame_image": "train_audit_frames/hf1122_a6eab90b54ee4487a538031bf14b0e84_231.jpg",
+    "context_image": "F:\\CodexArtifacts\\lgl\\head104_retention_20261122\\data\\train_audit_frames\\hf1122_a6eab90b54ee4487a538031bf14b0e84_231.jpg",
+    "first_review": {
+      "id": "6f8685c3ecfdc5babe41",
+      "actual_class_id": 72,
+      "visible": true,
+      "confidence": 0.98,
+      "evidence": "Foreground Dr Pepper can shows a black lower panel and ZERO SUGAR text."
+    },
+    "confirmation": {
+      "id": "6f8685c3ecfdc5babe41",
+      "class_id": 72,
+      "box_valid": true,
+      "confidence": 0.95,
+      "evidence": "Target can shows the Dr Pepper logo above a black lower panel with visible ZERO SUGAR lettering."
+    }
+  },
+  {
+    "id": "c44c3390607c9861628b",
+    "image": "F:\\CodexArtifacts\\lgl\\head104_retention_20261122\\audit_crops\\c44c3390607c9861628b.jpg",
+    "frame_id": "h104_recent_d5046ac6c2e64482a85b7819e0f8fd23_465",
+    "frame_image": "LOCAL_HOME\\Documents\\ChatGPT\\lgl\\experiments\\head104_20261120\\data\\images\\h104_recent_d5046ac6c2e64482a85b7819e0f8fd23_465.jpg",
+    "object_index": 3,
+    "uuid": "d5046ac6c2e64482a85b7819e0f8fd23",
+    "split": "val",
+    "class_id": 83,
+    "bbox": [
+      766.0,
+      445.0,
+      869.0,
+      697.0
+    ],
+    "pixel_bbox": [
+      490.24,
+      213.6,
+      556.16,
+      334.56
+    ],
+    "cohort": "yolodata1118_head_context",
+    "before": "wrong",
+    "after": "wrong",
+    "before_prediction": 75,
+    "after_prediction": 75,
+    "context_image": "LOCAL_HOME\\Documents\\ChatGPT\\lgl\\experiments\\head104_20261120\\data\\images\\h104_recent_d5046ac6c2e64482a85b7819e0f8fd23_465.jpg",
+    "first_review": {
+      "id": "c44c3390607c9861628b",
+      "actual_class_id": 75,
+      "visible": true,
+      "confidence": 0.96,
+      "evidence": "Gold can with bright blue Liquid Death lettering and a blue lower panel, matching the Blueberry reference."
+    },
+    "source_review": "Previously documented independent packaging audit",
+    "confirmation": {
+      "id": "c44c3390607c9861628b",
+      "class_id": 75,
+      "box_valid": true,
+      "confidence": 0.94,
+      "evidence": "Gold can with blue Liquid Death lettering and blue skull artwork matches the Blueberry package."
+    }
+  }
+]

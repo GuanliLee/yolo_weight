@@ -1,0 +1,17 @@
+腕部夹持物识别 · 2026-10-29 专项版
+新权重名：../wrist_held_object_42sku_20261029_best.pt
+原权重名：wrist71_held42_native_v1.pt；只改交付文件名，未改模型参数。
+源文件：102服务器 /opt/shared_assets/ligl/wrist42_held_20261029/models/wrist71_held42_native_v1.pt
+用途：回答当前腕部画面里夹爪抓着什么；不是货架全商品盘点。
+模型内部71类ID不变，活动SKU为42类；classes.json与sku42.json不能混淆或重新编号。
+训练715张唯一图，42类，完成24轮，以验证集夹持物指标选择第13轮(epoch12.pt)。args.yaml保留训练源机路径，复训需数据和路径调整。
+单图推理（默认假定夹爪闭合，必须按实际状态选择）：
+python infer.py /path/to/wrist.jpg --gripper-state closed --device cpu --output /tmp/wrist_held_result
+输出prediction.jpg与prediction.json。instantaneous是本帧候选，单帧stable仍为未确认；不要把它当成已完成多帧验证。
+连续视频＋夹爪状态：
+python held_runtime.py --video /path/to/wrist.mp4 --states /path/to/states.jsonl --weights ../wrist_held_object_42sku_20261029_best.pt --output /tmp/held_predictions.jsonl --device cpu
+states.jsonl每行示例：{"timestamp":1.2,"gripper_closed":true}
+时间戳单位为秒，相对视频起点；相机与机器人时钟需要同步；左右腕使用独立实例。
+imgsz640、conf0.25、end2end=False；同类去重后选夹爪区域一个目标。开爪、状态过期或当前目标丢失时不沿用上一物体。
+独立留出30张可计分图正确27张；输出Precision与识别召回率90%。这是模型辅助标注的小样本单帧测试，不代表全部42类或连续视频、空抓/滑落均达到90%。
+安装环境：ultralytics==8.4.90与兼容的PyTorch；101系统python3目前未装这些依赖，应激活现有模型环境再运行。未修改系统环境或现有服务。

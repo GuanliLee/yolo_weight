@@ -1,0 +1,31 @@
+ERROR ❌ Error writing to /tmp/Ultralytics/persistent_cache.json: [Errno 13] Permission denied: '/tmp/Ultralytics/persistent_cache.json'
+[
+  {
+    "class_id": 60,
+    "bbox": [
+      93.166748046875,
+      144.3858184814453,
+      186.0279541015625,
+      351.33642578125
+    ],
+    "confidence": 0.7051977515220642,
+    "detector_confidence": 0.7051977515220642,
+    "tiled": false,
+    "verified": true,
+    "sku": "Cestbon"
+  },
+  {
+    "class_id": 70,
+    "bbox": [
+      441.5807189941406,
+      196.20970153808594,
+      519.1322631835938,
+      335.6861267089844
+    ],
+    "confidence": 0.33241865038871765,
+    "detector_confidence": 0.33241865038871765,
+    "tiled": false,
+    "verified": true,
+    "sku": "Arizona Raspberry Tea"
+  }
+]

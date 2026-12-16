@@ -1,0 +1,86 @@
+{
+  "auto_shelf_rows.py": {
+    "sha256": "d3556d3f3f29202c79c90b65ed752bf4257d2c9b305f3d2e626744b7280f0ddc",
+    "bytes": 3692
+  },
+  "local_checks.json": {
+    "sha256": "04e652305f411e20893b48be0fc6bc8dcbdd12d1a44a09e2277158df2ebe6e17",
+    "bytes": 972
+  },
+  "README.txt": {
+    "sha256": "6e0dfba1d388b90b7628823464ba0634e970fb51e8b86e65f5c860f2459c1f55",
+    "bytes": 6655
+  },
+  "requirements.txt": {
+    "sha256": "0eb7307b1bd8c96077eec4084ab63296dea8077306306e0c857ae4a2c5cef753",
+    "bytes": 185
+  },
+  "shelf_locator.py": {
+    "sha256": "e4706a1293ea74d0ea1fb5b08f7e452c8f56e149973f801bfd69c8827d07cb68",
+    "bytes": 19291
+  },
+  "examples/actual_cpu_annotated.png": {
+    "sha256": "f079ca3669fc1c2ed895ae96dcd555252ea09a660bb04f7b7f335d4030330c59",
+    "bytes": 1271518
+  },
+  "examples/actual_cpu_result.json": {
+    "sha256": "939a6777fa483b465b6f90b9f1452ab7cb5e237e26b54bec770ad32b4da16152",
+    "bytes": 19537
+  },
+  "examples/detections.json": {
+    "sha256": "12a51fcae1b7a1df689fd754ebc7ec9c699f6eb1ffd3fcbac6e21f7727d1eb6c",
+    "bytes": 34944
+  },
+  "examples/input.png": {
+    "sha256": "816880a4b53f0ee304e200cb36c7f7b0c221621091e2ef2a94d657d7e5283f25",
+    "bytes": 280118
+  },
+  "examples/cached_result/annotated.png": {
+    "sha256": "7aee7a6be4c993f8a781923e34ff70a7620d7d85d14a1c61e9c8df884c63d5cc",
+    "bytes": 1278519
+  },
+  "examples/cached_result/result.csv": {
+    "sha256": "892e82bd9f979edf83f5fd2541cf6a859e19f62a2c4fb08f4c193919de3428e6",
+    "bytes": 6230
+  },
+  "examples/cached_result/result.json": {
+    "sha256": "427b217443635bed3e0de7bc4481ca5fb0b31598402c69a0e255ab5e360f2525",
+    "bytes": 20439
+  },
+  "models/classes104.json": {
+    "sha256": "ad7767a68060ca1a9655642a21ff8c1c631b8443bc8382a67d9766cba87f92c9",
+    "bytes": 2760
+  },
+  "models/inference_config.json": {
+    "sha256": "9bf5599e80d1f931fd47fc0da002bf4737375f7b7bbb6749e8260d284d0dfa76",
+    "bytes": 1028
+  },
+  "models/MODEL_PROVENANCE.json": {
+    "sha256": "efa08b47f163890dba4394049558711f9b5a05bada68b9bba12c1c339fb50829",
+    "bytes": 23289
+  },
+  "models/real_sku_recognizer.py": {
+    "sha256": "938e7f2734f35241683b1d47ab68a134f0c2c1224495cf0ebc64db7d53a83a9b",
+    "bytes": 7784
+  },
+  "models/shelf_sku_refiner.py": {
+    "sha256": "ac7633b3624ce9194f3e083fe29f8689a2fae5e84c04f58cbf6eae9d1ce93f38",
+    "bytes": 6652
+  },
+  "models/sku104_real_appearance_20261124.pth": {
+    "sha256": "674ea607ada6ecaf9bd735a47fd5a4e74a987394c3196a44c9d1663043142fb2",
+    "bytes": 16866351
+  },
+  "models/sku_classifier.py": {
+    "sha256": "47e9d3d8515a17d96e933053caeebdfe8d19019d0912ded6f6d84a0be2e43b6f",
+    "bytes": 1506
+  },
+  "models/SOURCE_MANIFEST.json": {
+    "sha256": "b03ab6a80b4220c5ba9f248bee749037669635126e12d420261827d76531a7ef",
+    "bytes": 1333
+  },
+  "models/yolo26m_real_proposals_01.pt": {
+    "sha256": "3ddf7b44598d9c4a2f82331e6dae003056ae854968c620b914ffef847aa53306",
+    "bytes": 44506271
+  }
+}

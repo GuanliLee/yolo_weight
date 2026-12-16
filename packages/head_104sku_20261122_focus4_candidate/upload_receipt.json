@@ -1,0 +1,10 @@
+{
+  "host": "INTERNAL_HOST",
+  "destination": "/srv/projects/shared/yolo_weight/head_104sku_20261122_focus4_candidate",
+  "weight": "/srv/projects/shared/yolo_weight/yolo26m_head_104sku_20261122_focus4_row_best.pt",
+  "upload_verified": true,
+  "files": 62,
+  "SKU_classes": 104,
+  "physical_training_GPU": 6,
+  "production_activated": false
+}

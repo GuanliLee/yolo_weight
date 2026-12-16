@@ -1,0 +1,176 @@
+{
+  "clear5_4235157600c744259a382eac4837f3ff_right_f000319": {
+    "action": "accept",
+    "reason": "Blind visual review of the complete earlier same-object context confirms pink Strawberry Fruit Splash lower body; shared green CURRENT upper is not standard18 evidence. No model predictions viewed.",
+    "annotation": {
+      "class_id": 88,
+      "identity_reliable": true
+    }
+  },
+  "clear5_4235157600c744259a382eac4837f3ff_right_f000339": {
+    "action": "accept",
+    "reason": "Blind visual review of the complete earlier same-object context confirms pink Strawberry Fruit Splash lower body; shared green CURRENT upper is not standard18 evidence. No model predictions viewed.",
+    "annotation": {
+      "class_id": 88,
+      "identity_reliable": true
+    }
+  },
+  "clear5_4235157600c744259a382eac4837f3ff_right_f000357": {
+    "action": "accept",
+    "reason": "Blind visual review of the complete earlier same-object context confirms pink Strawberry Fruit Splash lower body; shared green CURRENT upper is not standard18 evidence. No model predictions viewed.",
+    "annotation": {
+      "class_id": 88,
+      "identity_reliable": true
+    }
+  },
+  "clear5_195419aa5dbb4633a64539f016e3e177_right_f000254": {
+    "action": "accept",
+    "reason": "Blind visual review: clearly visible white FANTA lettering with blue outline on orange can; this is HK Orange Fanta11, not Mirinda Orange28. No detector predictions viewed.",
+    "annotation": {
+      "class_id": 11,
+      "identity_reliable": true
+    }
+  },
+  "clear5_195419aa5dbb4633a64539f016e3e177_right_f000263": {
+    "action": "accept",
+    "reason": "Blind visual review: clearly visible white FANTA lettering with blue outline on orange can; this is HK Orange Fanta11, not Mirinda Orange28. No detector predictions viewed.",
+    "annotation": {
+      "class_id": 11,
+      "identity_reliable": true
+    }
+  },
+  "clear5_195419aa5dbb4633a64539f016e3e177_right_f000271": {
+    "action": "accept",
+    "reason": "Blind visual review: clearly visible white FANTA lettering with blue outline on orange can; this is HK Orange Fanta11, not Mirinda Orange28. No detector predictions viewed.",
+    "annotation": {
+      "class_id": 11,
+      "identity_reliable": true
+    }
+  },
+  "clear5_c8ae019714e64372808d2f801fe6579e_right_f000264": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 66,
+      "identity_reliable": true
+    },
+    "evidence": "Visible green tea Chinese characters and signature turquoise plum-flower Arizona packaging; matches explicit-class66 adjacent source. Reviewed before any detector test predictions."
+  },
+  "clear5_c8ae019714e64372808d2f801fe6579e_right_f000280": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 66,
+      "identity_reliable": true
+    },
+    "evidence": "Visible green tea Chinese characters and signature turquoise plum-flower Arizona packaging; matches explicit-class66 adjacent source. Reviewed before any detector test predictions."
+  },
+  "clear5_c8ae019714e64372808d2f801fe6579e_right_f000296": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 66,
+      "identity_reliable": true
+    },
+    "evidence": "Visible green tea Chinese characters and signature turquoise plum-flower Arizona packaging; matches explicit-class66 adjacent source. Reviewed before any detector test predictions."
+  },
+  "clear5_b82886a9bada42338dc765d8970883a2_left_f000151": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 5,
+      "identity_reliable": true
+    },
+    "evidence": "pending_context13 pregrasp white Itoen bottle explicitly shows Aojiru green circle and Japanese gokugoku drink label; same object continuous grasp."
+  },
+  "clear5_b82886a9bada42338dc765d8970883a2_left_f000187": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 5,
+      "identity_reliable": true
+    },
+    "evidence": "pending_context13 pregrasp white Itoen bottle explicitly shows Aojiru green circle and Japanese gokugoku drink label; same object continuous grasp."
+  },
+  "clear5_b82886a9bada42338dc765d8970883a2_left_f000221": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 5,
+      "identity_reliable": true
+    },
+    "evidence": "pending_context13 pregrasp white Itoen bottle explicitly shows Aojiru green circle and Japanese gokugoku drink label; same object continuous grasp."
+  },
+  "clear5_a704db8d14d3417bbc6468d97063c529_left_f000234": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 35,
+      "identity_reliable": true
+    },
+    "evidence": "pending_context12 shows green LCD weather-clock package display illustration; same green LCD model2158 box in both source contexts02/12 with continuous grasp."
+  },
+  "clear5_a704db8d14d3417bbc6468d97063c529_left_f000300": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 35,
+      "identity_reliable": true
+    },
+    "evidence": "pending_context12 shows green LCD weather-clock package display illustration; same green LCD model2158 box in both source contexts02/12 with continuous grasp."
+  },
+  "clear5_a704db8d14d3417bbc6468d97063c529_left_f000361": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 35,
+      "identity_reliable": true
+    },
+    "evidence": "pending_context12 shows green LCD weather-clock package display illustration; same green LCD model2158 box in both source contexts02/12 with continuous grasp."
+  },
+  "clear5_24790f1c14ac4041a51da5e10a41f4a1_right_f000304": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 35,
+      "identity_reliable": true
+    },
+    "evidence": "pending_context12 shows green LCD weather-clock package display illustration; same green LCD model2158 box in both source contexts02/12 with continuous grasp."
+  },
+  "clear5_24790f1c14ac4041a51da5e10a41f4a1_right_f000325": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 35,
+      "identity_reliable": true
+    },
+    "evidence": "pending_context12 shows green LCD weather-clock package display illustration; same green LCD model2158 box in both source contexts02/12 with continuous grasp."
+  },
+  "clear5_24790f1c14ac4041a51da5e10a41f4a1_right_f000343": {
+    "action": "accept",
+    "annotation": {
+      "class_id": 35,
+      "identity_reliable": true
+    },
+    "evidence": "pending_context12 shows green LCD weather-clock package display illustration; same green LCD model2158 box in both source contexts02/12 with continuous grasp."
+  },
+  "clear5_80f3fe57161c490d95f79735897bb681_right_f000272": {
+    "action": "exclude",
+    "reason": "identity_unverifiable_after_context",
+    "evidence": "Both pending_context00 and10 show blank brown carton side throughout; product identity cannot be verified from readable label or contents. Do not infer truth from task name."
+  },
+  "clear5_80f3fe57161c490d95f79735897bb681_right_f000287": {
+    "action": "exclude",
+    "reason": "identity_unverifiable_after_context",
+    "evidence": "Both pending_context00 and10 show blank brown carton side throughout; product identity cannot be verified from readable label or contents. Do not infer truth from task name."
+  },
+  "clear5_80f3fe57161c490d95f79735897bb681_right_f000302": {
+    "action": "exclude",
+    "reason": "identity_unverifiable_after_context",
+    "evidence": "Both pending_context00 and10 show blank brown carton side throughout; product identity cannot be verified from readable label or contents. Do not infer truth from task name."
+  },
+  "clear5_1f18eb9339a845568970db9499311322_left_f000213": {
+    "action": "exclude",
+    "reason": "identity_unverifiable_after_context",
+    "evidence": "Both pending_context00 and10 show blank brown carton side throughout; product identity cannot be verified from readable label or contents. Do not infer truth from task name."
+  },
+  "clear5_1f18eb9339a845568970db9499311322_left_f000273": {
+    "action": "exclude",
+    "reason": "identity_unverifiable_after_context",
+    "evidence": "Both pending_context00 and10 show blank brown carton side throughout; product identity cannot be verified from readable label or contents. Do not infer truth from task name."
+  },
+  "clear5_1f18eb9339a845568970db9499311322_left_f000329": {
+    "action": "exclude",
+    "reason": "identity_unverifiable_after_context",
+    "evidence": "Both pending_context00 and10 show blank brown carton side throughout; product identity cannot be verified from readable label or contents. Do not infer truth from task name."
+  }
+}

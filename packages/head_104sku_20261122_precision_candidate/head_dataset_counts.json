@@ -1,0 +1,435 @@
+{
+  "train_images": 2739,
+  "train_full_frames": 2603,
+  "new_accepted_frames": 295,
+  "new_source_episodes": 186,
+  "new_source_scenes": 43,
+  "native_sampled_train_entries": 3168,
+  "existing_reference_crops": 104,
+  "existing_background_patches": 32,
+  "classes": 104,
+  "validation_original_images": 129,
+  "validation_GT_objects": 1169,
+  "validation_unchanged": true,
+  "validation_list_sha256": "675ed88c56ddb1ca470a99b542719d48481b97c631640261274b662fe0690d22",
+  "per_class": {
+    "0": {
+      "train_objects": 329,
+      "new_images": 33
+    },
+    "1": {
+      "train_objects": 211,
+      "new_images": 9
+    },
+    "2": {
+      "train_objects": 213,
+      "new_images": 13
+    },
+    "3": {
+      "train_objects": 221,
+      "new_images": 14
+    },
+    "4": {
+      "train_objects": 257,
+      "new_images": 17
+    },
+    "5": {
+      "train_objects": 285,
+      "new_images": 25
+    },
+    "6": {
+      "train_objects": 178,
+      "new_images": 13
+    },
+    "7": {
+      "train_objects": 269,
+      "new_images": 29
+    },
+    "8": {
+      "train_objects": 50,
+      "new_images": 0
+    },
+    "9": {
+      "train_objects": 200,
+      "new_images": 12
+    },
+    "10": {
+      "train_objects": 32,
+      "new_images": 4
+    },
+    "11": {
+      "train_objects": 360,
+      "new_images": 28
+    },
+    "12": {
+      "train_objects": 175,
+      "new_images": 22
+    },
+    "13": {
+      "train_objects": 193,
+      "new_images": 19
+    },
+    "14": {
+      "train_objects": 264,
+      "new_images": 24
+    },
+    "15": {
+      "train_objects": 452,
+      "new_images": 31
+    },
+    "16": {
+      "train_objects": 209,
+      "new_images": 17
+    },
+    "17": {
+      "train_objects": 281,
+      "new_images": 22
+    },
+    "18": {
+      "train_objects": 162,
+      "new_images": 14
+    },
+    "19": {
+      "train_objects": 150,
+      "new_images": 16
+    },
+    "20": {
+      "train_objects": 36,
+      "new_images": 0
+    },
+    "21": {
+      "train_objects": 195,
+      "new_images": 20
+    },
+    "22": {
+      "train_objects": 214,
+      "new_images": 21
+    },
+    "23": {
+      "train_objects": 192,
+      "new_images": 17
+    },
+    "24": {
+      "train_objects": 380,
+      "new_images": 24
+    },
+    "25": {
+      "train_objects": 226,
+      "new_images": 1
+    },
+    "26": {
+      "train_objects": 245,
+      "new_images": 1
+    },
+    "27": {
+      "train_objects": 179,
+      "new_images": 0
+    },
+    "28": {
+      "train_objects": 221,
+      "new_images": 17
+    },
+    "29": {
+      "train_objects": 245,
+      "new_images": 18
+    },
+    "30": {
+      "train_objects": 338,
+      "new_images": 17
+    },
+    "31": {
+      "train_objects": 302,
+      "new_images": 43
+    },
+    "32": {
+      "train_objects": 345,
+      "new_images": 29
+    },
+    "33": {
+      "train_objects": 191,
+      "new_images": 6
+    },
+    "34": {
+      "train_objects": 194,
+      "new_images": 18
+    },
+    "35": {
+      "train_objects": 87,
+      "new_images": 5
+    },
+    "36": {
+      "train_objects": 200,
+      "new_images": 25
+    },
+    "37": {
+      "train_objects": 188,
+      "new_images": 26
+    },
+    "38": {
+      "train_objects": 300,
+      "new_images": 26
+    },
+    "39": {
+      "train_objects": 38,
+      "new_images": 2
+    },
+    "40": {
+      "train_objects": 170,
+      "new_images": 13
+    },
+    "41": {
+      "train_objects": 94,
+      "new_images": 4
+    },
+    "42": {
+      "train_objects": 6,
+      "new_images": 0
+    },
+    "43": {
+      "train_objects": 52,
+      "new_images": 3
+    },
+    "44": {
+      "train_objects": 129,
+      "new_images": 7
+    },
+    "45": {
+      "train_objects": 166,
+      "new_images": 5
+    },
+    "46": {
+      "train_objects": 384,
+      "new_images": 36
+    },
+    "47": {
+      "train_objects": 94,
+      "new_images": 0
+    },
+    "48": {
+      "train_objects": 179,
+      "new_images": 12
+    },
+    "49": {
+      "train_objects": 238,
+      "new_images": 10
+    },
+    "50": {
+      "train_objects": 321,
+      "new_images": 38
+    },
+    "51": {
+      "train_objects": 131,
+      "new_images": 4
+    },
+    "52": {
+      "train_objects": 182,
+      "new_images": 8
+    },
+    "53": {
+      "train_objects": 172,
+      "new_images": 9
+    },
+    "54": {
+      "train_objects": 202,
+      "new_images": 7
+    },
+    "55": {
+      "train_objects": 87,
+      "new_images": 2
+    },
+    "56": {
+      "train_objects": 69,
+      "new_images": 1
+    },
+    "57": {
+      "train_objects": 84,
+      "new_images": 4
+    },
+    "58": {
+      "train_objects": 550,
+      "new_images": 39
+    },
+    "59": {
+      "train_objects": 410,
+      "new_images": 39
+    },
+    "60": {
+      "train_objects": 207,
+      "new_images": 7
+    },
+    "61": {
+      "train_objects": 370,
+      "new_images": 12
+    },
+    "62": {
+      "train_objects": 332,
+      "new_images": 19
+    },
+    "63": {
+      "train_objects": 283,
+      "new_images": 8
+    },
+    "64": {
+      "train_objects": 67,
+      "new_images": 3
+    },
+    "65": {
+      "train_objects": 412,
+      "new_images": 32
+    },
+    "66": {
+      "train_objects": 345,
+      "new_images": 32
+    },
+    "67": {
+      "train_objects": 157,
+      "new_images": 17
+    },
+    "68": {
+      "train_objects": 182,
+      "new_images": 20
+    },
+    "69": {
+      "train_objects": 270,
+      "new_images": 38
+    },
+    "70": {
+      "train_objects": 69,
+      "new_images": 0
+    },
+    "71": {
+      "train_objects": 263,
+      "new_images": 0
+    },
+    "72": {
+      "train_objects": 240,
+      "new_images": 0
+    },
+    "73": {
+      "train_objects": 187,
+      "new_images": 0
+    },
+    "74": {
+      "train_objects": 204,
+      "new_images": 0
+    },
+    "75": {
+      "train_objects": 172,
+      "new_images": 0
+    },
+    "76": {
+      "train_objects": 223,
+      "new_images": 0
+    },
+    "77": {
+      "train_objects": 194,
+      "new_images": 0
+    },
+    "78": {
+      "train_objects": 229,
+      "new_images": 0
+    },
+    "79": {
+      "train_objects": 211,
+      "new_images": 0
+    },
+    "80": {
+      "train_objects": 242,
+      "new_images": 0
+    },
+    "81": {
+      "train_objects": 244,
+      "new_images": 4
+    },
+    "82": {
+      "train_objects": 128,
+      "new_images": 7
+    },
+    "83": {
+      "train_objects": 240,
+      "new_images": 7
+    },
+    "84": {
+      "train_objects": 184,
+      "new_images": 2
+    },
+    "85": {
+      "train_objects": 214,
+      "new_images": 2
+    },
+    "86": {
+      "train_objects": 255,
+      "new_images": 8
+    },
+    "87": {
+      "train_objects": 257,
+      "new_images": 10
+    },
+    "88": {
+      "train_objects": 99,
+      "new_images": 4
+    },
+    "89": {
+      "train_objects": 252,
+      "new_images": 5
+    },
+    "90": {
+      "train_objects": 364,
+      "new_images": 13
+    },
+    "91": {
+      "train_objects": 231,
+      "new_images": 1
+    },
+    "92": {
+      "train_objects": 225,
+      "new_images": 0
+    },
+    "93": {
+      "train_objects": 263,
+      "new_images": 3
+    },
+    "94": {
+      "train_objects": 224,
+      "new_images": 1
+    },
+    "95": {
+      "train_objects": 122,
+      "new_images": 22
+    },
+    "96": {
+      "train_objects": 155,
+      "new_images": 21
+    },
+    "97": {
+      "train_objects": 152,
+      "new_images": 22
+    },
+    "98": {
+      "train_objects": 185,
+      "new_images": 24
+    },
+    "99": {
+      "train_objects": 237,
+      "new_images": 18
+    },
+    "100": {
+      "train_objects": 125,
+      "new_images": 18
+    },
+    "101": {
+      "train_objects": 138,
+      "new_images": 12
+    },
+    "102": {
+      "train_objects": 209,
+      "new_images": 9
+    },
+    "103": {
+      "train_objects": 92,
+      "new_images": 13
+    }
+  },
+  "label_source": "API + independent crop checks, not human gold",
+  "replay_policy": "All104 old unique files retained, one extra pass per new image plus keyframe Sprite/Cherry contrast replay. Repeats are not new data."
+}

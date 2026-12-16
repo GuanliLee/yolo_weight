@@ -1,0 +1,21 @@
+{
+  "detector_weight": "yolo26m_head_104sku_20261122_focus_candidate.pt",
+  "classifier_weight": "head104_sku_classifier_20261122_best.pth",
+  "use_classifier": true,
+  "full_sizes": [
+    960
+  ],
+  "tile_size": 640,
+  "policy": {
+    "switch_probability": 0.7,
+    "switch_margin": 0.2,
+    "detector_floor": 0.03,
+    "recovery_probability": 0.95,
+    "nms_iou": 0.6,
+    "reject_background": true
+  },
+  "class_count": 104,
+  "input_policy": "Original head-camera images, predicted boxes only; no GT crops or API needed at inference",
+  "selected_validation_tag": "full960_tiles640_d3_nms60",
+  "production_activated": false
+}

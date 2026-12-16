@@ -1,0 +1,67 @@
+{
+  "trained_epochs": 24,
+  "selected_checkpoint": "epoch12.pt (13th epoch)",
+  "unique_training_images": 715,
+  "active_classes": 42,
+  "class_mapping_rows": 71,
+  "validation": {
+    "positive_targets": 42,
+    "correct": 37,
+    "wrong_class": 4,
+    "wrong_target_or_localization": 0,
+    "no_detection": 1,
+    "held_recognition_recall": 0.8809523809523809,
+    "reported_label_precision": 0.9024390243902439,
+    "empty_frames": 0,
+    "empty_false_positives": 0,
+    "excluded": 10,
+    "all_frames": 52,
+    "outcomes": {
+      "correct": 37,
+      "no_detection": 1,
+      "excluded_severe_visibility": 3,
+      "excluded_identity_unresolved": 7,
+      "wrong_class": 4
+    }
+  },
+  "holdout": {
+    "positive_targets": 30,
+    "correct": 27,
+    "wrong_class": 3,
+    "wrong_target_or_localization": 0,
+    "no_detection": 0,
+    "held_recognition_recall": 0.9,
+    "reported_label_precision": 0.9,
+    "empty_frames": 0,
+    "empty_false_positives": 0,
+    "excluded": 10,
+    "all_frames": 40,
+    "outcomes": {
+      "excluded_severe_visibility": 3,
+      "correct": 27,
+      "excluded_identity_unresolved": 7,
+      "wrong_class": 3
+    }
+  },
+  "validation_plus_holdout": {
+    "positive_targets": 72,
+    "correct": 64,
+    "wrong_class": 7,
+    "wrong_target_or_localization": 0,
+    "no_detection": 1,
+    "held_recognition_recall": 0.8888888888888888,
+    "reported_label_precision": 0.9014084507042254,
+    "empty_frames": 0,
+    "empty_false_positives": 0,
+    "excluded": 20,
+    "all_frames": 92,
+    "outcomes": {
+      "correct": 64,
+      "excluded_severe_visibility": 6,
+      "no_detection": 1,
+      "excluded_identity_unresolved": 14,
+      "wrong_class": 7
+    }
+  },
+  "limitations": "Model-assisted reference labels; small-sample offline single-frame testing; not live video or empty-gripper validation."
+}

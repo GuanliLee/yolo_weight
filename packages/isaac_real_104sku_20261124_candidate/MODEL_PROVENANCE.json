@@ -1,0 +1,30 @@
+{
+  "selected_tag": "blend_40",
+  "weight": "/opt/shared_assets/ligl/yolo_isaac_real_20261124/models/yolo26m_isaac_real_104sku_20261124_best.pt",
+  "classes": 104,
+  "new_real_classes": 24,
+  "originals_unchanged": true,
+  "hashes": {
+    "/home/liguanli/wrist104_20261109/head104_rowprobe_20261122/release_head104_focus4_candidate/yolo26m_head_104sku_20261122_focus4_row_best.pt": "f21622b4234b3f49309d775a3c0e5ac096dcb40f7964a7cdf596dfa38d5d95cb",
+    "/opt/shared_assets/ligl/yolo_isaac_20261124/models/yolo26m_isaac_104sku_20261124_finetune_best.pt": "78c1c1ea7b0cfe655e51f6a9d0893783e3a41eba2e4608d9e919506ee7a38717",
+    "/opt/shared_assets/ligl/yolo_isaac_real_20261124/models/yolo26m_isaac_real_104sku_20261124_best.pt": "f379ec4e256798a53258bec47f5dd0a97065a989d442b052ebda03cc576921dd"
+  },
+  "native_export_verified": true,
+  "tests_only_after_selection": true,
+  "build": {
+    "classes": 104,
+    "new_real_classes": 24,
+    "old_replay": 3068,
+    "sim_replay": 870,
+    "real_train": 400,
+    "real_validation": 10,
+    "real_test": 10,
+    "real_derived_crops": 400,
+    "unique_original_training_images": 4338,
+    "sampled_entries": 5938,
+    "rejected": 0,
+    "original_user_images_used_for_training": false,
+    "split_by_episode": true,
+    "unlabelled_stock_masked_only_in_training": true
+  }
+}

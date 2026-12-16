@@ -1,0 +1,27 @@
+{
+  "completed": true,
+  "model": "R_quarter",
+  "host": "INTERNAL_HOST",
+  "weight": "/srv/projects/shared/yolo_weight/yolo26m_wrist_104sku_20261120_itoen_ginger_r_best.pt",
+  "bytes": 112728539,
+  "support_directory": "/srv/projects/shared/yolo_weight/wrist_104sku_20261120_itoen_ginger_r",
+  "files": [
+    "classes104.json",
+    "requirements.txt",
+    "inference_config.json",
+    "evaluation_results.json",
+    "training_audit.json",
+    "training_dataset_info.json",
+    "wrist_itoen_ginger_r_20261120.html",
+    "measured_results_r.json",
+    "report_qa.json",
+    "infer.py",
+    "README.txt"
+  ],
+  "source_weight": "/home/liguanli/wrist104_20261109/v7_clear104_20261111/round_p_itoen_ginger_20261120/release_itoen_ginger_r_20261120/yolo26m_wrist_104sku_20261120_itoen_ginger_r_best.pt",
+  "previous_evaluation_sha256": "9ded7858bfd401a7f599f000f97af8a801ac989a3ba750e17b3b61867bad1e7b",
+  "transfer_check": "completed byte count and destination size; no model re-evaluation",
+  "activated": false,
+  "existing_weights_replaced": false,
+  "completed_unix": 1795159986.7740495
+}

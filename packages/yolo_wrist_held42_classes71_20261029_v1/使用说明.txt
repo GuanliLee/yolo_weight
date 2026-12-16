@@ -1,0 +1,51 @@
+腕部夹持物识别模型  42 个活动 SKU / 保留 71 类原始编号  2026-10-29 v1
+
+权重：../yolo_wrist_held42_classes71_20261029_v1.pt
+含义：yolo=模型系列；wrist=腕部；held42=42类夹持商品专项；classes71=模型保留71类原始ID；20261029=版本日期；v1=专项版本。
+来源：ligl@INTERNAL_HOST:/opt/shared_assets/ligl/wrist42_held_20261029/models/wrist71_held42_native_v1.pt
+SHA256：eaddce79e6c47a594dc727c5a5cac50af4c8ac2919d4ab17211a8461df64da15
+重命名不改变权重内容。配套目录与权重保持同级，复制时请保持相对位置。
+
+用途与类别：
+用于腕部相机的夹持商品专项识别。
+classes.json：模型完整71类，ID为0..70。
+sku42.json：本专项训练、推理使用的42个活动SKU，保留原71类ID，禁止重新编号成0..41。
+本模型与原 wrist71_candidate_h_20261020_best.pt 分别保存，可根据任务选择。
+
+环境：
+使用已安装 Ultralytics 8.4.90、PyTorch、OpenCV 的 Python 环境。
+requirements.txt 固定源运行环境的 Ultralytics 版本；PyTorch 版本按已有设备环境匹配。
+交付过程中不安装或修改服务器运行环境。默认示例使用CPU；GPU按服务器现有预约规则使用。
+
+图片、图片目录、离线视频的逐帧候选：
+cd /srv/projects/shared/yolo_weight/yolo_wrist_held42_classes71_20261029_v1
+python infer.py /path/to/test.jpg --device cpu --output /tmp/wrist_held42_result
+python infer.py /path/to/wrist.mp4 --device cpu --output /tmp/wrist_held42_video
+脚本自动读取上一级的新权重名，每个结果保存JSON和JPG，JPG只画选中的夹持物候选框。
+instantaneous 为当前帧候选，可能为 null。该接口不接收夹爪状态，不代表已确认抓取成功，也不输出多帧稳定识别结论。
+默认参数见 inference_config.json：imgsz=640、conf=0.25、iou=0.45、end2end=False；先筛选42类、同类去重，再选择固定夹爪区域目标。
+
+带真实夹爪状态的离线视频接口：
+python held_runtime.py --video /path/to/wrist.mp4 --states /path/to/states.jsonl --weights ../yolo_wrist_held42_classes71_20261029_v1.pt --output /tmp/wrist_held42_states.jsonl --device cpu
+states.jsonl每行示例：{"timestamp": 1.2, "gripper_closed": true}
+timestamp以秒计，相对于视频开始；需同步机器人与相机时钟。gripper_closed由机器人实际状态转换。
+stable.status=recognized才是多帧一致输出；unconfirmed表示不能确认；inactive表示夹爪未闭合或状态过期。
+每个腕部相机应有独立 HeldObjectRecognizer。时间戳严格递增。
+实时Python接入：
+  import json
+  from held_runtime import HeldObjectRecognizer
+  from pathlib import Path
+  root = Path('/srv/projects/shared/yolo_weight/yolo_wrist_held42_classes71_20261029_v1')
+  recognizer = HeldObjectRecognizer(root.parent / 'yolo_wrist_held42_classes71_20261029_v1.pt', json.loads((root/'sku42.json').read_text()), json.loads((root/'box_filter_config.json').read_text()), device='cpu')
+  result = recognizer.infer(bgr_frame, timestamp_seconds, gripper_closed_boolean)
+
+训练与可追溯资料：
+args.yaml：源训练参数，计划24轮；保留源机器路径。
+training/：原始训练脚本、数据配置、训练结果CSV、数据构建汇总与训练审计。
+这些文件用于追溯；复训还需原始数据、初始化权重及路径适配，不能直接在当前目录执行原训练脚本完成复训。
+reports/：模型选择记录、检测指标、源环境运行时冒烟结果；源环境结果不等于本机已执行推理。
+delivery_manifest.json：本次交付文件清单、来源及校验值。
+原始交付说明.txt：保留源说明，其中旧权重名及旧服务器路径仅用于追溯。
+
+源数据规模：715张唯一训练图像、42个活动SKU；42张可计分验证图、30张独立可计分留出图。
+源标注有视觉模型辅助及抽查，尚非全量人工验收金标准；多帧投票没有真实连续视频的定量精度结论。

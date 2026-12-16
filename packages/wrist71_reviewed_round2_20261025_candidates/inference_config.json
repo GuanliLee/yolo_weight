@@ -1,0 +1,50 @@
+{
+  "version": "wrist71_reviewed_round2_candidate_v1",
+  "status": "experimental_not_promoted",
+  "reason": "Static per-class/per-target and per-video-sequence regression gates failed",
+  "fit_candidate": {
+    "weights": "outputs/wrist71_reviewed_round2_20261025_v1/models/wrist71_reviewed12_epoch6_candidate.pt",
+    "sha256": "64890510bd22a2c43b7cbb7de31cff66632c30654d7d749d3985cdb5ea69b419",
+    "new26_TRAIN_matches_iou50_75_90": [
+      20,
+      17,
+      8
+    ],
+    "VAL939_matches_iou50_75_90": [
+      925,
+      911,
+      812
+    ]
+  },
+  "localization_candidate": {
+    "weights": "outputs/wrist71_reviewed_round2_20261025_v1/models/wrist71_reviewed4_epoch3_candidate.pt",
+    "sha256": "f058a615d465d6f7152ed45fe7c2977fa275d5c0ce8cfc2f7b123311ed746c97",
+    "new26_TRAIN_matches_iou50_75_90": [
+      18,
+      15,
+      7
+    ],
+    "VAL939_matches_iou50_75_90": [
+      925,
+      910,
+      813
+    ]
+  },
+  "baseline_H_sha256": "d99997c12ab7779ff9f1dd86988491fb318ab5794967b4a56f83645200993f12",
+  "protocol": {
+    "imgsz": 640,
+    "rect": false,
+    "end2end": false,
+    "half": false,
+    "conf": 0.25,
+    "iou": 0.45,
+    "max_det": 100
+  },
+  "human_verified": false,
+  "new26_is_training_fit_not_independent_evaluation": true,
+  "robot_success_evaluated": false,
+  "model_service_updated": false,
+  "current_detector_endpoint": "http://INTERNAL_HOST:7994",
+  "current_tracker_endpoint": "http://INTERNAL_HOST:7995",
+  "report": "docs/wrist71_reviewed_round2_20261025_v1.md"
+}

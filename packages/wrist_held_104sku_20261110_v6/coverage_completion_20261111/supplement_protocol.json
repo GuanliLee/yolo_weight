@@ -1,0 +1,60 @@
+{
+  "time": 1794359702.60129,
+  "target_ids": [
+    39,
+    42,
+    43,
+    44,
+    45,
+    49,
+    60,
+    64,
+    78
+  ],
+  "available_sources": {
+    "39": {
+      "views": 199,
+      "sources": 199
+    },
+    "42": {
+      "views": 222,
+      "sources": 222
+    },
+    "43": {
+      "views": 197,
+      "sources": 197
+    },
+    "44": {
+      "views": 186,
+      "sources": 186
+    },
+    "45": {
+      "views": 196,
+      "sources": 196
+    },
+    "49": {
+      "views": 392,
+      "sources": 392
+    },
+    "60": {
+      "views": 331,
+      "sources": 331
+    },
+    "64": {
+      "views": 322,
+      "sources": 322
+    },
+    "78": {
+      "views": 90,
+      "sources": 90
+    }
+  },
+  "selection": "deterministic UUID ranking, existing test split preferred, scene/side diversity",
+  "training_source_overlap": 0,
+  "prior_exposed_sources_excluded": true,
+  "posthoc_class_coverage_supplement": true,
+  "not_new_random_population_test": true,
+  "model_frozen_sha256": "4c6732e27cd9fec5563dd2d98d2033ff1e2c4060479e1b09d447bf515094b9ce",
+  "quality": "same fixed closed-stable, lifted, clear, no severe occlusion; identity from unambiguous same-object context; no target labels or detector predictions supplied",
+  "per_class_requested": 6
+}

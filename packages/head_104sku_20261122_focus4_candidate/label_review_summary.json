@@ -1,0 +1,15 @@
+{
+  "API_model": "gpt-6.1-sol",
+  "new_candidate_frames": 206,
+  "audited_crops": 875,
+  "new_uncertain_crops_ignored": 68,
+  "approved_class_changes_by_split": {
+    "train": 1,
+    "val": 3,
+    "new_train": 0
+  },
+  "existing_uncertain_labels_not_automatically_removed": true,
+  "validation_objects_not_removed": true,
+  "raw_annotation_SHA256": "fca183febc91af8f9e90ce2ac288bb38cee6b5130959e2f6739e7e39c290c64c",
+  "approval": "Independent cropped and full-image API checks plus assistant visual review; not a human gold dataset"
+}

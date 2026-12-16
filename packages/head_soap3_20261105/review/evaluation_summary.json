@@ -1,0 +1,63 @@
+{
+  "class_names": [
+    "Lux Soap",
+    "Safeguard Soap",
+    "Dettol Soap"
+  ],
+  "test_metrics": {
+    "metrics/precision(B)": 0.9024215207137285,
+    "metrics/recall(B)": 0.9779808924347978,
+    "metrics/mAP50(B)": 0.9929556677528848,
+    "metrics/mAP50-95(B)": 0.9509835734189593,
+    "fitness": 0.9509835734189593
+  },
+  "best_checkpoint": "/srv/runtime/scratch/liguanli/head_soap3_20261105/yolo26m_head_soap3_v1/weights/best.pt",
+  "selection": "Best validation fitness during training; test evaluated only after checkpoint selection.",
+  "label_source": "Vision-model assisted boxes with visual QA, not independent human annotation.",
+  "scope": "Same fixed shelf scene with episode-disjoint train/val/test; does not establish generalization to new scenes.",
+  "deployment_threshold_test": {
+    "confidence": 0.25,
+    "iou_match": 0.5,
+    "nms_iou": 0.6,
+    "end2end": false,
+    "images": 56,
+    "per_class": [
+      {
+        "class_id": 0,
+        "name": "Lux Soap",
+        "tp": 88,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 88,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      {
+        "class_id": 1,
+        "name": "Safeguard Soap",
+        "tp": 88,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 88,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      {
+        "class_id": 2,
+        "name": "Dettol Soap",
+        "tp": 90,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 90,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    ],
+    "image_kinds": {
+      "full_head": 50,
+      "background_crop": 6
+    },
+    "background_crop_false_positives": 0,
+    "images_with_errors": 0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "v2_train_bounds_v1",
+  "enabled": true,
+  "confidence": 0.25,
+  "min_area": 0.07021787176996479,
+  "min_bottom": 0.8508333333333333,
+  "min_center_x": 0.370625,
+  "max_center_x": 0.81,
+  "derivation": "Training positive GT extrema with 30% area margin, 7% frame-width center margin, 7% frame-height bottom margin. No development/test annotations used to derive bounds.",
+  "training_positive_images": 4112,
+  "target_class_hint_used": false,
+  "scope": "This robot wrist camera geometry only; other camera mounting requires revalidation."
+}

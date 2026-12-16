@@ -1,0 +1,10 @@
+{
+  "host": "INTERNAL_HOST",
+  "weight": "/srv/projects/shared/yolo_weight/yolo26m_head_104sku_20261122_recall91_candidate.pt",
+  "package": "/srv/projects/shared/yolo_weight/head_104sku_20261122_recall91_candidate",
+  "source_checkpoint": "/home/liguanli/wrist104_20261109/head104_recent_focus_20261122/runs/recent_neck/weights/reviewed_epoch04.pt",
+  "source_classifier": "/home/liguanli/wrist104_20261109/head104_recent_focus_20261122/classifier_runs/last.pth",
+  "original_recent_correct": 147,
+  "original_recent_total": 161,
+  "production_activated": false
+}

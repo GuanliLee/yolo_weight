@@ -1,0 +1,760 @@
+{
+  "created": 1794316047.9189456,
+  "selected_name": "composed104_v2",
+  "selected_weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/composed_new_rows104_v2.pt",
+  "parent101_weights": "/home/liguanli/wrist104_20261109/v5_clear101_20261110/models/clear101_retention_e4_epoch02.pt",
+  "selected_sha256": "4c6732e27cd9fec5563dd2d98d2033ff1e2c4060479e1b09d447bf515094b9ce",
+  "evaluation_weight_sha256": [
+    "4c6732e27cd9fec5563dd2d98d2033ff1e2c4060479e1b09d447bf515094b9ce",
+    "873a74245c598cf755651009edc2e893b8c7cc5e1e77c2b2efa35428f8054137"
+  ],
+  "selection": {
+    "selected": {
+      "name": "composed104_v2",
+      "weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/composed_new_rows104_v2.pt",
+      "old_observed_correct": 3373,
+      "old_observed_empty_fp": 45,
+      "main_observed_correct": 298,
+      "newly_enabled_dev_correct_rates": {
+        "88": 1.0,
+        "97": 1.0,
+        "98": 1.0
+      },
+      "new_macro": 1.0,
+      "new_dev_counts": {
+        "88": 4,
+        "97": 23,
+        "98": 12
+      },
+      "sku88_metric_is_full_package_auxiliary": true,
+      "fresh_test_used": false,
+      "prior76_correct": 2717,
+      "new_gate": true,
+      "strict_retention_gate": true,
+      "fallback_retention_gate": true,
+      "user_priority_gate": true,
+      "coke_real_sugar_pair_errors": 2,
+      "parent_pair_errors": 2,
+      "lost_old_frames": 0,
+      "gained_old_frames": 0,
+      "old_losses_by_class": {},
+      "focus": {
+        "6": {
+          "images": 25,
+          "candidate_correct": 25,
+          "parent_correct": 25,
+          "candidate_errors": {}
+        },
+        "17": {
+          "images": 36,
+          "candidate_correct": 32,
+          "parent_correct": 32,
+          "candidate_errors": {
+            "72": 1,
+            "6": 2,
+            "22": 1
+          }
+        },
+        "18": {
+          "images": 21,
+          "candidate_correct": 21,
+          "parent_correct": 21,
+          "candidate_errors": {}
+        }
+      }
+    },
+    "strict_retention_gate_passed": true,
+    "candidates": [
+      {
+        "name": "new3_warmup_e01",
+        "weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/new3_warmup_e4_epoch01.pt",
+        "old_observed_correct": 3365,
+        "old_observed_empty_fp": 45,
+        "main_observed_correct": 298,
+        "newly_enabled_dev_correct_rates": {
+          "88": 1.0,
+          "97": 0.8695652173913043,
+          "98": 1.0
+        },
+        "new_macro": 0.9565217391304347,
+        "new_dev_counts": {
+          "88": 4,
+          "97": 23,
+          "98": 12
+        },
+        "sku88_metric_is_full_package_auxiliary": true,
+        "fresh_test_used": false,
+        "prior76_correct": 2716,
+        "new_gate": false,
+        "strict_retention_gate": false,
+        "fallback_retention_gate": true,
+        "user_priority_gate": true,
+        "coke_real_sugar_pair_errors": 2,
+        "parent_pair_errors": 2,
+        "lost_old_frames": 8,
+        "gained_old_frames": 0,
+        "old_losses_by_class": {
+          "14": 1,
+          "18": 7
+        },
+        "focus": {
+          "6": {
+            "images": 25,
+            "candidate_correct": 25,
+            "parent_correct": 25,
+            "candidate_errors": {}
+          },
+          "17": {
+            "images": 36,
+            "candidate_correct": 32,
+            "parent_correct": 32,
+            "candidate_errors": {
+              "72": 1,
+              "6": 2,
+              "22": 1
+            }
+          },
+          "18": {
+            "images": 21,
+            "candidate_correct": 14,
+            "parent_correct": 21,
+            "candidate_errors": {
+              "88": 7
+            }
+          }
+        }
+      },
+      {
+        "name": "new3_warmup_e02",
+        "weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/new3_warmup_e4_epoch02.pt",
+        "old_observed_correct": 3373,
+        "old_observed_empty_fp": 45,
+        "main_observed_correct": 298,
+        "newly_enabled_dev_correct_rates": {
+          "88": 1.0,
+          "97": 0.8260869565217391,
+          "98": 1.0
+        },
+        "new_macro": 0.9420289855072465,
+        "new_dev_counts": {
+          "88": 4,
+          "97": 23,
+          "98": 12
+        },
+        "sku88_metric_is_full_package_auxiliary": true,
+        "fresh_test_used": false,
+        "prior76_correct": 2717,
+        "new_gate": false,
+        "strict_retention_gate": true,
+        "fallback_retention_gate": true,
+        "user_priority_gate": true,
+        "coke_real_sugar_pair_errors": 2,
+        "parent_pair_errors": 2,
+        "lost_old_frames": 0,
+        "gained_old_frames": 0,
+        "old_losses_by_class": {},
+        "focus": {
+          "6": {
+            "images": 25,
+            "candidate_correct": 25,
+            "parent_correct": 25,
+            "candidate_errors": {}
+          },
+          "17": {
+            "images": 36,
+            "candidate_correct": 32,
+            "parent_correct": 32,
+            "candidate_errors": {
+              "72": 1,
+              "6": 2,
+              "22": 1
+            }
+          },
+          "18": {
+            "images": 21,
+            "candidate_correct": 21,
+            "parent_correct": 21,
+            "candidate_errors": {}
+          }
+        }
+      },
+      {
+        "name": "new3_warmup_e03",
+        "weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/new3_warmup_e4_epoch03.pt",
+        "old_observed_correct": 3369,
+        "old_observed_empty_fp": 45,
+        "main_observed_correct": 296,
+        "newly_enabled_dev_correct_rates": {
+          "88": 1.0,
+          "97": 1.0,
+          "98": 1.0
+        },
+        "new_macro": 1.0,
+        "new_dev_counts": {
+          "88": 4,
+          "97": 23,
+          "98": 12
+        },
+        "sku88_metric_is_full_package_auxiliary": true,
+        "fresh_test_used": false,
+        "prior76_correct": 2714,
+        "new_gate": true,
+        "strict_retention_gate": false,
+        "fallback_retention_gate": true,
+        "user_priority_gate": true,
+        "coke_real_sugar_pair_errors": 2,
+        "parent_pair_errors": 2,
+        "lost_old_frames": 4,
+        "gained_old_frames": 0,
+        "old_losses_by_class": {
+          "10": 2,
+          "61": 1,
+          "68": 1
+        },
+        "focus": {
+          "6": {
+            "images": 25,
+            "candidate_correct": 25,
+            "parent_correct": 25,
+            "candidate_errors": {}
+          },
+          "17": {
+            "images": 36,
+            "candidate_correct": 32,
+            "parent_correct": 32,
+            "candidate_errors": {
+              "72": 1,
+              "6": 2,
+              "22": 1
+            }
+          },
+          "18": {
+            "images": 21,
+            "candidate_correct": 21,
+            "parent_correct": 21,
+            "candidate_errors": {}
+          }
+        }
+      },
+      {
+        "name": "new3_warmup_e04",
+        "weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/new3_warmup_e4_epoch04.pt",
+        "old_observed_correct": 3371,
+        "old_observed_empty_fp": 45,
+        "main_observed_correct": 297,
+        "newly_enabled_dev_correct_rates": {
+          "88": 1.0,
+          "97": 0.9565217391304348,
+          "98": 1.0
+        },
+        "new_macro": 0.9855072463768115,
+        "new_dev_counts": {
+          "88": 4,
+          "97": 23,
+          "98": 12
+        },
+        "sku88_metric_is_full_package_auxiliary": true,
+        "fresh_test_used": false,
+        "prior76_correct": 2715,
+        "new_gate": true,
+        "strict_retention_gate": false,
+        "fallback_retention_gate": true,
+        "user_priority_gate": true,
+        "coke_real_sugar_pair_errors": 2,
+        "parent_pair_errors": 2,
+        "lost_old_frames": 2,
+        "gained_old_frames": 0,
+        "old_losses_by_class": {
+          "10": 1,
+          "61": 1
+        },
+        "focus": {
+          "6": {
+            "images": 25,
+            "candidate_correct": 25,
+            "parent_correct": 25,
+            "candidate_errors": {}
+          },
+          "17": {
+            "images": 36,
+            "candidate_correct": 32,
+            "parent_correct": 32,
+            "candidate_errors": {
+              "72": 1,
+              "6": 2,
+              "22": 1
+            }
+          },
+          "18": {
+            "images": 21,
+            "candidate_correct": 21,
+            "parent_correct": 21,
+            "candidate_errors": {}
+          }
+        }
+      },
+      {
+        "name": "joint104_e01",
+        "weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/joint104_retention_e4_epoch01.pt",
+        "old_observed_correct": 3371,
+        "old_observed_empty_fp": 45,
+        "main_observed_correct": 296,
+        "newly_enabled_dev_correct_rates": {
+          "88": 1.0,
+          "97": 0.9130434782608695,
+          "98": 1.0
+        },
+        "new_macro": 0.9710144927536232,
+        "new_dev_counts": {
+          "88": 4,
+          "97": 23,
+          "98": 12
+        },
+        "sku88_metric_is_full_package_auxiliary": true,
+        "fresh_test_used": false,
+        "prior76_correct": 2717,
+        "new_gate": false,
+        "strict_retention_gate": false,
+        "fallback_retention_gate": true,
+        "user_priority_gate": true,
+        "coke_real_sugar_pair_errors": 2,
+        "parent_pair_errors": 2,
+        "lost_old_frames": 21,
+        "gained_old_frames": 19,
+        "old_losses_by_class": {
+          "63": 2,
+          "2": 1,
+          "48": 1,
+          "14": 1,
+          "61": 1,
+          "81": 3,
+          "41": 1,
+          "82": 1,
+          "78": 1,
+          "54": 1,
+          "86": 1,
+          "87": 1,
+          "0": 2,
+          "53": 1,
+          "62": 1,
+          "69": 1,
+          "50": 1
+        },
+        "focus": {
+          "6": {
+            "images": 25,
+            "candidate_correct": 25,
+            "parent_correct": 25,
+            "candidate_errors": {}
+          },
+          "17": {
+            "images": 36,
+            "candidate_correct": 32,
+            "parent_correct": 32,
+            "candidate_errors": {
+              "72": 1,
+              "6": 2,
+              "22": 1
+            }
+          },
+          "18": {
+            "images": 21,
+            "candidate_correct": 21,
+            "parent_correct": 21,
+            "candidate_errors": {}
+          }
+        }
+      },
+      {
+        "name": "joint104_e02",
+        "weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/joint104_retention_e4_epoch02.pt",
+        "old_observed_correct": 3370,
+        "old_observed_empty_fp": 42,
+        "main_observed_correct": 296,
+        "newly_enabled_dev_correct_rates": {
+          "88": 1.0,
+          "97": 0.9130434782608695,
+          "98": 1.0
+        },
+        "new_macro": 0.9710144927536232,
+        "new_dev_counts": {
+          "88": 4,
+          "97": 23,
+          "98": 12
+        },
+        "sku88_metric_is_full_package_auxiliary": true,
+        "fresh_test_used": false,
+        "prior76_correct": 2718,
+        "new_gate": false,
+        "strict_retention_gate": false,
+        "fallback_retention_gate": true,
+        "user_priority_gate": true,
+        "coke_real_sugar_pair_errors": 2,
+        "parent_pair_errors": 2,
+        "lost_old_frames": 19,
+        "gained_old_frames": 16,
+        "old_losses_by_class": {
+          "63": 2,
+          "2": 1,
+          "48": 1,
+          "64": 1,
+          "81": 3,
+          "82": 1,
+          "78": 1,
+          "71": 1,
+          "8": 1,
+          "0": 2,
+          "53": 1,
+          "62": 1,
+          "69": 1,
+          "50": 2
+        },
+        "focus": {
+          "6": {
+            "images": 25,
+            "candidate_correct": 25,
+            "parent_correct": 25,
+            "candidate_errors": {}
+          },
+          "17": {
+            "images": 36,
+            "candidate_correct": 32,
+            "parent_correct": 32,
+            "candidate_errors": {
+              "72": 1,
+              "6": 2,
+              "22": 1
+            }
+          },
+          "18": {
+            "images": 21,
+            "candidate_correct": 21,
+            "parent_correct": 21,
+            "candidate_errors": {}
+          }
+        }
+      },
+      {
+        "name": "joint104_e03",
+        "weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/joint104_retention_e4_epoch03.pt",
+        "old_observed_correct": 3372,
+        "old_observed_empty_fp": 43,
+        "main_observed_correct": 296,
+        "newly_enabled_dev_correct_rates": {
+          "88": 1.0,
+          "97": 0.9130434782608695,
+          "98": 1.0
+        },
+        "new_macro": 0.9710144927536232,
+        "new_dev_counts": {
+          "88": 4,
+          "97": 23,
+          "98": 12
+        },
+        "sku88_metric_is_full_package_auxiliary": true,
+        "fresh_test_used": false,
+        "prior76_correct": 2718,
+        "new_gate": false,
+        "strict_retention_gate": false,
+        "fallback_retention_gate": true,
+        "user_priority_gate": true,
+        "coke_real_sugar_pair_errors": 2,
+        "parent_pair_errors": 2,
+        "lost_old_frames": 17,
+        "gained_old_frames": 16,
+        "old_losses_by_class": {
+          "63": 1,
+          "2": 1,
+          "48": 1,
+          "61": 1,
+          "103": 1,
+          "82": 1,
+          "77": 1,
+          "78": 1,
+          "71": 1,
+          "81": 1,
+          "0": 2,
+          "53": 1,
+          "62": 1,
+          "69": 1,
+          "50": 2
+        },
+        "focus": {
+          "6": {
+            "images": 25,
+            "candidate_correct": 25,
+            "parent_correct": 25,
+            "candidate_errors": {}
+          },
+          "17": {
+            "images": 36,
+            "candidate_correct": 32,
+            "parent_correct": 32,
+            "candidate_errors": {
+              "72": 1,
+              "6": 2,
+              "22": 1
+            }
+          },
+          "18": {
+            "images": 21,
+            "candidate_correct": 21,
+            "parent_correct": 21,
+            "candidate_errors": {}
+          }
+        }
+      },
+      {
+        "name": "joint104_e04",
+        "weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/joint104_retention_e4_epoch04.pt",
+        "old_observed_correct": 3370,
+        "old_observed_empty_fp": 46,
+        "main_observed_correct": 296,
+        "newly_enabled_dev_correct_rates": {
+          "88": 1.0,
+          "97": 0.9130434782608695,
+          "98": 1.0
+        },
+        "new_macro": 0.9710144927536232,
+        "new_dev_counts": {
+          "88": 4,
+          "97": 23,
+          "98": 12
+        },
+        "sku88_metric_is_full_package_auxiliary": true,
+        "fresh_test_used": false,
+        "prior76_correct": 2716,
+        "new_gate": false,
+        "strict_retention_gate": false,
+        "fallback_retention_gate": true,
+        "user_priority_gate": false,
+        "coke_real_sugar_pair_errors": 2,
+        "parent_pair_errors": 2,
+        "lost_old_frames": 19,
+        "gained_old_frames": 16,
+        "old_losses_by_class": {
+          "63": 2,
+          "2": 1,
+          "48": 1,
+          "14": 1,
+          "103": 1,
+          "81": 3,
+          "41": 1,
+          "82": 1,
+          "78": 1,
+          "0": 2,
+          "53": 1,
+          "62": 1,
+          "69": 1,
+          "50": 2
+        },
+        "focus": {
+          "6": {
+            "images": 25,
+            "candidate_correct": 25,
+            "parent_correct": 25,
+            "candidate_errors": {}
+          },
+          "17": {
+            "images": 36,
+            "candidate_correct": 32,
+            "parent_correct": 32,
+            "candidate_errors": {
+              "72": 1,
+              "6": 2,
+              "22": 1
+            }
+          },
+          "18": {
+            "images": 21,
+            "candidate_correct": 21,
+            "parent_correct": 21,
+            "candidate_errors": {}
+          }
+        }
+      },
+      {
+        "name": "composed104",
+        "weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/composed_new_rows104.pt",
+        "old_observed_correct": 3369,
+        "old_observed_empty_fp": 45,
+        "main_observed_correct": 296,
+        "newly_enabled_dev_correct_rates": {
+          "88": 1.0,
+          "97": 1.0,
+          "98": 1.0
+        },
+        "new_macro": 1.0,
+        "new_dev_counts": {
+          "88": 4,
+          "97": 23,
+          "98": 12
+        },
+        "sku88_metric_is_full_package_auxiliary": true,
+        "fresh_test_used": false,
+        "prior76_correct": 2714,
+        "new_gate": true,
+        "strict_retention_gate": false,
+        "fallback_retention_gate": true,
+        "user_priority_gate": true,
+        "coke_real_sugar_pair_errors": 2,
+        "parent_pair_errors": 2,
+        "lost_old_frames": 4,
+        "gained_old_frames": 0,
+        "old_losses_by_class": {
+          "10": 2,
+          "61": 1,
+          "68": 1
+        },
+        "focus": {
+          "6": {
+            "images": 25,
+            "candidate_correct": 25,
+            "parent_correct": 25,
+            "candidate_errors": {}
+          },
+          "17": {
+            "images": 36,
+            "candidate_correct": 32,
+            "parent_correct": 32,
+            "candidate_errors": {
+              "72": 1,
+              "6": 2,
+              "22": 1
+            }
+          },
+          "18": {
+            "images": 21,
+            "candidate_correct": 21,
+            "parent_correct": 21,
+            "candidate_errors": {}
+          }
+        }
+      },
+      {
+        "name": "composed104_v2",
+        "weights": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/composed_new_rows104_v2.pt",
+        "old_observed_correct": 3373,
+        "old_observed_empty_fp": 45,
+        "main_observed_correct": 298,
+        "newly_enabled_dev_correct_rates": {
+          "88": 1.0,
+          "97": 1.0,
+          "98": 1.0
+        },
+        "new_macro": 1.0,
+        "new_dev_counts": {
+          "88": 4,
+          "97": 23,
+          "98": 12
+        },
+        "sku88_metric_is_full_package_auxiliary": true,
+        "fresh_test_used": false,
+        "prior76_correct": 2717,
+        "new_gate": true,
+        "strict_retention_gate": true,
+        "fallback_retention_gate": true,
+        "user_priority_gate": true,
+        "coke_real_sugar_pair_errors": 2,
+        "parent_pair_errors": 2,
+        "lost_old_frames": 0,
+        "gained_old_frames": 0,
+        "old_losses_by_class": {},
+        "focus": {
+          "6": {
+            "images": 25,
+            "candidate_correct": 25,
+            "parent_correct": 25,
+            "candidate_errors": {}
+          },
+          "17": {
+            "images": 36,
+            "candidate_correct": 32,
+            "parent_correct": 32,
+            "candidate_errors": {
+              "72": 1,
+              "6": 2,
+              "22": 1
+            }
+          },
+          "18": {
+            "images": 21,
+            "candidate_correct": 21,
+            "parent_correct": 21,
+            "candidate_errors": {}
+          }
+        }
+      }
+    ],
+    "test_used": false,
+    "selection_rule": {
+      "created": 1794311986.4482634,
+      "fresh_test_still_sealed": true,
+      "candidate_family": "all4 new-only warmups plus all4 joint retention epochs",
+      "new_held_dev_gate": {
+        "97": 0.95,
+        "98": 0.95
+      },
+      "sku88_aux_gate": 0.75,
+      "sku88_aux_not_a_held_score": true,
+      "preferred_retention_gate": {
+        "old_observed_correct_min": 3373,
+        "main_observed_correct_min": 298,
+        "empty_fp_max": 45,
+        "prior76_correct_min": 2717
+      },
+      "fallback_retention_gate": {
+        "old_observed_correct_min": 3346,
+        "empty_fp_max": 55
+      },
+      "ranking": "Prefer full retention gate; then highest old observed correct, highest main observed correct, fewest empty false positives. Report any per-class losses against starting101, especially6/17/18. If no fallback passes, do not recommend promotion.",
+      "cannot_declare_production_from_development": true,
+      "explicit_user_focus_gate": {
+        "added_before_focus_results_inspection": 1794315398.7808986,
+        "reason": "User specifically prioritizes Coke/Pepsi Real Sugar confusion and empty false positives",
+        "class6_and17_correct_not_below_parent": true,
+        "pair_confusion_count_not_above_parent": true,
+        "empty_fp_not_above_parent45": true,
+        "test_still_sealed": true
+      },
+      "native_composition_candidate_before_evaluation": {
+        "time": 1794315554.6721196,
+        "new_rows": {
+          "88": "warmup_epoch02",
+          "97": "warmup_epoch03",
+          "98": "warmup_epoch03"
+        },
+        "reason": "Common parameters frozen; preserve lower old-class interference of SKU88 epoch2 and stronger SKU97 epoch3. Evaluate whole native checkpoint on development before freeze.",
+        "test_opened": false
+      },
+      "composition_v2_before_evaluation": {
+        "time": 1794315805.2907314,
+        "rows": {
+          "88": "warmup2",
+          "97": "warmup3",
+          "98": "warmup2"
+        },
+        "reason": "Development losses in warmup3/composition1 are four old orange-juice views taken by98; warmup2 has no such old losses and still12/12 pineapple dev. No test viewed."
+      }
+    }
+  },
+  "protocol": {
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.45,
+    "max_det": 100,
+    "rect": false,
+    "end2end": false,
+    "correct": "class match and IoU >= 0.5",
+    "all104_prediction_ids": true,
+    "external_voting_unchanged": true
+  },
+  "protocol_sha256": "d34f9a871325ba6c388328c1558dba0264e818437938e37e1a6151948e4ac32b",
+  "training_manifest_sha256": "7e2b493d9e67736a981929d50710a88b18cbf246c44404c84481532dacd51b19",
+  "fresh_test_pixels_labels_metrics_inspected_before_freeze": false,
+  "automated_test_preannotation_was_blind": true,
+  "limitations": [
+    "SKU88 auxiliary full-package training only; no accepted closed-held positives",
+    "Model-assisted and assistant-reviewed labels, not human gold"
+  ]
+}

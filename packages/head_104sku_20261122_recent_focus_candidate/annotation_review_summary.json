@@ -1,0 +1,9 @@
+{
+  "candidate_frames": 157,
+  "independent_crops_checked": 389,
+  "identity_changes": 2,
+  "uncertain_crops_ignored": 156,
+  "raw_API_file_unchanged": true,
+  "raw_SHA256": "ac133c026e7a16c870176e9d33f63fc7f2919ffb71c908d3ef7bbd3f47d52546",
+  "API_model": "gpt-6.1-sol"
+}

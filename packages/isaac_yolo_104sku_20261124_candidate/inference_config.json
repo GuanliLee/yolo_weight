@@ -1,0 +1,12 @@
+{
+  "model": "yolo26m_isaac_104sku_20261124_finetune_best.pt",
+  "classes": 104,
+  "imgsz": 1280,
+  "old104_validation_imgsz": 960,
+  "confidence": 0.25,
+  "iou": 0.45,
+  "end2end": false,
+  "max_det": 200,
+  "device": 0,
+  "size_chosen_on_validation_only": true
+}

@@ -1,0 +1,360 @@
+[
+  {
+    "uuid": "b25c3e885fcb44ce8af18fd1352c72bf",
+    "kind": "table_grasp",
+    "scene": "20261120_scene2222",
+    "hand": "lefthand",
+    "video": "/srv/data/datasets/public/zerith_place/table_grasp/lefthand/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000018.mp4",
+    "items": [
+      "Arizona Arnold"
+    ],
+    "id": "all104_gap_ad1fa50b3f52806e",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_ad1fa50b3f52806e.jpg",
+    "split": "test",
+    "frame": 132,
+    "luma": 115.80747395833333,
+    "width": 640,
+    "height": 480,
+    "focus": "Arizona Arnold"
+  },
+  {
+    "uuid": "897d4fa0943840bd8d61441d4282e781",
+    "kind": "table_place",
+    "scene": "20261120_scene2222",
+    "hand": "righthand",
+    "video": "/srv/data/datasets/public/zerith_place/table_place/righthand/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000012.mp4",
+    "items": [
+      "Arizona Arnold",
+      "Arizona Mango"
+    ],
+    "id": "all104_gap_742eb2cac779ab53",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_742eb2cac779ab53.jpg",
+    "split": "test",
+    "frame": 104,
+    "luma": 121.0678515625,
+    "width": 640,
+    "height": 480,
+    "focus": "Arizona Arnold"
+  },
+  {
+    "uuid": "ec7ff7d7a47144efaa59b26d4bf6d4ab",
+    "kind": "table_grasp",
+    "scene": "20261120_scene2222",
+    "hand": "lefthand",
+    "video": "/srv/data/datasets/public/zerith_place/table_grasp/lefthand/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000019.mp4",
+    "items": [
+      "Arizona Arnold"
+    ],
+    "id": "all104_gap_4ae70f6fac12272d",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_4ae70f6fac12272d.jpg",
+    "split": "test",
+    "frame": 134,
+    "luma": 115.16157552083334,
+    "width": 640,
+    "height": 480,
+    "focus": "Arizona Arnold"
+  },
+  {
+    "uuid": "d14cce0abe394c659031b78458c720cc",
+    "kind": "table_place",
+    "scene": "20261120_scene2222",
+    "hand": "twohands",
+    "video": "/srv/data/datasets/public/zerith_place/table_place/twohands/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000013.mp4",
+    "items": [
+      "Arizona Arnold",
+      "Arizona Mango"
+    ],
+    "id": "all104_gap_4b2115c6720e8bc7",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_4b2115c6720e8bc7.jpg",
+    "split": "test",
+    "frame": 183,
+    "luma": 114.96565755208333,
+    "width": 640,
+    "height": 480,
+    "focus": "Arizona Arnold"
+  },
+  {
+    "uuid": "eb6919bcdb764904b0f296d065ade1cf",
+    "kind": "table_grasp",
+    "scene": "20261120_scene2222",
+    "hand": "twohands",
+    "video": "/srv/data/datasets/public/zerith_place/table_grasp/twohands/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000016.mp4",
+    "items": [
+      "Arizona Arnold",
+      "Arizona Mango"
+    ],
+    "id": "all104_gap_07af2595a2b3c586",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_07af2595a2b3c586.jpg",
+    "split": "test",
+    "frame": 132,
+    "luma": 116.72367513020833,
+    "width": 640,
+    "height": 480,
+    "focus": "Arizona Arnold"
+  },
+  {
+    "uuid": "b110982e7dd84bb49608d93eec4f19af",
+    "kind": "table_grasp",
+    "scene": "20261120_scene2222",
+    "hand": "twohands",
+    "video": "/srv/data/datasets/public/zerith_place/table_grasp/twohands/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000046.mp4",
+    "items": [
+      "Arizona Raspberry Tea",
+      "Cestbon"
+    ],
+    "id": "all104_gap_c8f207fe46d6c603",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_c8f207fe46d6c603.jpg",
+    "split": "test",
+    "frame": 215,
+    "luma": 123.53685221354166,
+    "width": 640,
+    "height": 480,
+    "focus": "Arizona Raspberry Tea"
+  },
+  {
+    "uuid": "777b21a1260f4d53a7c8bf2df296a19b",
+    "kind": "table_place",
+    "scene": "20261120_scene2222",
+    "hand": "twohands",
+    "video": "/srv/data/datasets/public/zerith_place/table_place/twohands/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000048.mp4",
+    "items": [
+      "Arizona Raspberry Tea",
+      "Cestbon"
+    ],
+    "id": "all104_gap_35e8a729314e9913",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_35e8a729314e9913.jpg",
+    "split": "test",
+    "frame": 274,
+    "luma": 118.84157877604167,
+    "width": 640,
+    "height": 480,
+    "focus": "Arizona Raspberry Tea"
+  },
+  {
+    "uuid": "febc5308d1ca42cebc236d2e930d04f3",
+    "kind": "table_grasp",
+    "scene": "20261120_scene2222",
+    "hand": "twohands",
+    "video": "/srv/data/datasets/public/zerith_place/table_grasp/twohands/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000040.mp4",
+    "items": [
+      "Arizona Raspberry Tea",
+      "Cestbon"
+    ],
+    "id": "all104_gap_2dc7115e573a2256",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_2dc7115e573a2256.jpg",
+    "split": "test",
+    "frame": 248,
+    "luma": 119.40470703125,
+    "width": 640,
+    "height": 480,
+    "focus": "Arizona Raspberry Tea"
+  },
+  {
+    "uuid": "4c4a769855a1412b981138bb9ae37d6f",
+    "kind": "table_place",
+    "scene": "20261120_scene2222",
+    "hand": "lefthand",
+    "video": "/srv/data/datasets/public/zerith_place/table_place/lefthand/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000042.mp4",
+    "items": [
+      "Arizona Raspberry Tea",
+      "Cestbon"
+    ],
+    "id": "all104_gap_325b72f61875ad0c",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_325b72f61875ad0c.jpg",
+    "split": "test",
+    "frame": 109,
+    "luma": 120.14499674479167,
+    "width": 640,
+    "height": 480,
+    "focus": "Arizona Raspberry Tea"
+  },
+  {
+    "uuid": "90f3586ac1cb4768990ac5ca36e28ca9",
+    "kind": "table_grasp",
+    "scene": "20261120_scene2222",
+    "hand": "twohands",
+    "video": "/srv/data/datasets/public/zerith_place/table_grasp/twohands/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000049.mp4",
+    "items": [
+      "Arizona Raspberry Tea",
+      "Cestbon"
+    ],
+    "id": "all104_gap_15cc386704595662",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_15cc386704595662.jpg",
+    "split": "test",
+    "frame": 323,
+    "luma": 134.73875,
+    "width": 640,
+    "height": 480,
+    "focus": "Arizona Raspberry Tea"
+  },
+  {
+    "uuid": "5d11023f2a4f411d87378252d8e9ba92",
+    "kind": "table_grasp",
+    "scene": "20261113_scene33",
+    "hand": "twohands",
+    "video": "/srv/data/datasets/public/zerith_place/table_grasp/twohands/20261113_scene33/A/videos/chunk-000/observation.images.cam_high/episode_000040.mp4",
+    "items": [
+      "ClipLight",
+      "PandaTowel"
+    ],
+    "id": "all104_gap_879665dff81a0ebd",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_879665dff81a0ebd.jpg",
+    "split": "test",
+    "frame": 241,
+    "luma": 115.25720052083334,
+    "width": 640,
+    "height": 480,
+    "focus": "PandaTowel"
+  },
+  {
+    "uuid": "ac3a4e09c6c74bfa95c33961456b199b",
+    "kind": "table_place",
+    "scene": "20261113_scene33",
+    "hand": "righthand",
+    "video": "/srv/data/datasets/public/zerith_place/table_place/righthand/20261113_scene33/A/videos/chunk-000/observation.images.cam_high/episode_000045.mp4",
+    "items": [
+      "ClipLight",
+      "PandaTowel"
+    ],
+    "id": "all104_gap_9083e43bf13ceb6e",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_9083e43bf13ceb6e.jpg",
+    "split": "test",
+    "frame": 63,
+    "luma": 119.70709309895834,
+    "width": 640,
+    "height": 480,
+    "focus": "PandaTowel"
+  },
+  {
+    "uuid": "9e8a964e5de54122a3fa07b1bfca3bf7",
+    "kind": "table_grasp",
+    "scene": "20261113_scene33",
+    "hand": "righthand",
+    "video": "/srv/data/datasets/public/zerith_place/table_grasp/righthand/20261113_scene33/A/videos/chunk-000/observation.images.cam_high/episode_000043.mp4",
+    "items": [
+      "PandaTowel"
+    ],
+    "id": "all104_gap_ed2d188f859be156",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_ed2d188f859be156.jpg",
+    "split": "test",
+    "frame": 81,
+    "luma": 116.09861002604167,
+    "width": 640,
+    "height": 480,
+    "focus": "PandaTowel"
+  },
+  {
+    "uuid": "0570cbc8ac98472bacb01d17d5aede65",
+    "kind": "table_place",
+    "scene": "20261113_scene33",
+    "hand": "twohands",
+    "video": "/srv/data/datasets/public/zerith_place/table_place/twohands/20261113_scene33/A/videos/chunk-000/observation.images.cam_high/episode_000042.mp4",
+    "items": [
+      "ClipLight",
+      "PandaTowel"
+    ],
+    "id": "all104_gap_77e721ce4a3fc15a",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_77e721ce4a3fc15a.jpg",
+    "split": "test",
+    "frame": 240,
+    "luma": 122.2816796875,
+    "width": 640,
+    "height": 480,
+    "focus": "PandaTowel"
+  },
+  {
+    "uuid": "57192e4b7f6243d0bb06111d1e5b80d2",
+    "kind": "table_grasp",
+    "scene": "20261120_scene2222",
+    "hand": "twohands",
+    "video": "/srv/data/datasets/public/zerith_place/table_grasp/twohands/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000068.mp4",
+    "items": [
+      "Lays Barbecue",
+      "Yineng Juice"
+    ],
+    "id": "all104_gap_017cd63db8bd1bb6",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_017cd63db8bd1bb6.jpg",
+    "split": "test",
+    "frame": 51,
+    "luma": 127.71141927083333,
+    "width": 640,
+    "height": 480,
+    "focus": "Yineng Juice"
+  },
+  {
+    "uuid": "7f44aeef57494b5ba4c420466faa9417",
+    "kind": "table_place",
+    "scene": "20261120_scene2222",
+    "hand": "righthand",
+    "video": "/srv/data/datasets/public/zerith_place/table_place/righthand/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000064.mp4",
+    "items": [
+      "Lays Barbecue",
+      "Yineng Juice"
+    ],
+    "id": "all104_gap_baf034d93ad91517",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_baf034d93ad91517.jpg",
+    "split": "test",
+    "frame": 86,
+    "luma": 119.471240234375,
+    "width": 640,
+    "height": 480,
+    "focus": "Yineng Juice"
+  },
+  {
+    "uuid": "456a1837f6484c778f025672df0a33ed",
+    "kind": "table_grasp",
+    "scene": "20261120_scene2222",
+    "hand": "twohands",
+    "video": "/srv/data/datasets/public/zerith_place/table_grasp/twohands/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000066.mp4",
+    "items": [
+      "Lays Barbecue",
+      "Yineng Juice"
+    ],
+    "id": "all104_gap_61f95f138d3ff8dd",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_61f95f138d3ff8dd.jpg",
+    "split": "test",
+    "frame": 97,
+    "luma": 119.26279296875,
+    "width": 640,
+    "height": 480,
+    "focus": "Yineng Juice"
+  },
+  {
+    "uuid": "3a8c67d3f79947699239771f40ddd097",
+    "kind": "table_place",
+    "scene": "20261120_scene2222",
+    "hand": "righthand",
+    "video": "/srv/data/datasets/public/zerith_place/table_place/righthand/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000061.mp4",
+    "items": [
+      "Lays Barbecue",
+      "Yineng Juice"
+    ],
+    "id": "all104_gap_32652f793862aed1",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_32652f793862aed1.jpg",
+    "split": "test",
+    "frame": 137,
+    "luma": 126.94782877604166,
+    "width": 640,
+    "height": 480,
+    "focus": "Yineng Juice"
+  },
+  {
+    "uuid": "fe6613204d844678a51c3d48e5ce54ba",
+    "kind": "table_grasp",
+    "scene": "20261120_scene2222",
+    "hand": "twohands",
+    "video": "/srv/data/datasets/public/zerith_place/table_grasp/twohands/20261120_scene2222/A/videos/chunk-000/observation.images.cam_high/episode_000069.mp4",
+    "items": [
+      "Lays Barbecue",
+      "Yineng Juice"
+    ],
+    "id": "all104_gap_f4767d516fa0246d",
+    "image": "/opt/shared_assets/ligl/table_head_20261215/all104/frames/all104_gap_f4767d516fa0246d.jpg",
+    "split": "test",
+    "frame": 126,
+    "luma": 118.374423828125,
+    "width": 640,
+    "height": 480,
+    "focus": "Yineng Juice"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "desktop": {
+    "rows": 105,
+    "models": 5,
+    "stats": "94.61%\n整体命中率（召回）\n94.29%\n预测精确率\n46 / 54\n额外误报 / 上轮\n295\n新增真实头部训练图",
+    "overflow": false
+  },
+  "mobile": {
+    "width": 390,
+    "body": 390,
+    "overflow": false
+  },
+  "page_errors": [],
+  "regression_filter": "1 / 1 · 3 张",
+  "tested": [
+    "five_model_comparison",
+    "104_SKU_table",
+    "search",
+    "sort",
+    "model_switch",
+    "GT_toggle",
+    "pagination",
+    "regression_filter",
+    "desktop_and_mobile_layout"
+  ],
+  "report": "LOCAL_HOME/Documents/ChatGPT/lgl/output/head104_precision_20261122/head104_precision_20261122.html"
+}

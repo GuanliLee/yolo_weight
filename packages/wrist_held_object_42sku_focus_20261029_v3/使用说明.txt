@@ -1,0 +1,22 @@
+腕部夹爪夹持物识别 v3（2026-10-29）已放到 10.101。用途：识别夹爪实际夹住的商品，重点补强橙汁、键盘工具、阅读灯、毛巾和乐事口味区分。状态：候选版：未通过全部发布门槛，暂不替换正式权重。权重：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3_candidate.pt；配套目录：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3/。旧验证 91 个夹持目标：正式版 74/91、v2 84/91、v3 84/91；新增来源测试：正式版 36/42、v2 42/42、v3 42/42。以上正确需类别正确且框 IoU≥0.50，仅代表离线样本，尚未进行机器人实测。
+
+单图命令（先激活已有 YOLO 环境；closed 仅用于真实闭合状态）：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3
+python infer.py /path/to/wrist_image.jpg --weights /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3_candidate.pt --gripper-state closed --device cpu --output /tmp/wrist_held_v3_image
+
+视频命令（必须提供同步的真实夹爪状态）：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3
+python held_runtime.py --video /path/to/wrist_video.mp4 --states /path/to/gripper_states.jsonl --weights /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3_candidate.pt --device cpu --output /tmp/wrist_held_v3_video.jsonl
+
+本轮训练：1798 张唯一训练图，16 轮；新增 187 张训练图、29 张开发验证图、70 张最终测试图。每轮 3575 条重采样记录，其中 894 条空夹爪记录；重复采样不是新增图片。分类分支微调，图像特征与框分支冻结；非重点类正样本使用旧模型蒸馏。71 个原始类别 ID 不重排，启用42类。
+
+发布门槛：{"validation_eligible": true, "validation_improved_vs_v2": true, "fresh_test_no_worse_than_both_baselines": true, "legacy_regression_not_below_original": false}
+旧回归集：正式版 29/32、v2 27/32、v3 26/32。旧回归已多次观察，不能作为全新泛化证据。新测试在训练及选权重前分组冻结，已知清单无交叉；不能排除未记录的早期预训练曝光。
+新测试熊猫毛巾无可靠正样本，大吉毛巾只有2张，其他同源多帧也不是独立试验。新标签由视觉模型辅助并抽查192张，不是全量独立人工金标准。
+
+推理：imgsz=640、conf=0.25、NMS IoU=0.45、rect=False、end2end=False；同一去重与夹爪区域选择。单帧输出为候选，不代表时序确认。视频状态 JSONL 每行示例：{"timestamp":0.0,"gripper_closed":false}；时间为相对视频起点秒数且严格递增，使用实测布尔状态，超过1秒状态会过期。不能把整段视频假定 closed。GPU 可用且已分配时将 cpu 改成对应设备编号。
+10.101 系统 Python 未预装 YOLO，请激活已配置 PyTorch/Ultralytics 的环境。
+
+正式通用权重：/srv/projects/shared/yolo_weight/wrist_general_42sku_20261028_best.pt
+正式夹持物权重：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_20261029_best.pt
+旧权重保留，v3单独命名。评估和训练脚本用于复现记录，数据及硬编码实验路径在10.102。

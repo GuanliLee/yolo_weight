@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "per_object_operating_outcomes_preserved": true,
+  "weight": "/home/liguanli/wrist104_20261109/head104_full_20261120/release_head104_full_v1/yolo26m_head_104sku_20261120_full_v1_best.pt",
+  "frames": 129,
+  "matched_selected_checkpoint_counts": {
+    "known_objects": 1169,
+    "correct": 1021,
+    "wrong": 59,
+    "miss": 89,
+    "extra_false_detections": 80
+  },
+  "physical_gpu": 6,
+  "production_activated": false
+}

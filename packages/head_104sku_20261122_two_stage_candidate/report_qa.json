@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "desktop": {
+    "rows": 105,
+    "models": 4,
+    "stats": "94.35%\n均衡 · 整体命中率\n93.63%\n均衡 · 精确率\n95.72%\n补检优先 · 整体命中率\n90.75%\n补检优先 · 精确率",
+    "overflow": false
+  },
+  "mobile": {
+    "width": 390,
+    "body": 390,
+    "overflow": false
+  },
+  "page_errors": [],
+  "regression_filter": "1 / 1 · 1 张",
+  "tested": [
+    "four_model_comparison",
+    "104_SKU_table",
+    "search",
+    "sort",
+    "model_switch",
+    "GT_toggle",
+    "pagination",
+    "regression_filter",
+    "desktop_and_mobile_layout"
+  ],
+  "report": "LOCAL_HOME/Documents/ChatGPT/lgl/output/head104_two_stage_20261122/head104_two_stage_20261122.html"
+}

@@ -1,0 +1,18 @@
+{
+  "trials": [
+    {
+      "name": "v5_head_kd02_e10",
+      "mode": "head",
+      "kd": 0.2,
+      "epochs": 10
+    },
+    {
+      "name": "v5_neck_kd10_e8",
+      "mode": "neck",
+      "kd": 1.0,
+      "epochs": 8
+    }
+  ],
+  "initial": "v4_candidate",
+  "frozen_before_training": true
+}

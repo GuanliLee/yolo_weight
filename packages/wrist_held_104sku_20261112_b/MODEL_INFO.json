@@ -1,0 +1,1010 @@
+{
+  "created_local": "2026-11-12T15:08:32",
+  "weight_filename": "yolo26m_wrist_held_104sku_20261112_b_epoch03_candidate.pt",
+  "server101_path": "/srv/projects/shared/yolo_weight/yolo26m_wrist_held_104sku_20261112_b_epoch03_candidate.pt",
+  "support_folder": "/srv/projects/shared/yolo_weight/wrist_held_104sku_20261112_b",
+  "source_weight": "/home/liguanli/wrist104_20261109/v7_clear104_20261111/models/reviewed_b_epoch03.pt",
+  "sha256_from_evaluation": "f935c8e50626dc455d28ac4d0a63c7a4f012d17dda7324594da9422f058f3701",
+  "status": "USER_REQUESTED_FIELD_TEST_CANDIDATE",
+  "formal_release_eligible": false,
+  "deployment_service_changed": false,
+  "framework": "Ultralytics YOLO26m",
+  "ultralytics_version": "8.4.90",
+  "active_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+  ],
+  "deferred_ids": [],
+  "training_server": "100",
+  "training_physical_gpu": 6,
+  "dataset": {
+    "unique_training_images": 7913,
+    "development_images": 1648,
+    "training_classes": 104,
+    "development_positive_classes": 102,
+    "missing_development_ids": [
+      23,
+      66
+    ]
+  },
+  "development": {
+    "images": 1648,
+    "positive": 1454,
+    "correct": 1376,
+    "wrong": 43,
+    "miss": 34,
+    "empty_fp": 2,
+    "empty": 194,
+    "old101_correct": 1335,
+    "macro": 0.9517507117663598,
+    "by_class": {
+      "1": {
+        "n": 3,
+        "correct": 3
+      },
+      "2": {
+        "n": 27,
+        "correct": 26
+      },
+      "4": {
+        "n": 6,
+        "correct": 6
+      },
+      "5": {
+        "n": 1,
+        "correct": 1
+      },
+      "12": {
+        "n": 8,
+        "correct": 8
+      },
+      "15": {
+        "n": 12,
+        "correct": 9
+      },
+      "16": {
+        "n": 2,
+        "correct": 2
+      },
+      "21": {
+        "n": 5,
+        "correct": 4
+      },
+      "22": {
+        "n": 12,
+        "correct": 11
+      },
+      "24": {
+        "n": 22,
+        "correct": 22
+      },
+      "30": {
+        "n": 15,
+        "correct": 15
+      },
+      "40": {
+        "n": 32,
+        "correct": 30
+      },
+      "41": {
+        "n": 38,
+        "correct": 38
+      },
+      "45": {
+        "n": 3,
+        "correct": 3
+      },
+      "49": {
+        "n": 26,
+        "correct": 25
+      },
+      "56": {
+        "n": 38,
+        "correct": 32
+      },
+      "57": {
+        "n": 15,
+        "correct": 14
+      },
+      "58": {
+        "n": 3,
+        "correct": 3
+      },
+      "59": {
+        "n": 23,
+        "correct": 18
+      },
+      "60": {
+        "n": 7,
+        "correct": 6
+      },
+      "61": {
+        "n": 22,
+        "correct": 21
+      },
+      "62": {
+        "n": 9,
+        "correct": 9
+      },
+      "63": {
+        "n": 9,
+        "correct": 7
+      },
+      "64": {
+        "n": 14,
+        "correct": 12
+      },
+      "44": {
+        "n": 7,
+        "correct": 7
+      },
+      "48": {
+        "n": 18,
+        "correct": 17
+      },
+      "39": {
+        "n": 13,
+        "correct": 13
+      },
+      "10": {
+        "n": 28,
+        "correct": 25
+      },
+      "35": {
+        "n": 2,
+        "correct": 2
+      },
+      "47": {
+        "n": 2,
+        "correct": 2
+      },
+      "46": {
+        "n": 26,
+        "correct": 23
+      },
+      "43": {
+        "n": 2,
+        "correct": 2
+      },
+      "52": {
+        "n": 27,
+        "correct": 25
+      },
+      "14": {
+        "n": 9,
+        "correct": 8
+      },
+      "7": {
+        "n": 6,
+        "correct": 6
+      },
+      "3": {
+        "n": 15,
+        "correct": 12
+      },
+      "17": {
+        "n": 25,
+        "correct": 23
+      },
+      "11": {
+        "n": 6,
+        "correct": 6
+      },
+      "19": {
+        "n": 9,
+        "correct": 8
+      },
+      "78": {
+        "n": 14,
+        "correct": 14
+      },
+      "80": {
+        "n": 12,
+        "correct": 12
+      },
+      "74": {
+        "n": 14,
+        "correct": 14
+      },
+      "100": {
+        "n": 12,
+        "correct": 12
+      },
+      "103": {
+        "n": 9,
+        "correct": 7
+      },
+      "101": {
+        "n": 15,
+        "correct": 14
+      },
+      "75": {
+        "n": 19,
+        "correct": 19
+      },
+      "87": {
+        "n": 14,
+        "correct": 12
+      },
+      "82": {
+        "n": 14,
+        "correct": 14
+      },
+      "79": {
+        "n": 14,
+        "correct": 13
+      },
+      "73": {
+        "n": 15,
+        "correct": 15
+      },
+      "92": {
+        "n": 12,
+        "correct": 12
+      },
+      "94": {
+        "n": 21,
+        "correct": 21
+      },
+      "53": {
+        "n": 22,
+        "correct": 22
+      },
+      "51": {
+        "n": 12,
+        "correct": 12
+      },
+      "71": {
+        "n": 8,
+        "correct": 8
+      },
+      "76": {
+        "n": 12,
+        "correct": 12
+      },
+      "50": {
+        "n": 23,
+        "correct": 23
+      },
+      "95": {
+        "n": 10,
+        "correct": 9
+      },
+      "81": {
+        "n": 12,
+        "correct": 12
+      },
+      "55": {
+        "n": 14,
+        "correct": 13
+      },
+      "93": {
+        "n": 15,
+        "correct": 15
+      },
+      "99": {
+        "n": 12,
+        "correct": 10
+      },
+      "102": {
+        "n": 15,
+        "correct": 15
+      },
+      "84": {
+        "n": 12,
+        "correct": 12
+      },
+      "91": {
+        "n": 12,
+        "correct": 10
+      },
+      "96": {
+        "n": 12,
+        "correct": 12
+      },
+      "90": {
+        "n": 12,
+        "correct": 11
+      },
+      "54": {
+        "n": 19,
+        "correct": 19
+      },
+      "77": {
+        "n": 14,
+        "correct": 11
+      },
+      "83": {
+        "n": 12,
+        "correct": 10
+      },
+      "85": {
+        "n": 12,
+        "correct": 12
+      },
+      "89": {
+        "n": 13,
+        "correct": 10
+      },
+      "72": {
+        "n": 6,
+        "correct": 6
+      },
+      "86": {
+        "n": 12,
+        "correct": 12
+      },
+      "28": {
+        "n": 12,
+        "correct": 12
+      },
+      "6": {
+        "n": 15,
+        "correct": 15
+      },
+      "34": {
+        "n": 20,
+        "correct": 17
+      },
+      "68": {
+        "n": 32,
+        "correct": 30
+      },
+      "25": {
+        "n": 12,
+        "correct": 12
+      },
+      "38": {
+        "n": 15,
+        "correct": 15
+      },
+      "67": {
+        "n": 12,
+        "correct": 12
+      },
+      "9": {
+        "n": 16,
+        "correct": 16
+      },
+      "31": {
+        "n": 12,
+        "correct": 12
+      },
+      "13": {
+        "n": 12,
+        "correct": 12
+      },
+      "36": {
+        "n": 12,
+        "correct": 12
+      },
+      "69": {
+        "n": 25,
+        "correct": 22
+      },
+      "8": {
+        "n": 16,
+        "correct": 15
+      },
+      "42": {
+        "n": 12,
+        "correct": 11
+      },
+      "37": {
+        "n": 12,
+        "correct": 12
+      },
+      "18": {
+        "n": 12,
+        "correct": 12
+      },
+      "70": {
+        "n": 13,
+        "correct": 13
+      },
+      "65": {
+        "n": 12,
+        "correct": 12
+      },
+      "26": {
+        "n": 21,
+        "correct": 20
+      },
+      "29": {
+        "n": 28,
+        "correct": 26
+      },
+      "27": {
+        "n": 12,
+        "correct": 12
+      },
+      "32": {
+        "n": 12,
+        "correct": 12
+      },
+      "20": {
+        "n": 10,
+        "correct": 9
+      },
+      "0": {
+        "n": 23,
+        "correct": 23
+      },
+      "33": {
+        "n": 12,
+        "correct": 12
+      },
+      "98": {
+        "n": 14,
+        "correct": 14
+      },
+      "97": {
+        "n": 23,
+        "correct": 23
+      },
+      "88": {
+        "n": 4,
+        "correct": 4
+      }
+    }
+  },
+  "baseline": {
+    "images": 1648,
+    "positive": 1454,
+    "correct": 1365,
+    "wrong": 47,
+    "miss": 41,
+    "empty_fp": 7,
+    "empty": 194,
+    "old101_correct": 1324,
+    "macro": 0.9428842691307915,
+    "by_class": {
+      "1": {
+        "n": 3,
+        "correct": 3
+      },
+      "2": {
+        "n": 27,
+        "correct": 26
+      },
+      "4": {
+        "n": 6,
+        "correct": 6
+      },
+      "5": {
+        "n": 1,
+        "correct": 1
+      },
+      "12": {
+        "n": 8,
+        "correct": 7
+      },
+      "15": {
+        "n": 12,
+        "correct": 9
+      },
+      "16": {
+        "n": 2,
+        "correct": 2
+      },
+      "21": {
+        "n": 5,
+        "correct": 4
+      },
+      "22": {
+        "n": 12,
+        "correct": 12
+      },
+      "24": {
+        "n": 22,
+        "correct": 22
+      },
+      "30": {
+        "n": 15,
+        "correct": 15
+      },
+      "40": {
+        "n": 32,
+        "correct": 29
+      },
+      "41": {
+        "n": 38,
+        "correct": 38
+      },
+      "45": {
+        "n": 3,
+        "correct": 3
+      },
+      "49": {
+        "n": 26,
+        "correct": 25
+      },
+      "56": {
+        "n": 38,
+        "correct": 35
+      },
+      "57": {
+        "n": 15,
+        "correct": 14
+      },
+      "58": {
+        "n": 3,
+        "correct": 2
+      },
+      "59": {
+        "n": 23,
+        "correct": 19
+      },
+      "60": {
+        "n": 7,
+        "correct": 6
+      },
+      "61": {
+        "n": 22,
+        "correct": 19
+      },
+      "62": {
+        "n": 9,
+        "correct": 9
+      },
+      "63": {
+        "n": 9,
+        "correct": 8
+      },
+      "64": {
+        "n": 14,
+        "correct": 11
+      },
+      "44": {
+        "n": 7,
+        "correct": 7
+      },
+      "48": {
+        "n": 18,
+        "correct": 18
+      },
+      "39": {
+        "n": 13,
+        "correct": 13
+      },
+      "10": {
+        "n": 28,
+        "correct": 25
+      },
+      "35": {
+        "n": 2,
+        "correct": 2
+      },
+      "47": {
+        "n": 2,
+        "correct": 2
+      },
+      "46": {
+        "n": 26,
+        "correct": 23
+      },
+      "43": {
+        "n": 2,
+        "correct": 2
+      },
+      "52": {
+        "n": 27,
+        "correct": 23
+      },
+      "14": {
+        "n": 9,
+        "correct": 9
+      },
+      "7": {
+        "n": 6,
+        "correct": 6
+      },
+      "3": {
+        "n": 15,
+        "correct": 11
+      },
+      "17": {
+        "n": 25,
+        "correct": 23
+      },
+      "11": {
+        "n": 6,
+        "correct": 6
+      },
+      "19": {
+        "n": 9,
+        "correct": 9
+      },
+      "78": {
+        "n": 14,
+        "correct": 12
+      },
+      "80": {
+        "n": 12,
+        "correct": 9
+      },
+      "74": {
+        "n": 14,
+        "correct": 14
+      },
+      "100": {
+        "n": 12,
+        "correct": 10
+      },
+      "103": {
+        "n": 9,
+        "correct": 7
+      },
+      "101": {
+        "n": 15,
+        "correct": 12
+      },
+      "75": {
+        "n": 19,
+        "correct": 19
+      },
+      "87": {
+        "n": 14,
+        "correct": 12
+      },
+      "82": {
+        "n": 14,
+        "correct": 14
+      },
+      "79": {
+        "n": 14,
+        "correct": 13
+      },
+      "73": {
+        "n": 15,
+        "correct": 15
+      },
+      "92": {
+        "n": 12,
+        "correct": 12
+      },
+      "94": {
+        "n": 21,
+        "correct": 20
+      },
+      "53": {
+        "n": 22,
+        "correct": 22
+      },
+      "51": {
+        "n": 12,
+        "correct": 12
+      },
+      "71": {
+        "n": 8,
+        "correct": 8
+      },
+      "76": {
+        "n": 12,
+        "correct": 12
+      },
+      "50": {
+        "n": 23,
+        "correct": 23
+      },
+      "95": {
+        "n": 10,
+        "correct": 9
+      },
+      "81": {
+        "n": 12,
+        "correct": 12
+      },
+      "55": {
+        "n": 14,
+        "correct": 12
+      },
+      "93": {
+        "n": 15,
+        "correct": 15
+      },
+      "99": {
+        "n": 12,
+        "correct": 11
+      },
+      "102": {
+        "n": 15,
+        "correct": 13
+      },
+      "84": {
+        "n": 12,
+        "correct": 12
+      },
+      "91": {
+        "n": 12,
+        "correct": 9
+      },
+      "96": {
+        "n": 12,
+        "correct": 12
+      },
+      "90": {
+        "n": 12,
+        "correct": 11
+      },
+      "54": {
+        "n": 19,
+        "correct": 18
+      },
+      "77": {
+        "n": 14,
+        "correct": 12
+      },
+      "83": {
+        "n": 12,
+        "correct": 11
+      },
+      "85": {
+        "n": 12,
+        "correct": 12
+      },
+      "89": {
+        "n": 13,
+        "correct": 11
+      },
+      "72": {
+        "n": 6,
+        "correct": 6
+      },
+      "86": {
+        "n": 12,
+        "correct": 12
+      },
+      "28": {
+        "n": 12,
+        "correct": 12
+      },
+      "6": {
+        "n": 15,
+        "correct": 15
+      },
+      "34": {
+        "n": 20,
+        "correct": 17
+      },
+      "68": {
+        "n": 32,
+        "correct": 31
+      },
+      "25": {
+        "n": 12,
+        "correct": 12
+      },
+      "38": {
+        "n": 15,
+        "correct": 15
+      },
+      "67": {
+        "n": 12,
+        "correct": 12
+      },
+      "9": {
+        "n": 16,
+        "correct": 16
+      },
+      "31": {
+        "n": 12,
+        "correct": 12
+      },
+      "13": {
+        "n": 12,
+        "correct": 12
+      },
+      "36": {
+        "n": 12,
+        "correct": 12
+      },
+      "69": {
+        "n": 25,
+        "correct": 22
+      },
+      "8": {
+        "n": 16,
+        "correct": 15
+      },
+      "42": {
+        "n": 12,
+        "correct": 11
+      },
+      "37": {
+        "n": 12,
+        "correct": 12
+      },
+      "18": {
+        "n": 12,
+        "correct": 12
+      },
+      "70": {
+        "n": 13,
+        "correct": 13
+      },
+      "65": {
+        "n": 12,
+        "correct": 12
+      },
+      "26": {
+        "n": 21,
+        "correct": 20
+      },
+      "29": {
+        "n": 28,
+        "correct": 24
+      },
+      "27": {
+        "n": 12,
+        "correct": 12
+      },
+      "32": {
+        "n": 12,
+        "correct": 12
+      },
+      "20": {
+        "n": 10,
+        "correct": 10
+      },
+      "0": {
+        "n": 23,
+        "correct": 23
+      },
+      "33": {
+        "n": 12,
+        "correct": 12
+      },
+      "98": {
+        "n": 14,
+        "correct": 14
+      },
+      "97": {
+        "n": 23,
+        "correct": 23
+      },
+      "88": {
+        "n": 4,
+        "correct": 4
+      }
+    }
+  },
+  "gates": {
+    "overall_not_lower": true,
+    "old_development_not_lower": true,
+    "old101_not_lower": true,
+    "empty_fp_not_higher": true,
+    "old_empty_fp_not_higher": true,
+    "macro_not_lower": true,
+    "coke_realsugar_no_loss": true,
+    "no_class_loses_any_correct": false,
+    "strict_gain": true
+  },
+  "field_diagnostic": {
+    "images": 45,
+    "baseline_correct": 2,
+    "candidate_correct": 3,
+    "white_coconut_correct": 0,
+    "white_coconut_images": 3,
+    "independent_test": false
+  },
+  "inference": {
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.45,
+    "max_det": 100,
+    "rect": false,
+    "end2end": false,
+    "held_policy": "held_policy.json"
+  },
+  "scope": "Closed held wrist images; same camera geometry. No new voting implementation.",
+  "known_limitations": [
+    "White Vita Extra Coconut difficult samples still misclassified",
+    "13 classes regressed vs V6 on development",
+    "Coca-Cola / Pepsi Real Sugar field confusion not shown solved",
+    "Empty validation includes open pre-grasp frames",
+    "Independent test not run this round"
+  ]
+}

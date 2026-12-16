@@ -1,0 +1,1617 @@
+{
+  "scope": "Global threshold calibration on source-group held-out calibration frames from original TRAIN pool only. Original fixed validation and 510 replay not used to select these policies.",
+  "source_frames": 834,
+  "baseline": {
+    "frames": 834,
+    "positive": 760,
+    "empty": 74,
+    "classes_evaluated": 86,
+    "counts": {
+      "correct": 754,
+      "correct_empty": 74,
+      "wrong": 3,
+      "miss": 3
+    },
+    "positive_recognition": 0.9921052631578947,
+    "overall_frame_correct": 0.9928057553956835,
+    "empty_false_image_rate": 0.0,
+    "extra_boxes": 19,
+    "accepted_boxes": 776,
+    "SKU_precision": 0.9716494845360825,
+    "per_class": {
+      "LOT100 Mango": {
+        "n": 12,
+        "correct": 12,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Daily C Grape Juice": {
+        "n": 20,
+        "correct": 20,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Mirinda Apple": {
+        "n": 17,
+        "correct": 17,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Lays Barbecue": {
+        "n": 11,
+        "correct": 11,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Fruit Roll-ups": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Panda Toy": {
+        "n": 2,
+        "correct": 2,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Liquid Death Blueberry": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Tropicana Apple": {
+        "n": 12,
+        "correct": 12,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Arizona Mango": {
+        "n": 10,
+        "correct": 10,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Pepsi Real Sugar": {
+        "n": 8,
+        "correct": 8,
+        "wrong": 0,
+        "miss": 0
+      },
+      "LOT100 Mixed Fruit": {
+        "n": 8,
+        "correct": 8,
+        "wrong": 0,
+        "miss": 0
+      },
+      "LOT100 Grape": {
+        "n": 9,
+        "correct": 9,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Tropicana Pineapple": {
+        "n": 5,
+        "correct": 5,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Vita Coconut": {
+        "n": 13,
+        "correct": 13,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Diet Coke": {
+        "n": 23,
+        "correct": 23,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Coca-Cola": {
+        "n": 26,
+        "correct": 26,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Vita Extra Coconut": {
+        "n": 24,
+        "correct": 24,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Pepsi": {
+        "n": 4,
+        "correct": 4,
+        "wrong": 0,
+        "miss": 0
+      },
+      "KeyCleanTool": {
+        "n": 34,
+        "correct": 34,
+        "wrong": 0,
+        "miss": 0
+      },
+      "LuckyTowel": {
+        "n": 10,
+        "correct": 10,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Izze Orange": {
+        "n": 13,
+        "correct": 13,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Monster Blue": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "ClipLight": {
+        "n": 36,
+        "correct": 33,
+        "wrong": 0,
+        "miss": 3
+      },
+      "Celsius Orange": {
+        "n": 11,
+        "correct": 11,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Liquid Death Peach": {
+        "n": 21,
+        "correct": 21,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Starry Soda": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "MG Pen Set": {
+        "n": 9,
+        "correct": 9,
+        "wrong": 0,
+        "miss": 0
+      },
+      "MM Yellow": {
+        "n": 9,
+        "correct": 9,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Dr Pepper Zero Sugar": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Bubbly Raspberry": {
+        "n": 9,
+        "correct": 9,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Red Bull": {
+        "n": 12,
+        "correct": 12,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Lays Cucumber": {
+        "n": 20,
+        "correct": 20,
+        "wrong": 0,
+        "miss": 0
+      },
+      "MM Red": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Lays Original": {
+        "n": 11,
+        "correct": 11,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Monster Green": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Spindrift Lemon": {
+        "n": 9,
+        "correct": 9,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Safeguard Soap": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Lux Soap": {
+        "n": 4,
+        "correct": 4,
+        "wrong": 0,
+        "miss": 0
+      },
+      "RITZ Crackers": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Trash Bags": {
+        "n": 9,
+        "correct": 9,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Izze Grapefruit": {
+        "n": 7,
+        "correct": 7,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Liquid Death Sweet Tea": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Izze Blackberry": {
+        "n": 9,
+        "correct": 9,
+        "wrong": 0,
+        "miss": 0
+      },
+      "HandFan": {
+        "n": 13,
+        "correct": 13,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Cestbon": {
+        "n": 1,
+        "correct": 1,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Dahongpao Milk Tea": {
+        "n": 12,
+        "correct": 12,
+        "wrong": 0,
+        "miss": 0
+      },
+      "WeatherClock": {
+        "n": 11,
+        "correct": 11,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Ganten": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Nongfu Spring": {
+        "n": 5,
+        "correct": 5,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Itoen Oolong": {
+        "n": 8,
+        "correct": 8,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Bottled Coca-Cola": {
+        "n": 1,
+        "correct": 1,
+        "wrong": 0,
+        "miss": 0
+      },
+      "RoseSachet": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "PandaTowel": {
+        "n": 10,
+        "correct": 10,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Huayang Soda": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Dettol Soap": {
+        "n": 9,
+        "correct": 9,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Monster Red": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Pocky Chocolate": {
+        "n": 8,
+        "correct": 8,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Monster Violet": {
+        "n": 4,
+        "correct": 4,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Minute Maid Lemonade": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Coca-Cola Cherry": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Izze Apple": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Premier Protein": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Dr Pepper Soda": {
+        "n": 8,
+        "correct": 7,
+        "wrong": 1,
+        "miss": 0
+      },
+      "Monster White": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Tropicana": {
+        "n": 11,
+        "correct": 11,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Arizona Arnold": {
+        "n": 9,
+        "correct": 9,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Warheads Blue Raspberry": {
+        "n": 12,
+        "correct": 12,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Arizona Watermelon": {
+        "n": 12,
+        "correct": 12,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Wangzai Milk": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Warheads Watermelon": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Warheads Mixed": {
+        "n": 6,
+        "correct": 5,
+        "wrong": 1,
+        "miss": 0
+      },
+      "Fanta Grape": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "NEVER Coconut Latte": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Yili Peach Yogurt": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Fanta Pineapple": {
+        "n": 9,
+        "correct": 9,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Arizona Fruit Punch": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "DeskMetalStand": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Arizona Lemon Tea": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Yineng Juice": {
+        "n": 4,
+        "correct": 4,
+        "wrong": 0,
+        "miss": 0
+      },
+      "AD Calcium Milk": {
+        "n": 2,
+        "correct": 2,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Miranda Peach": {
+        "n": 6,
+        "correct": 6,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Daily C Orange Juice": {
+        "n": 18,
+        "correct": 17,
+        "wrong": 1,
+        "miss": 0
+      },
+      "Fanta Strawberry": {
+        "n": 3,
+        "correct": 3,
+        "wrong": 0,
+        "miss": 0
+      },
+      "HK Orange Fanta": {
+        "n": 7,
+        "correct": 7,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Minute Maid Peach": {
+        "n": 7,
+        "correct": 7,
+        "wrong": 0,
+        "miss": 0
+      },
+      "Ginger Ale": {
+        "n": 1,
+        "correct": 1,
+        "wrong": 0,
+        "miss": 0
+      }
+    },
+    "confusions": [
+      {
+        "target": "Warheads Mixed",
+        "prediction": "MG Pen Set",
+        "count": 1
+      },
+      {
+        "target": "Dr Pepper Soda",
+        "prediction": "Diet Coke",
+        "count": 1
+      },
+      {
+        "target": "Daily C Orange Juice",
+        "prediction": "LOT100 Mango",
+        "count": 1
+      }
+    ]
+  },
+  "selected_policies": {
+    "calibrated_stable": {
+      "protect": 0.9,
+      "min_prob": 0.7,
+      "margin": 0.15,
+      "recovery_prob": 0.9,
+      "recover": false,
+      "strict_disagreement": false
+    },
+    "calibrated_recall": {
+      "protect": 0.9,
+      "min_prob": 0.4,
+      "margin": 0.15,
+      "recovery_prob": 0.9,
+      "recover": false,
+      "strict_disagreement": false
+    }
+  },
+  "stable_candidates": 15,
+  "candidates": [
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.4,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 74,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 1.0,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.4,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9921363040629095,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.4,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9960526315789474,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.4,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 74,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 1.0,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.4,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9921363040629095,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.4,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9960526315789474,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.4,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 74,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 1.0,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.4,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9921363040629095,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.4,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9960526315789474,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.55,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 74,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 1.0,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.55,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9921363040629095,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.55,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9960526315789474,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.55,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 74,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 1.0,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.55,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9921363040629095,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.55,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9960526315789474,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.55,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 74,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 1.0,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.55,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9921363040629095,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.55,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9960526315789474,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.7,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 74,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 1.0,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.7,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9921363040629095,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.7,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9960526315789474,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.7,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 74,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 1.0,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.7,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9921363040629095,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.7,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9960526315789474,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.7,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 74,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 1.0,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.7,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9921363040629095,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.7,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 757,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9960526315789474,
+      "SKU_precision": 0.9960526315789474,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.85,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 756,
+        "correct_empty": 74,
+        "miss": 3,
+        "wrong": 1
+      },
+      "positive_recognition": 0.9947368421052631,
+      "SKU_precision": 0.9986789960369881,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.85,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 756,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3,
+        "wrong": 1
+      },
+      "positive_recognition": 0.9947368421052631,
+      "SKU_precision": 0.9908256880733946,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.85,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 756,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3,
+        "wrong": 1
+      },
+      "positive_recognition": 0.9947368421052631,
+      "SKU_precision": 0.9947368421052631,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.85,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 756,
+        "correct_empty": 74,
+        "miss": 3,
+        "wrong": 1
+      },
+      "positive_recognition": 0.9947368421052631,
+      "SKU_precision": 0.9986789960369881,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.85,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 756,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3,
+        "wrong": 1
+      },
+      "positive_recognition": 0.9947368421052631,
+      "SKU_precision": 0.9908256880733946,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.85,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 756,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3,
+        "wrong": 1
+      },
+      "positive_recognition": 0.9947368421052631,
+      "SKU_precision": 0.9947368421052631,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.85,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 756,
+        "correct_empty": 74,
+        "miss": 3,
+        "wrong": 1
+      },
+      "positive_recognition": 0.9947368421052631,
+      "SKU_precision": 0.9986789960369881,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.85,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 756,
+        "correct_empty": 68,
+        "false_positive": 6,
+        "miss": 3,
+        "wrong": 1
+      },
+      "positive_recognition": 0.9947368421052631,
+      "SKU_precision": 0.9908256880733946,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.85,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 756,
+        "correct_empty": 71,
+        "false_positive": 3,
+        "miss": 3,
+        "wrong": 1
+      },
+      "positive_recognition": 0.9947368421052631,
+      "SKU_precision": 0.9947368421052631,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.9,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 754,
+        "correct_empty": 74,
+        "wrong": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9921052631578947,
+      "SKU_precision": 0.9960369881109643,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.9,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 754,
+        "correct_empty": 68,
+        "wrong": 3,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9921052631578947,
+      "SKU_precision": 0.9882044560943644,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.9,
+        "min_prob": 0.9,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": false
+      },
+      "counts": {
+        "correct": 754,
+        "correct_empty": 71,
+        "wrong": 3,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9921052631578947,
+      "SKU_precision": 0.9921052631578947,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.9,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 754,
+        "correct_empty": 74,
+        "wrong": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9921052631578947,
+      "SKU_precision": 0.9960369881109643,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.9,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 754,
+        "correct_empty": 68,
+        "wrong": 3,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9921052631578947,
+      "SKU_precision": 0.9882044560943644,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 0.98,
+        "min_prob": 0.9,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 754,
+        "correct_empty": 71,
+        "wrong": 3,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9921052631578947,
+      "SKU_precision": 0.9921052631578947,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.9,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": false,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 754,
+        "correct_empty": 74,
+        "wrong": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9921052631578947,
+      "SKU_precision": 0.9960369881109643,
+      "extra_boxes": 0,
+      "regressions": 0,
+      "new_empty_FP": 0,
+      "class_drop": [],
+      "passes_no_loss": true
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.9,
+        "margin": 0.15,
+        "recovery_prob": 0.9,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 754,
+        "correct_empty": 68,
+        "wrong": 3,
+        "false_positive": 6,
+        "miss": 3
+      },
+      "positive_recognition": 0.9921052631578947,
+      "SKU_precision": 0.9882044560943644,
+      "extra_boxes": 6,
+      "regressions": 0,
+      "new_empty_FP": 6,
+      "class_drop": [],
+      "passes_no_loss": false
+    },
+    {
+      "policy": {
+        "protect": 1.01,
+        "min_prob": 0.9,
+        "margin": 0.15,
+        "recovery_prob": 0.97,
+        "recover": true,
+        "strict_disagreement": true
+      },
+      "counts": {
+        "correct": 754,
+        "correct_empty": 71,
+        "wrong": 3,
+        "false_positive": 3,
+        "miss": 3
+      },
+      "positive_recognition": 0.9921052631578947,
+      "SKU_precision": 0.9921052631578947,
+      "extra_boxes": 3,
+      "regressions": 0,
+      "new_empty_FP": 3,
+      "class_drop": [],
+      "passes_no_loss": false
+    }
+  ],
+  "seconds": 19.75359034538269
+}

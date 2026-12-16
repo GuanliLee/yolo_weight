@@ -1,0 +1,25 @@
+{
+  "type": "Software smoke test, repeated same image; NOT a video accuracy measurement",
+  "image": "s3_44342337cbbab8b9_f001288",
+  "instantaneous_names": [
+    "ClipLight",
+    "ClipLight",
+    "ClipLight"
+  ],
+  "stable_after_three_calls": {
+    "status": "recognized",
+    "class_id": 41,
+    "votes": 3,
+    "valid_votes": 3,
+    "name": "ClipLight"
+  },
+  "reset_on_open": {
+    "timestamp": 0.3,
+    "instantaneous": null,
+    "stable": {
+      "status": "inactive",
+      "class_id": null
+    }
+  },
+  "passed": true
+}

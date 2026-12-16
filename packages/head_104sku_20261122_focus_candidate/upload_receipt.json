@@ -1,0 +1,15 @@
+{
+  "host": "INTERNAL_HOST",
+  "weight": "/srv/projects/shared/yolo_weight/yolo26m_head_104sku_20261122_focus_candidate.pt",
+  "support": "/srv/projects/shared/yolo_weight/head_104sku_20261122_focus_candidate",
+  "sha256": "79fa386f85a20635d90c97e957b63cab05e4f02cdb42937d962678dad3d62980",
+  "bytes": 44436777,
+  "class_count": 104,
+  "candidate_only": true,
+  "all_retention_gates_passed": false,
+  "old_weight_preserved": "/srv/projects/shared/yolo_weight/yolo26m_head_104sku_20261120_full_v1_best.pt",
+  "production_activated": false,
+  "existing_wrist_unchanged": true,
+  "upload_verified": true,
+  "model_inference_verified_on100_original129": true
+}

@@ -1,0 +1,15 @@
+{
+  "model": "yolo26m_isaac_real_104sku_20261124_best.pt",
+  "classes": 104,
+  "new_real_classes": 24,
+  "imgsz": 1280,
+  "confidence": 0.25,
+  "iou": 0.45,
+  "rect": false,
+  "end2end": false,
+  "max_det": 200,
+  "device": 0,
+  "old104_evaluation_imgsz": 960,
+  "no_API_needed_at_inference": true,
+  "production_activated": false
+}

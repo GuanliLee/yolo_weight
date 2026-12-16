@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "initial": {
+    "width": 1440,
+    "viewport": 1440,
+    "rows": 105,
+    "canvases": 8,
+    "stats": "2308\n本轮真实头部训练整图\n197\n新加入的独立训练录像\n104/104\n实际训练与验证类别\n90.5%\n最高分试用候选 · SKU召回率",
+    "decision": "最高分候选：SKU召回率90.5%、精确率90.4%。仍未完全满足其他类别及重点组不退步的要求，因此保留11/20权重，本轮权重单独作为试用候选归档。详见逐类结果与错误原图。"
+  },
+  "mobile": {
+    "width": 390,
+    "viewport": 390,
+    "offenders": []
+  },
+  "errors": [],
+  "regressionFilter": "1 / 2 · 11张",
+  "interactions": [
+    "search",
+    "table sorting",
+    "model switch",
+    "GT toggle",
+    "regression filter",
+    "pagination"
+  ]
+}

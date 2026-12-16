@@ -1,0 +1,16 @@
+腕部夹爪夹持物 YOLO v5 现场修复候选（2026-10-30）
+用途：识别实际夹住的42类商品，重点修复农夫山泉、桃汁、瓶装可乐、拿铁、华洋、LOT100及其易混淆商品；原71类ID保持不变。
+权重：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt
+配套目录：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5/（目录内也有同名权重）
+按整段录像分组、未加入训练的现场开发帧：v4 正确179/216、错类19；v5 正确202/216、错类9。正确要求SKU一致且框IoU≥0.50；这是开发回归结果，不是新的独立现场验收准确率。
+状态：候选版，正式验收未完成；开发保护条件通过情况见使用说明和评估JSON。
+剩余问题：现场开发图仍有9张错类、5张未识别；额外旧回归集合的空帧误报为v4 26/106 → v5 27/106。不能视作所有错误已解决。
+
+单图推理（先激活已有YOLO环境；closed只用于确实闭合的画面）：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5
+python infer.py /path/to/wrist_image.jpg --weights /srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt --gripper-state closed --device cpu --output /tmp/wrist_held_v5_image
+
+视频推理（必须提供真实同步夹爪状态）：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5
+python replay_confirmed.py --video /path/to/wrist_video.mp4 --states /path/to/gripper_states.jsonl --weights /srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt --device cpu --output /tmp/wrist_held_v5_video.jsonl
+视频/实时确认接口读取顶层 recognized、sku_id、sku_name；diagnostics中的instantaneous只是单帧候选。单图脚本只提供instantaneous诊断，不输出已确认的业务SKU。

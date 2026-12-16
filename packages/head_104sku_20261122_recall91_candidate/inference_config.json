@@ -1,0 +1,20 @@
+{
+  "kind": "direct",
+  "quality_weight": "head104_box_quality_20261122_best.pth",
+  "components": {
+    "main": {
+      "detector_weight": "yolo26m_head_104sku_20261122_recall91_candidate.pt",
+      "classifier_weight": "head104_sku_20261122_recall91_candidate.pth",
+      "quality_min": 0.35,
+      "policy": {
+        "switch_probability": 0.7,
+        "switch_margin": 0.2,
+        "detector_floor": 0.03,
+        "recovery_probability": 0.95,
+        "nms_iou": 0.7,
+        "containment": 0.9,
+        "reject_background": true
+      }
+    }
+  }
+}

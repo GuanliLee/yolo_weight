@@ -1,0 +1,16 @@
+{
+  "classes": 104,
+  "sim_classes": 24,
+  "old_replay_images": 3068,
+  "new_sim_train_images": 870,
+  "unique_train_images": 3938,
+  "sampled_entries": 4808,
+  "old_val_images": 129,
+  "sim_val_images": 15,
+  "sim_test_images": 15,
+  "API_independent_keyframes": 36,
+  "API_independent_val_test_images": 30,
+  "real500_not_used_in_sim_training": true,
+  "label_propagation_rejections": 30,
+  "evaluation_scope": "Original full images; only main shelf top3 rows scored for sim; separate original104-class full-image validation for retention"
+}

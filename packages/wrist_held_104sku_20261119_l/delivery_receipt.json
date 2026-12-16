@@ -1,0 +1,27 @@
+{
+  "completed": true,
+  "host": "INTERNAL_HOST",
+  "user": "ligl",
+  "weight": "/srv/projects/shared/yolo_weight/yolo26m_wrist_held_104sku_20261119_l_recommended.pt",
+  "bytes": 56504763,
+  "support_directory": "/srv/projects/shared/yolo_weight/wrist_held_104sku_20261119_l",
+  "files": [
+    "README.txt",
+    "classes104.json",
+    "inference_config.json",
+    "infer.py",
+    "requirements.txt",
+    "evaluation_results.json",
+    "training_args.yaml",
+    "training_audit.json",
+    "training_dataset_info.json"
+  ],
+  "model_version": "L",
+  "classes": 104,
+  "source": "/home/liguanli/wrist104_20261109/v7_clear104_20261111/runs/round_l_hard_emptyneg_20261119/weights/best.pt",
+  "copy_check": "SFTP completed byte count and destination size only; no model re-evaluation or fresh checksum pass",
+  "previous_evaluation_sha256": "75f523a8f444dc5788c234bc79f3bbdfec3319a142d6e8c8e73492e7c679f23d",
+  "activated": false,
+  "existing_weights_replaced": false,
+  "completed_unix": 1795146829.6986508
+}

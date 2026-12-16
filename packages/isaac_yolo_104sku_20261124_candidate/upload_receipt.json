@@ -1,0 +1,12 @@
+{
+  "host": "INTERNAL_HOST",
+  "weight": "/srv/projects/shared/yolo_weight/yolo26m_isaac_104sku_20261124_finetune_best.pt",
+  "destination": "/srv/projects/shared/yolo_weight/isaac_yolo_104sku_20261124_candidate",
+  "upload_verified": true,
+  "original_weight_unchanged": true,
+  "original_SHA256": "f21622b4234b3f49309d775a3c0e5ac096dcb40f7964a7cdf596dfa38d5d95cb",
+  "classes": 104,
+  "sim_training_classes": 24,
+  "recommended_imgsz": 1280,
+  "production_activated": false
+}

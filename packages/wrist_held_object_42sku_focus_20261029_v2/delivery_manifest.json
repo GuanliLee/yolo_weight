@@ -1,0 +1,54 @@
+{
+  "status": "delivered_candidate",
+  "target_host": "INTERNAL_HOST",
+  "target_weight": "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2_candidate.pt",
+  "target_package": "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2",
+  "source_weight": "/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/models/wrist_held_object_42sku_focus_20261029_v2_guarded_candidate.pt",
+  "training_unique_images": 1611,
+  "selected_training_epochs": 12,
+  "selected_method": "focus_classifier_rows_only",
+  "recommended_for_production_replacement": false,
+  "validation": {
+    "positive_targets": 91,
+    "baseline_correct": 74,
+    "candidate_correct": 84,
+    "baseline_wrong_class": 13,
+    "candidate_wrong_class": 6
+  },
+  "focus_validation": {
+    "positive_targets": 55,
+    "baseline_correct": 43,
+    "candidate_correct": 53
+  },
+  "regression": {
+    "positive_targets": 32,
+    "baseline_correct": 29,
+    "candidate_correct": 27,
+    "note": "Previously seen holdout reused as regression; not an independent final test"
+  },
+  "delivered_files": [
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2_candidate.pt",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/args.yaml",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/box_filter.py",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/box_filter_config.json",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/checkpoint_selection.json",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/classes.json",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/conservative_merge.py",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/dataset_summary.json",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/evaluate_focus_v2.py",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/evaluate_guarded.py",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/evaluation_summary.json",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/held_runtime.py",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/held_selector.py",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/infer.py",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/merge_plan.json",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/requirements.txt",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/sku42.json",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/train_focus_v2.py",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/train_guarded.py",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/training_audit.json",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/training_results.csv",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/使用说明.txt",
+    "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v2/同事转发说明.txt"
+  ]
+}

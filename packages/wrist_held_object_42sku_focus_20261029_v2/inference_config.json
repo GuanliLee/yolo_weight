@@ -1,0 +1,14 @@
+{
+  "weights": "../wrist_held_object_42sku_focus_20261029_v2_candidate.pt",
+  "status": "candidate_only_not_recommended_for_production_replacement",
+  "imgsz": 640,
+  "conf": 0.25,
+  "iou": 0.45,
+  "max_det": 100,
+  "rect": false,
+  "end2end": false,
+  "active_classes_file": "sku42.json",
+  "full_class_mapping_file": "classes.json",
+  "requires_actual_gripper_state": true,
+  "video_state_max_age_seconds": 1
+}

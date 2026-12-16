@@ -1,0 +1,819 @@
+[
+  {
+    "split": "field_dev",
+    "frame_id": "v5_4c26de6f68414ebb96714966a0d8145f_left_f001683",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_4c26de6f68414ebb96714966a0d8145f_left_f001683.jpg",
+    "source_group": "market2_uuid:4c26de6f68414ebb96714966a0d8145f",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 2,
+    "reference_box": [
+      172.8,
+      0.0,
+      640.0,
+      480.0
+    ],
+    "prediction": null,
+    "outcome": "no_detection",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_4f027fc33d694b47809512abdbf8d341_left_f001348",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_4f027fc33d694b47809512abdbf8d341_left_f001348.jpg",
+    "source_group": "market2_uuid:4f027fc33d694b47809512abdbf8d341",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 61,
+    "reference_box": [
+      208.0,
+      0.0,
+      531.84,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 10,
+      "confidence": 0.7520312666893005,
+      "xyxy": [
+        205.5181884765625,
+        0.0,
+        533.325439453125,
+        479.8944091796875
+      ],
+      "held_selection_score": 0.7999010934953631
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9876829215909236,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_4f027fc33d694b47809512abdbf8d341_left_f001559",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_4f027fc33d694b47809512abdbf8d341_left_f001559.jpg",
+    "source_group": "market2_uuid:4f027fc33d694b47809512abdbf8d341",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 61,
+    "reference_box": [
+      208.0,
+      0.0,
+      531.84,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 10,
+      "confidence": 0.6189576983451843,
+      "xyxy": [
+        206.99871826171875,
+        0.0,
+        532.9168701171875,
+        479.97808837890625
+      ],
+      "held_selection_score": 0.725440020033128
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9935786312388665,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_7396c2d56dea4de5babf8ac1cfe508cc_right_f001393",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_7396c2d56dea4de5babf8ac1cfe508cc_right_f001393.jpg",
+    "source_group": "market2_uuid:7396c2d56dea4de5babf8ac1cfe508cc",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 10,
+    "reference_box": [
+      233.6,
+      143.04,
+      501.76,
+      480.0
+    ],
+    "prediction": null,
+    "outcome": "no_detection",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_7396c2d56dea4de5babf8ac1cfe508cc_right_f001617",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_7396c2d56dea4de5babf8ac1cfe508cc_right_f001617.jpg",
+    "source_group": "market2_uuid:7396c2d56dea4de5babf8ac1cfe508cc",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 10,
+    "reference_box": [
+      233.6,
+      142.08,
+      501.76,
+      480.0
+    ],
+    "prediction": null,
+    "outcome": "no_detection",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_88151dcd22d64f0d99a8c7136ec53a0d_right_f001677",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_88151dcd22d64f0d99a8c7136ec53a0d_right_f001677.jpg",
+    "source_group": "market2_uuid:88151dcd22d64f0d99a8c7136ec53a0d",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 64,
+    "reference_box": [
+      206.72,
+      189.12,
+      546.56,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 24,
+      "confidence": 0.7156090140342712,
+      "xyxy": [
+        207.89752197265625,
+        179.29583740234375,
+        560.0323486328125,
+        480.0
+      ],
+      "held_selection_score": 0.7859665524501067
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9273207486462244,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_bf075a65020948839e2566ac031c035f_left_f001371",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_bf075a65020948839e2566ac031c035f_left_f001371.jpg",
+    "source_group": "market2_uuid:bf075a65020948839e2566ac031c035f",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 59,
+    "reference_box": [
+      192.0,
+      0.0,
+      629.76,
+      480.0
+    ],
+    "prediction": null,
+    "outcome": "no_detection",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_c7bdac8096c543c1ad1b937b5049bc5e_left_f001652",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_c7bdac8096c543c1ad1b937b5049bc5e_left_f001652.jpg",
+    "source_group": "market2_uuid:c7bdac8096c543c1ad1b937b5049bc5e",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 63,
+    "reference_box": [
+      222.08,
+      0.0,
+      554.24,
+      480.0
+    ],
+    "prediction": null,
+    "outcome": "no_detection",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_d218adbfc78b4d6e9b581318e8eb220a_right_f001432",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_d218adbfc78b4d6e9b581318e8eb220a_right_f001432.jpg",
+    "source_group": "market2_uuid:d218adbfc78b4d6e9b581318e8eb220a",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 15,
+    "reference_box": [
+      163.84,
+      168.96,
+      640.0,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 19,
+      "confidence": 0.2648772597312927,
+      "xyxy": [
+        162.6141357421875,
+        170.78662109375,
+        635.1430053710938,
+        480.0
+      ],
+      "held_selection_score": 0.5707203757304412
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9814749882631647,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_d218adbfc78b4d6e9b581318e8eb220a_right_f001590",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_d218adbfc78b4d6e9b581318e8eb220a_right_f001590.jpg",
+    "source_group": "market2_uuid:d218adbfc78b4d6e9b581318e8eb220a",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 15,
+    "reference_box": [
+      161.92,
+      168.0,
+      640.0,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 19,
+      "confidence": 0.27716031670570374,
+      "xyxy": [
+        160.66864013671875,
+        165.7640380859375,
+        637.1339721679688,
+        480.0
+      ],
+      "held_selection_score": 0.5788790587049265
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9843975958053581,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_d218adbfc78b4d6e9b581318e8eb220a_right_f001748",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_d218adbfc78b4d6e9b581318e8eb220a_right_f001748.jpg",
+    "source_group": "market2_uuid:d218adbfc78b4d6e9b581318e8eb220a",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 15,
+    "reference_box": [
+      161.92,
+      161.76,
+      640.0,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 19,
+      "confidence": 0.38299432396888733,
+      "xyxy": [
+        164.02288818359375,
+        162.7457275390625,
+        635.46923828125,
+        480.0
+      ],
+      "held_selection_score": 0.6346688338197195
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9830699379434186,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_f7be695ff337467bbaeb847e162929f0_right_f001859",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_f7be695ff337467bbaeb847e162929f0_right_f001859.jpg",
+    "source_group": "market2_uuid:f7be695ff337467bbaeb847e162929f0",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 52,
+    "reference_box": [
+      266.24,
+      37.92,
+      586.24,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 56,
+      "confidence": 0.5167276263237,
+      "xyxy": [
+        263.1412353515625,
+        40.63848876953125,
+        588.14892578125,
+        479.24609375
+      ],
+      "held_selection_score": 0.6360356378074513
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9769766726315572,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_f7be695ff337467bbaeb847e162929f0_right_f002029",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_f7be695ff337467bbaeb847e162929f0_right_f002029.jpg",
+    "source_group": "market2_uuid:f7be695ff337467bbaeb847e162929f0",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 52,
+    "reference_box": [
+      263.04,
+      38.88,
+      585.6,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 56,
+      "confidence": 0.8068209886550903,
+      "xyxy": [
+        264.112548828125,
+        36.15007019042969,
+        586.7147827148438,
+        478.44207763671875
+      ],
+      "held_selection_score": 0.7941376499760534
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9836788279457666,
+    "sku_only_correct": false
+  },
+  {
+    "split": "field_dev",
+    "frame_id": "v5_f7be695ff337467bbaeb847e162929f0_right_f002199",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/field_dev/v5_f7be695ff337467bbaeb847e162929f0_right_f002199.jpg",
+    "source_group": "market2_uuid:f7be695ff337467bbaeb847e162929f0",
+    "origin": "v5_field_blind_annotation",
+    "class_id": 52,
+    "reference_box": [
+      266.24,
+      36.96,
+      588.16,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 7,
+      "confidence": 0.37465059757232666,
+      "xyxy": [
+        262.712890625,
+        37.6453857421875,
+        589.3424682617188,
+        480.0
+      ],
+      "held_selection_score": 0.5589091094640585
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9840785386101041,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "s3_b5f29ce659811391_f001622",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/s3_b5f29ce659811391_f001622.jpg",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_17/episode.hdf5",
+    "origin": "retained_v4_v3_v2_baseline_dataset_v1",
+    "class_id": 21,
+    "reference_box": [
+      110.72,
+      104.64,
+      640.0,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 17,
+      "confidence": 0.5018222332000732,
+      "xyxy": [
+        106.1875,
+        98.85247802734375,
+        640.0,
+        478.868408203125
+      ],
+      "held_selection_score": 0.7244305729866028
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9735344944067564,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "s3_a248f111feb08f53_f001228",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/s3_a248f111feb08f53_f001228.jpg",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261023_1110_8888/20261023_8888_29/episode.hdf5",
+    "origin": "retained_v4_v3_v2_baseline_dataset_v1",
+    "class_id": 22,
+    "reference_box": [
+      193.92,
+      0.0,
+      576.0,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 59,
+      "confidence": 0.6230476498603821,
+      "xyxy": [
+        193.05035400390625,
+        0.03839111328125,
+        588.4600830078125,
+        480.0
+      ],
+      "held_selection_score": 0.7457648944396239
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9662141388064217,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "s3_44498d3085e3dce2_f001523",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/s3_44498d3085e3dce2_f001523.jpg",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261023_1110_8888/20261023_8888_7.partial/episode.hdf5",
+    "origin": "retained_v4_v3_v2_baseline_dataset_v1",
+    "class_id": 56,
+    "reference_box": [
+      104.32,
+      46.08,
+      496.0,
+      480.0
+    ],
+    "prediction": null,
+    "outcome": "no_detection",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "focus_50e0e6f8b04e4602_f001271",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/focus_50e0e6f8b04e4602_f001271.jpg",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_20/episode.hdf5",
+    "origin": "retained_v4_v3_v2_focus_supplement_v2",
+    "class_id": 40,
+    "reference_box": [
+      271.36,
+      83.04,
+      488.32,
+      480.0
+    ],
+    "prediction": null,
+    "outcome": "no_detection",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "focus_50e0e6f8b04e4602_f001487",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/focus_50e0e6f8b04e4602_f001487.jpg",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_20/episode.hdf5",
+    "origin": "retained_v4_v3_v2_focus_supplement_v2",
+    "class_id": 40,
+    "reference_box": [
+      270.72,
+      82.08,
+      487.68,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 41,
+      "confidence": 0.6423742175102234,
+      "xyxy": [
+        269.2880859375,
+        82.74751281738281,
+        490.11492919921875,
+        479.65081787109375
+      ],
+      "held_selection_score": 0.6622985057860765
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9800228152102207,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "v3_0a8f18e6d32171dd_f000099",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/v3_0a8f18e6d32171dd_f000099.jpg",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000091/episode.hdf5",
+    "origin": "retained_v4_v3_v3_direct_annotation",
+    "class_id": null,
+    "reference_box": null,
+    "prediction": {
+      "class_id": 2,
+      "confidence": 0.5524113774299622,
+      "xyxy": [
+        204.15460205078125,
+        1.6011962890625,
+        548.0360717773438,
+        479.7666015625
+      ],
+      "held_selection_score": 0.6986422517510036
+    },
+    "outcome": "false_positive_empty",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "v3_b9030c2f82e7a5c4_f000115",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/v3_b9030c2f82e7a5c4_f000115.jpg",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000153/episode.hdf5",
+    "origin": "retained_v4_v3_v3_direct_annotation",
+    "class_id": null,
+    "reference_box": null,
+    "prediction": {
+      "class_id": 10,
+      "confidence": 0.665267825126648,
+      "xyxy": [
+        233.4822998046875,
+        2.0782470703125,
+        528.26318359375,
+        480.0
+      ],
+      "held_selection_score": 0.7284796719367688
+    },
+    "outcome": "false_positive_empty",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "v4_3dcd8824eed0f13b_f000116",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/v4_3dcd8824eed0f13b_f000116.jpg",
+    "source_group": "/data/zerith_data/20261021_scene203/episode_000156/episode.hdf5",
+    "origin": "retained_v4_v4_direct_annotation",
+    "class_id": null,
+    "reference_box": null,
+    "prediction": {
+      "class_id": 35,
+      "confidence": 0.8541412353515625,
+      "xyxy": [
+        219.7689208984375,
+        101.10835266113281,
+        561.6847534179688,
+        480.0
+      ],
+      "held_selection_score": 0.8535981691800631
+    },
+    "outcome": "false_positive_empty",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "v4_6d676d56e2b77436_f000109",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/v4_6d676d56e2b77436_f000109.jpg",
+    "source_group": "/data/zerith_data/20261024_scene401/episode_000061/episode.hdf5",
+    "origin": "retained_v4_v4_direct_annotation",
+    "class_id": null,
+    "reference_box": null,
+    "prediction": {
+      "class_id": 4,
+      "confidence": 0.509463369846344,
+      "xyxy": [
+        213.6661376953125,
+        46.33282470703125,
+        536.385986328125,
+        480.0
+      ],
+      "held_selection_score": 0.662935513487229
+    },
+    "outcome": "false_positive_empty",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "v4_88ed36274e29dc37_f000101",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/v4_88ed36274e29dc37_f000101.jpg",
+    "source_group": "/data/zerith_data/20261017_scene101/episode_000056/episode.hdf5",
+    "origin": "retained_v4_v4_direct_annotation",
+    "class_id": null,
+    "reference_box": null,
+    "prediction": {
+      "class_id": 62,
+      "confidence": 0.34976717829704285,
+      "xyxy": [
+        191.1774444580078,
+        154.2202911376953,
+        473.38909912109375,
+        480.0
+      ],
+      "held_selection_score": 0.545889968253099
+    },
+    "outcome": "false_positive_empty",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "v4_d8f17921a5fbb85f_f000111",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/v4_d8f17921a5fbb85f_f000111.jpg",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000150/episode.hdf5",
+    "origin": "retained_v4_v4_direct_annotation",
+    "class_id": null,
+    "reference_box": null,
+    "prediction": {
+      "class_id": 10,
+      "confidence": 0.5446017980575562,
+      "xyxy": [
+        197.08396911621094,
+        12.77642822265625,
+        500.54345703125,
+        480.0
+      ],
+      "held_selection_score": 0.6683719657934629
+    },
+    "outcome": "false_positive_empty",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "old_dev",
+    "frame_id": "v4_daa302f994fcd603_f000148",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/val/v4_daa302f994fcd603_f000148.jpg",
+    "source_group": "/data/zerith_data/20261017_scene103/episode_000469/episode.hdf5",
+    "origin": "retained_v4_v4_direct_annotation",
+    "class_id": 49,
+    "reference_box": [
+      204.8,
+      0.0,
+      640.0,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 48,
+      "confidence": 0.6306818127632141,
+      "xyxy": [
+        201.87353515625,
+        1.7319183349609375,
+        640.0,
+        480.0
+      ],
+      "held_selection_score": 0.7436008130128567
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9897602934599562,
+    "sku_only_correct": false
+  },
+  {
+    "split": "legacy",
+    "frame_id": "s3_609034b74cc2aadf_f001231",
+    "image": "/opt/shared_assets/ligl/wrist42_held_20261029/images/selected/s3_609034b74cc2aadf_f001231.jpg",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261022_1048_9090/20261022_9090_2/episode.hdf5",
+    "origin": "observed_legacy",
+    "class_id": 4,
+    "reference_box": [
+      181.12,
+      0.0,
+      640.0,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 15,
+      "confidence": 0.5082764625549316,
+      "xyxy": [
+        182.436279296875,
+        1.6183319091796875,
+        636.0755615234375,
+        480.0
+      ],
+      "held_selection_score": 0.690295122219966
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9852463086893876,
+    "sku_only_correct": false
+  },
+  {
+    "split": "legacy",
+    "frame_id": "s3_edd52d3f6c9c75a3_f001359",
+    "image": "/opt/shared_assets/ligl/wrist42_held_20261029/images/selected/s3_edd52d3f6c9c75a3_f001359.jpg",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_11/episode.hdf5",
+    "origin": "observed_legacy",
+    "class_id": 35,
+    "reference_box": [
+      179.2,
+      70.08,
+      640.0,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 39,
+      "confidence": 0.877642035484314,
+      "xyxy": [
+        178.61529541015625,
+        94.65838623046875,
+        637.341796875,
+        479.6171875
+      ],
+      "held_selection_score": 0.8957347112604314
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9325784640404291,
+    "sku_only_correct": false
+  },
+  {
+    "split": "legacy",
+    "frame_id": "s3_7ca239796bfdb406_f001692",
+    "image": "/opt/shared_assets/ligl/wrist42_held_20261029/images/selected/s3_7ca239796bfdb406_f001692.jpg",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261023_1505_9099/20261023_9099_15/episode.hdf5",
+    "origin": "observed_legacy",
+    "class_id": 39,
+    "reference_box": [
+      302.08,
+      0.0,
+      640.0,
+      480.0
+    ],
+    "prediction": null,
+    "outcome": "no_detection",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "legacy",
+    "frame_id": "s3_b49375a9601ebcea_f001387",
+    "image": "/opt/shared_assets/ligl/wrist42_held_20261029/images/selected/s3_b49375a9601ebcea_f001387.jpg",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261023_1110_8888/20261023_8888_4/episode.hdf5",
+    "origin": "observed_legacy",
+    "class_id": 46,
+    "reference_box": [
+      202.88,
+      62.88,
+      588.8,
+      480.0
+    ],
+    "prediction": {
+      "class_id": 47,
+      "confidence": 0.5715253353118896,
+      "xyxy": [
+        199.56536865234375,
+        60.67095947265625,
+        589.9312744140625,
+        480.0
+      ],
+      "held_selection_score": 0.7127292935664837
+    },
+    "outcome": "wrong_class",
+    "iou": 0.9834028890291232,
+    "sku_only_correct": false
+  },
+  {
+    "split": "legacy",
+    "frame_id": "s3_d00d6ae8f4ba8624_f001562",
+    "image": "/opt/shared_assets/ligl/wrist42_held_20261029/images/selected/s3_d00d6ae8f4ba8624_f001562.jpg",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_32/episode.hdf5",
+    "origin": "observed_legacy",
+    "class_id": 62,
+    "reference_box": [
+      69.76,
+      129.12,
+      640.0,
+      480.0
+    ],
+    "prediction": null,
+    "outcome": "no_detection",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "observed_v3",
+    "frame_id": "v3_498e361da9366820_f000088",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/observed_v3_test/v3_498e361da9366820_f000088.jpg",
+    "source_group": "/data/zerith_data/20261017_scene103/episode_000467/episode.hdf5",
+    "origin": "retained_v4_v3_v3_direct_annotation",
+    "class_id": null,
+    "reference_box": null,
+    "prediction": {
+      "class_id": 49,
+      "confidence": 0.6321468949317932,
+      "xyxy": [
+        242.94256591796875,
+        104.0093994140625,
+        640.0,
+        479.9078369140625
+      ],
+      "held_selection_score": 0.714696882555533
+    },
+    "outcome": "false_positive_empty",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "observed_v3",
+    "frame_id": "v3_9adf947b4ad444c4_f000089",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/observed_v3_test/v3_9adf947b4ad444c4_f000089.jpg",
+    "source_group": "/data/zerith_data/20261015_scene103/episode_000132/episode.hdf5",
+    "origin": "retained_v4_v3_v3_direct_annotation",
+    "class_id": null,
+    "reference_box": null,
+    "prediction": {
+      "class_id": 39,
+      "confidence": 0.7040327787399292,
+      "xyxy": [
+        224.19464111328125,
+        72.73228454589844,
+        564.210693359375,
+        479.34423828125
+      ],
+      "held_selection_score": 0.7671467189043244
+    },
+    "outcome": "false_positive_empty",
+    "iou": null,
+    "sku_only_correct": false
+  },
+  {
+    "split": "observed_v3",
+    "frame_id": "v3_e3ec09b562f4b4b1_f000092",
+    "image": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/dataset_v5/images/observed_v3_test/v3_e3ec09b562f4b4b1_f000092.jpg",
+    "source_group": "/data/zerith_data/20261017_scene103/episode_000430/episode.hdf5",
+    "origin": "retained_v4_v3_v3_direct_annotation",
+    "class_id": null,
+    "reference_box": null,
+    "prediction": {
+      "class_id": 44,
+      "confidence": 0.9126636981964111,
+      "xyxy": [
+        184.6263427734375,
+        1.1367645263671875,
+        637.0411987304688,
+        480.0
+      ],
+      "held_selection_score": 0.9111287291233358
+    },
+    "outcome": "false_positive_empty",
+    "iou": null,
+    "sku_only_correct": false
+  }
+]

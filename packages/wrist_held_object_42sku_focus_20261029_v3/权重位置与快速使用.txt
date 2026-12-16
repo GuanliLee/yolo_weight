@@ -1,0 +1,8 @@
+最新 v3 权重已同时放在本目录和上一级 yolo_weight 目录。
+本目录权重：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3/wrist_held_object_42sku_focus_20261029_v3_candidate.pt
+用途：腕部夹爪实际夹持物识别。
+状态：候选版；空夹爪误报下降，但旧回归仍有退步，暂不替换正式版。
+在已配置 YOLO 的环境运行：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3
+python infer.py /path/to/wrist_image.jpg --gripper-state closed --device cpu --output /tmp/wrist_held_v3_image
+closed 仅用于真实闭合的夹爪状态。详见使用说明.txt。

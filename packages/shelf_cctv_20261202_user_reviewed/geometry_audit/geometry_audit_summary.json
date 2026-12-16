@@ -1,0 +1,18 @@
+{
+  "front_box_count": 336,
+  "empty_or_invalid_front_boxes": 0,
+  "pair_IoU_over_point1": [
+    [
+      "scene_20261202_141722_197992",
+      "r1_c10",
+      "r1_c11",
+      0.11162685384354126
+    ]
+  ],
+  "front_not_contained98pct_in_group": [],
+  "visually_checked_representative_scenes": 7,
+  "visually_checked_rows": 21,
+  "important_limitation": "Only one front object per slot is boxed; additional clear objects within same SKU group remain unlabelled. group_bbox describes merchandise cluster, not a single YOLO object.",
+  "recommended_training": "Reuse front boxes as clear anchors; obtain distinct per-instance labels for additional visible units or train only isolated/masked reviewed crops. Do not use group_bbox as a bottle box and do not treat unlabelled rear/neighbor goods as background.",
+  "identity_note": "User-provided corrected classes override all old API labels; repeated identity labels in different slots are allowed."
+}

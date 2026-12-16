@@ -1,0 +1,7 @@
+新增两版腕部模型，原有三个模型保持不变。
+
+1. wrist_general_42sku_20261028_best.pt：昨晚优化后的腕部通用商品检测推荐权重，原名wrist71_sku42_round3_recommended.pt。配套目录：wrist_general_42sku_20261028/。
+2. wrist_held_object_42sku_20261029_best.pt：今天的夹持物识别专项权重，原名wrist71_held42_native_v1.pt。配套目录：wrist_held_object_42sku_20261029/。
+
+两个子目录均提供类别表、活动SKU表、训练参数、推理脚本、配置及使用说明。保留权重在上级、脚本在子目录的相对位置。
+按用户要求跳过哈希核对；本次不修改原三个模型及其脚本，不安装系统依赖或配置HTTP服务。

@@ -1,0 +1,38 @@
+{
+  "physical_gpu": 6,
+  "allocated_gpu_count": 1,
+  "gpu_scheduler_allowed": "H200-5",
+  "active_classes": 104,
+  "deferred_ids": [],
+  "initial": "runs/round_k_more_emptyneg_20261119/weights/best.pt",
+  "teacher": "/home/liguanli/wrist104_20261109/v7_clear104_20261111/models/round_e_focuscrop_20261113_epoch03.pt",
+  "all104_output_rows_trainable": true,
+  "new_only_rows": null,
+  "classification_features_trainable": true,
+  "early_backbone_and_box_head_parameters_frozen": true,
+  "late_neck_blocks_trainable": [
+    16,
+    19,
+    22
+  ],
+  "box_outputs_can_change_via_neck": true,
+  "BN_frozen": true,
+  "teacher_only_when_correct_in_GT": true,
+  "teacher_weight": 3.0,
+  "positive_confidence_floor_weight": 1.5,
+  "positive_confidence_floor": "min(correct teacher confidence, 0.5); never applied when teacher class disagrees with GT",
+  "classification_feature_blocks": [
+    0,
+    1
+  ],
+  "ranking_weight": 0.5,
+  "empty_penalty_weight": 0.5,
+  "label_source": "High-confidence GPT-6.1-Sol API annotations with visual reference review; not human gold",
+  "strict_new_real_clear_data": false,
+  "dataset": "round_l_20261119/dataset_l_expanded_reviewed104",
+  "new_strict_training_images": 0,
+  "new_focus_crop_training_images": 0,
+  "new_api_annotated_training_images": 0,
+  "new_training_images_total": 0,
+  "external_voting_unchanged": true
+}

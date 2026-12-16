@@ -1,0 +1,37 @@
+{
+  "source": "F:\\CodexArtifacts\\lgl\\isaac_joint_supplement_20261124\\main_shelf_refined_20261124_v2",
+  "unchanged_release_files": {
+    "classes104.json": {
+      "sha256": "ad7767a68060ca1a9655642a21ff8c1c631b8443bc8382a67d9766cba87f92c9",
+      "bytes": 2760
+    },
+    "inference_config.json": {
+      "sha256": "9bf5599e80d1f931fd47fc0da002bf4737375f7b7bbb6749e8260d284d0dfa76",
+      "bytes": 1028
+    },
+    "real_sku_recognizer.py": {
+      "sha256": "938e7f2734f35241683b1d47ab68a134f0c2c1224495cf0ebc64db7d53a83a9b",
+      "bytes": 7784
+    },
+    "shelf_sku_refiner.py": {
+      "sha256": "ac7633b3624ce9194f3e083fe29f8689a2fae5e84c04f58cbf6eae9d1ce93f38",
+      "bytes": 6652
+    },
+    "sku_classifier.py": {
+      "sha256": "47e9d3d8515a17d96e933053caeebdfe8d19019d0912ded6f6d84a0be2e43b6f",
+      "bytes": 1506
+    },
+    "yolo26m_real_proposals_01.pt": {
+      "sha256": "3ddf7b44598d9c4a2f82331e6dae003056ae854968c620b914ffef847aa53306",
+      "bytes": 44506271
+    },
+    "sku104_real_appearance_20261124.pth": {
+      "sha256": "674ea607ada6ecaf9bd735a47fd5a4e74a987394c3196a44c9d1663043142fb2",
+      "bytes": 16866351
+    },
+    "MODEL_PROVENANCE.json": {
+      "sha256": "efa08b47f163890dba4394049558711f9b5a05bada68b9bba12c1c339fb50829",
+      "bytes": 23289
+    }
+  }
+}

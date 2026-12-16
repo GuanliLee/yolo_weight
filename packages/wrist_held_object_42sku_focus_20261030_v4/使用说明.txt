@@ -1,0 +1,33 @@
+腕部夹爪夹持物识别 v4（2026-10-30）已放到 10.101。用途：识别夹爪实际夹住的42类商品，继续补强橙汁、键盘清洁工具、阅读灯、毛巾和乐事，并检查其他商品是否退步。状态：候选版，尚未完成现场正式验收。
+权重：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261030_v4_candidate.pt
+配套目录：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261030_v4/（目录内也有同名权重）
+旧验证夹持目标：v3 84/91，v4 84/91；本轮留出测试：v1 159/170、v3 153/170、v4 160/170。正确要求类别正确且框 IoU≥0.50。结果只代表这些离线样本。
+
+单图命令（先激活现有 YOLO 环境，closed 仅用于真实闭合状态）：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261030_v4
+python infer.py /path/to/wrist_image.jpg --weights /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261030_v4_candidate.pt --gripper-state closed --device cpu --output /tmp/wrist_held_v4_image
+
+视频命令（真实同步夹爪状态 + 多帧确认）：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261030_v4
+python replay_confirmed.py --video /path/to/wrist_video.mp4 --states /path/to/gripper_states.jsonl --weights /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261030_v4_candidate.pt --device cpu --output /tmp/wrist_held_v4_video.jsonl
+业务只读取顶层 recognized、sku_id、sku_name；diagnostics 中的 instantaneous 是单帧候选。
+
+训练记录
+唯一训练图 2365 张，新增 567 张；开发验证 188 张，已观察的 v3 测试 70 张，本轮最终留出 276 张。每轮平衡采样 6584 条，其中空夹爪 658 条；重复采样不是新增照片。新增候选1069帧，模型辅助标注，视觉抽查441帧，保留可靠身份/范围及状态筛选。来源分组无已记录交叉。
+先完成两组12轮分类分支训练（蒸馏权重0.2与1.0），再追加仅分类输出层及小幅解冻后端融合层两组各8轮的对比。后端融合层试验使用固定原版完整模型提供正确目标蒸馏与特征保持约束。所有试验保留BN运行统计、71个原始类别ID，启用42类。最终选择：head_kd02_e12_best。最终微调方式以 training_audit.json 为准；全试验记录见evaluation_summary.json的training_trials。
+
+发布判断
+{"development_and_observed_regression": false, "final_not_worse_than_all_baselines": true, "final_positive_coverage_42_classes": false, "new_live_recordings_available": false, "live_robot_acceptance_completed": false}
+开发门槛：{"old_validation": true, "old_other": true, "legacy": false, "legacy_no_new_errors": false, "keyboard": false, "dev_correct": true, "dev_wrong": true, "dev_empty": true, "observed_v3_test": true}
+最终测试缺少可靠正样本的类别：Robuk Velvet Latte。
+本轮没有10月29–30日新现场录像，也未完成实机测试；闭合抓空、滑落、不同现场光照等情况仍需新数据。所有新增空帧的记录状态均不在闭合终点附近，不能证明已解决闭合抓空。状态接入只负责门控，不等同于抓取成功。
+最终留出来源在已知旧清单中未出现，但不是新录制现场视频，不能排除更早且未记录的预训练曝光。一个来源的多帧相互关联，标签不是全量独立人工金标准。旧回归和v3测试明确作为已观察开发保护集，不能再称作全新测试。本轮最终留出只在全部选型结束并固定权重后评估，之后没有据此重新选模型。
+
+推理与接入
+imgsz=640、conf=0.25、NMS IoU=0.45、rect=False、end2end=False；固定去重和夹爪区域选择。单图 infer.py 仅做候选识别，时序接入使用 ConfirmedHeldRecognizer 或 replay_confirmed.py。
+状态 JSONL 示例：{"timestamp":0.0,"gripper_closed":false}。时间为视频起点后的秒数且严格递增；实时接口必须使用与帧相同的时钟。状态必须来自实际控制器，不能整段假定 closed。状态超过1秒、缺失、来自未来或张开时不输出确认SKU；张开会清空历史。连续一致识别至少3票，0.8秒窗口，达到70%后确认；当前帧漏检不复用旧SKU。这些是软件规则，未量化现场准确率和延迟。
+10.101系统Python未预装YOLO，请使用已配置的PyTorch/Ultralytics环境。训练环境Ultralytics8.4.90、PyTorch2.7。无已分配GPU时使用cpu。视频输出以独占创建写入，避免误覆盖旧结果；再次运行请换输出文件名。
+
+正式通用权重：/srv/projects/shared/yolo_weight/wrist_general_42sku_20261028_best.pt
+正式夹持权重：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_20261029_best.pt
+v1/v2/v3均保留。训练及评估源脚本中的路径指向10.102，仅用于复现追溯。

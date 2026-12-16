@@ -1,0 +1,62 @@
+Selected validation candidate: native_final_test
+Validation metrics:
+{
+  "old104": {
+    "correct": 1071,
+    "known_objects": 1169,
+    "wrong": 33,
+    "miss": 65,
+    "extra_false_detections": 69,
+    "SKU_precision": 0.9130434782608695
+  },
+  "real": {
+    "correct": 278,
+    "known_objects": 480,
+    "wrong": 69,
+    "miss": 133,
+    "extra_false_detections": 65,
+    "SKU_precision": 0.6747572815533981
+  },
+  "sim": {
+    "correct": 659,
+    "known_objects": 720,
+    "wrong": 38,
+    "miss": 23,
+    "extra_false_detections": 78,
+    "SKU_precision": 0.8503225806451613
+  }
+}
+Independent test metrics:
+{
+  "real": {
+    "correct": 297,
+    "known_objects": 480,
+    "wrong": 41,
+    "miss": 142,
+    "extra_false_detections": 74,
+    "SKU_precision": 0.720873786407767
+  },
+  "sim": {
+    "correct": 655,
+    "known_objects": 720,
+    "wrong": 50,
+    "miss": 15,
+    "extra_false_detections": 98,
+    "SKU_precision": 0.8156911581569116
+  }
+}
+Per-SKU validation regressions vsV1:
+{
+  "old104": [
+    "Izze Grapefruit",
+    "Minute Maid Lemonade",
+    "Red Bull"
+  ],
+  "real": [
+    "Pepsi"
+  ],
+  "sim": [
+    "Itoen Oolong",
+    "Miranda Peach"
+  ]
+}

@@ -1,0 +1,730 @@
+[
+  {
+    "class_id": 0,
+    "SKU": "Fanta Grape",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010508.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_000.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 1,
+    "SKU": "If Coconut",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010490.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_001.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 2,
+    "SKU": "Tropicana",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010453.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_002.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 3,
+    "SKU": "Daily C Grape Juice",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010431.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_003.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 4,
+    "SKU": "AD Calcium Milk",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010506.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_004.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 5,
+    "SKU": "Aojiru",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010500.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_005.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 6,
+    "SKU": "Pepsi Real Sugar",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010445.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_006.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 7,
+    "SKU": "Wanglaoji",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010491.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_007.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 8,
+    "SKU": "Yili Peach Yogurt",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010513.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_008.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 9,
+    "SKU": "Vita Coconut",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010448.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_009.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 10,
+    "SKU": "Daily C Orange Juice",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010457.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_010.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 11,
+    "SKU": "HK Orange Fanta",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010489.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_011.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 12,
+    "SKU": "Robuk Velvet Latte",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010493.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_012.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 13,
+    "SKU": "NEVER Coconut Latte",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010516.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_013.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 14,
+    "SKU": "Nongfu Spring",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010505.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_014.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 15,
+    "SKU": "Sprite",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010494.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_015.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 16,
+    "SKU": "Dahongpao Milk Tea",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010487.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_016.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 17,
+    "SKU": "Coca-Cola",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010428.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_017.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 18,
+    "SKU": "Ginger Ale",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010523.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_018.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 19,
+    "SKU": "Pepsi",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010446.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_019.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 20,
+    "SKU": "Yili Strawberry Yogurt",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010509.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_020.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 21,
+    "SKU": "Fanta Strawberry",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010497.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_021.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 22,
+    "SKU": "Bottled Coca-Cola",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010492.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_022.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 23,
+    "SKU": "Schweppes C",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010501.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_023.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 24,
+    "SKU": "MM Yellow",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010462.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_024.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 25,
+    "SKU": "Warheads Watermelon",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010526.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_025.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 26,
+    "SKU": "Warheads Blue Raspberry",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010519.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_026.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 27,
+    "SKU": "Warheads Mixed",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010521.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_027.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 28,
+    "SKU": "Mirinda Orange",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010515.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_028.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 29,
+    "SKU": "Mirinda Apple",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010432.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_029.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 30,
+    "SKU": "MM Red",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010483.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_030.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 31,
+    "SKU": "Frozen Pear",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010525.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_031.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 32,
+    "SKU": "Fanta Mixed Berry",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010517.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_032.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 33,
+    "SKU": "Arizona Lemon Tea",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010520.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_033.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 34,
+    "SKU": "Wangzai Milk",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010437.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_034.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 35,
+    "SKU": "WeatherClock",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010495.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_035.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 36,
+    "SKU": "Sprite Cherry Lime",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010518.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_036.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 37,
+    "SKU": "Arizona Fruit Punch",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010524.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_037.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 38,
+    "SKU": "Fanta Pineapple",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010510.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_038.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 39,
+    "SKU": "PandaTowel",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010452.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_039.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 40,
+    "SKU": "KeyCleanTool",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010455.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_040.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 41,
+    "SKU": "ClipLight",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010454.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_041.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 42,
+    "SKU": "DeskMetalStand",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010522.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_042.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 43,
+    "SKU": "RoseSachet",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010502.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_043.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 44,
+    "SKU": "LuckyTowel",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010451.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_044.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 45,
+    "SKU": "LeafSpoon",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010499.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_045.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 46,
+    "SKU": "HandFan",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010481.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_046.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 47,
+    "SKU": "FoldCup",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010498.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_047.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 48,
+    "SKU": "Lays Original",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010458.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_048.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 49,
+    "SKU": "Lays Cucumber",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010456.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_049.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 50,
+    "SKU": "Lays Barbecue",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010425.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_050.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 51,
+    "SKU": "Danisa Cookies",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010482.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_051.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 52,
+    "SKU": "Pocky Chocolate",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010444.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_052.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 53,
+    "SKU": "RITZ Crackers",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010433.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_053.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 54,
+    "SKU": "Fruit Roll-ups",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010434.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_054.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 55,
+    "SKU": "LOT100 Mango",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010426.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_055.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 56,
+    "SKU": "LOT100 Mixed Fruit",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010443.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_056.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 57,
+    "SKU": "LOT100 Grape",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010442.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_057.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 58,
+    "SKU": "Panda Toy",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010435.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_058.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 59,
+    "SKU": "Itoen Oolong",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010503.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_059.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 60,
+    "SKU": "Cestbon",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010486.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_060.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 61,
+    "SKU": "Minute Maid Peach",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010507.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_061.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 62,
+    "SKU": "Miranda Peach",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010504.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_062.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 63,
+    "SKU": "Ganten",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010496.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_063.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 64,
+    "SKU": "Huayang Soda",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010439.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_064.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 65,
+    "SKU": "Yineng Juice",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010514.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_065.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 66,
+    "SKU": "Arizona Green Tea",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010488.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_066.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 67,
+    "SKU": "Arizona Arnold",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010512.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_067.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 68,
+    "SKU": "Arizona Mango",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010430.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_068.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 69,
+    "SKU": "Arizona Watermelon",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010440.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_069.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 70,
+    "SKU": "Arizona Raspberry Tea",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010511.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_070.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 71,
+    "SKU": "Dr Pepper Soda",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010469.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_071.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 72,
+    "SKU": "Dr Pepper Zero Sugar",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010470.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_072.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 73,
+    "SKU": "Liquid Death Peach",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010464.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_073.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 74,
+    "SKU": "Liquid Death Sweet Tea",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010466.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_074.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 75,
+    "SKU": "Liquid Death Blueberry",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010438.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_075.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 76,
+    "SKU": "Bubbly Raspberry",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010475.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_076.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 77,
+    "SKU": "Celsius Orange",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010479.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_077.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 78,
+    "SKU": "Diet Coke",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010447.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_078.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 79,
+    "SKU": "Izze Orange",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010460.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_079.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 80,
+    "SKU": "Izze Blackberry",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010484.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_080.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 81,
+    "SKU": "Izze Apple",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010477.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_081.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 82,
+    "SKU": "Izze Grapefruit",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010459.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_082.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 83,
+    "SKU": "Red Bull",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010474.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_083.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 84,
+    "SKU": "Spindrift Lemon",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010480.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_084.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 85,
+    "SKU": "Minute Maid Lemonade",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010485.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_085.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 86,
+    "SKU": "Starry Soda",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010465.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_086.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 87,
+    "SKU": "Coca-Cola Cherry",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010449.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_087.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 88,
+    "SKU": "Strawberry Ginger Ale",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010423.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_088.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 89,
+    "SKU": "Monster Black",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010476.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_089.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 90,
+    "SKU": "Monster White",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010478.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_090.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 91,
+    "SKU": "Monster Violet",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010471.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_091.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 92,
+    "SKU": "Monster Red",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010468.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_092.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 93,
+    "SKU": "Monster Blue",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010441.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_093.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 94,
+    "SKU": "Monster Green",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010424.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_094.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 95,
+    "SKU": "Vita Extra Coconut",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010450.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_095.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 96,
+    "SKU": "Premier Protein",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010473.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_096.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 97,
+    "SKU": "Tropicana Apple",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010427.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_097.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 98,
+    "SKU": "Tropicana Pineapple",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010436.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_098.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 99,
+    "SKU": "Lux Soap",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010467.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_099.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 100,
+    "SKU": "Safeguard Soap",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010463.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_100.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 101,
+    "SKU": "Dettol Soap",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010429.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_101.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 102,
+    "SKU": "Trash Bags",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010472.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_102.jpg",
+    "reference_kind": "TRAIN_reference"
+  },
+  {
+    "class_id": 103,
+    "SKU": "MG Pen Set",
+    "image": "/home/liguanli/wrist104_20261109/head104_two_stage_20261122/crop_dataset/train/010461.jpg",
+    "source_image": "/home/liguanli/wrist104_20261109/head104_full_20261120/dataset_full104/images/train/reference_replay_103.jpg",
+    "reference_kind": "TRAIN_reference"
+  }
+]

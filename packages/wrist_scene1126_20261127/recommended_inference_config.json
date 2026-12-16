@@ -1,0 +1,27 @@
+{
+  "detector_weight": "/home/liguanli/wrist104_20261109/v7_clear104_20261111/round_p_itoen_ginger_20261120/models/R_pair_quarter.pt",
+  "classifier_weight": "/opt/shared_assets/ligl/wrist_scene1126_20261127/efficientnet_b0_wrist_104sku_scene1126_20261127_best.pth",
+  "classes104": "/opt/shared_assets/ligl/wrist_scene1126_20261127/dataset/classes104.json",
+  "classifier_input_size": 256,
+  "classifier_outputs": 105,
+  "physical_SKUs": 104,
+  "background_output_id": 104,
+  "YOLO_proposal_settings": {
+    "imgsz": 640,
+    "conf": 0.03,
+    "iou": 0.45,
+    "end2end": false,
+    "rect": false,
+    "max_det": 100
+  },
+  "acceptance_policy": {
+    "protect": 0.9,
+    "min_prob": 0.9,
+    "margin": 0.15,
+    "recovery_prob": 0.98,
+    "recover": false,
+    "strict_disagreement": false
+  },
+  "held_selection_config": "/home/liguanli/wrist104_20261109/v7_clear104_20261111/audit_replay_20261120/wrist_yolo.json",
+  "note": "Use the same original wrist_policy configuration for held selection; no target SKU hint is passed."
+}

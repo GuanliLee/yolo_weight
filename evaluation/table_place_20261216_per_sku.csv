@@ -1,0 +1,105 @@
+﻿sku,extra_test_baseline_n,extra_test_baseline_correct,extra_test_baseline_wrong,extra_test_baseline_miss,extra_test_recommended_n,extra_test_recommended_correct,extra_test_recommended_wrong,extra_test_recommended_miss,extra_test/table_place_baseline_n,extra_test/table_place_baseline_correct,extra_test/table_place_baseline_wrong,extra_test/table_place_baseline_miss,extra_test/table_place_recommended_n,extra_test/table_place_recommended_correct,extra_test/table_place_recommended_wrong,extra_test/table_place_recommended_miss
+Fanta Grape,9,9,0,0,9,9,0,0,4,4,0,0,4,4,0,0
+If Coconut,8,8,0,0,8,8,0,0,4,4,0,0,4,4,0,0
+Tropicana,10,10,0,0,10,10,0,0,5,5,0,0,5,5,0,0
+Daily C Grape Juice,7,7,0,0,7,7,0,0,2,2,0,0,2,2,0,0
+AD Calcium Milk,6,6,0,0,6,6,0,0,3,3,0,0,3,3,0,0
+Aojiru,4,2,0,2,4,2,0,2,1,0,0,1,1,0,0,1
+Pepsi Real Sugar,5,4,0,1,5,4,0,1,2,1,0,1,2,1,0,1
+Wanglaoji,2,2,0,0,2,2,0,0,0,0,0,0,0,0,0,0
+Yili Peach Yogurt,16,11,3,2,16,11,3,2,7,3,2,2,7,3,2,2
+Vita Coconut,16,15,1,0,16,15,1,0,7,7,0,0,7,7,0,0
+Daily C Orange Juice,6,6,0,0,6,6,0,0,5,5,0,0,5,5,0,0
+HK Orange Fanta,16,16,0,0,16,16,0,0,6,6,0,0,6,6,0,0
+Robuk Velvet Latte,12,12,0,0,12,12,0,0,6,6,0,0,6,6,0,0
+NEVER Coconut Latte,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Nongfu Spring,9,8,0,1,9,8,0,1,2,2,0,0,2,2,0,0
+Sprite,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dahongpao Milk Tea,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Coca-Cola,11,11,0,0,11,11,0,0,6,6,0,0,6,6,0,0
+Ginger Ale,11,11,0,0,11,11,0,0,5,5,0,0,5,5,0,0
+Pepsi,9,9,0,0,9,9,0,0,4,4,0,0,4,4,0,0
+Yili Strawberry Yogurt,4,4,0,0,4,4,0,0,2,2,0,0,2,2,0,0
+Fanta Strawberry,2,2,0,0,2,2,0,0,1,1,0,0,1,1,0,0
+Bottled Coca-Cola,6,5,1,0,6,5,1,0,3,2,1,0,3,2,1,0
+Schweppes C,2,2,0,0,2,2,0,0,0,0,0,0,0,0,0,0
+MM Yellow,10,10,0,0,10,10,0,0,6,6,0,0,6,6,0,0
+Warheads Watermelon,7,6,0,1,7,6,0,1,3,2,0,1,3,2,0,1
+Warheads Blue Raspberry,11,10,0,1,11,10,0,1,6,6,0,0,6,6,0,0
+Warheads Mixed,12,12,0,0,12,12,0,0,6,6,0,0,6,6,0,0
+Mirinda Orange,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+Mirinda Apple,2,1,1,0,2,1,1,0,1,0,1,0,1,0,1,0
+MM Red,11,11,0,0,11,11,0,0,7,7,0,0,7,7,0,0
+Frozen Pear,6,6,0,0,6,6,0,0,5,5,0,0,5,5,0,0
+Fanta Mixed Berry,8,7,1,0,8,7,1,0,6,6,0,0,6,6,0,0
+Arizona Lemon Tea,8,8,0,0,8,8,0,0,6,6,0,0,6,6,0,0
+Wangzai Milk,2,2,0,0,2,2,0,0,0,0,0,0,0,0,0,0
+WeatherClock,8,8,0,0,8,8,0,0,5,5,0,0,5,5,0,0
+Sprite Cherry Lime,4,3,0,1,4,3,0,1,3,2,0,1,3,2,0,1
+Arizona Fruit Punch,3,3,0,0,3,3,0,0,1,1,0,0,1,1,0,0
+Fanta Pineapple,8,8,0,0,8,8,0,0,6,6,0,0,6,6,0,0
+PandaTowel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+KeyCleanTool,10,9,0,1,10,9,0,1,4,3,0,1,4,3,0,1
+ClipLight,18,15,1,2,18,15,1,2,7,5,0,2,7,5,0,2
+DeskMetalStand,3,3,0,0,3,3,0,0,2,2,0,0,2,2,0,0
+RoseSachet,5,5,0,0,5,5,0,0,3,3,0,0,3,3,0,0
+LuckyTowel,4,4,0,0,4,4,0,0,3,3,0,0,3,3,0,0
+LeafSpoon,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+HandFan,20,20,0,0,20,20,0,0,11,11,0,0,11,11,0,0
+FoldCup,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+Lays Original,13,13,0,0,13,13,0,0,4,4,0,0,4,4,0,0
+Lays Cucumber,5,2,2,1,5,2,2,1,2,1,0,1,2,1,0,1
+Lays Barbecue,15,15,0,0,15,15,0,0,5,5,0,0,5,5,0,0
+Danisa Cookies,7,7,0,0,7,7,0,0,2,2,0,0,2,2,0,0
+Pocky Chocolate,5,2,3,0,5,2,3,0,2,0,2,0,2,0,2,0
+RITZ Crackers,2,2,0,0,2,2,0,0,0,0,0,0,0,0,0,0
+Fruit Roll-ups,10,10,0,0,10,10,0,0,3,3,0,0,3,3,0,0
+LOT100 Mango,20,19,0,1,20,19,0,1,12,11,0,1,12,11,0,1
+LOT100 Mixed Fruit,11,9,0,2,11,9,0,2,4,2,0,2,4,2,0,2
+LOT100 Grape,22,21,0,1,22,21,0,1,14,13,0,1,14,13,0,1
+Panda Toy,7,7,0,0,7,7,0,0,2,2,0,0,2,2,0,0
+Itoen Oolong,12,11,1,0,12,11,1,0,4,3,1,0,4,3,1,0
+Cestbon,19,17,2,0,19,17,2,0,10,9,1,0,10,9,1,0
+Minute Maid Peach,2,1,1,0,2,1,1,0,1,0,1,0,1,0,1,0
+Miranda Peach,10,9,1,0,10,9,1,0,5,5,0,0,5,5,0,0
+Ganten,6,6,0,0,6,6,0,0,2,2,0,0,2,2,0,0
+Huayang Soda,14,12,1,1,14,12,1,1,7,6,0,1,7,6,0,1
+Yineng Juice,4,4,0,0,4,4,0,0,4,4,0,0,4,4,0,0
+Arizona Green Tea,13,13,0,0,13,13,0,0,6,6,0,0,6,6,0,0
+Arizona Arnold,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+Arizona Mango,7,6,0,1,7,6,0,1,3,3,0,0,3,3,0,0
+Arizona Watermelon,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Arizona Raspberry Tea,19,9,8,2,19,15,4,0,9,3,4,2,9,9,0,0
+Dr Pepper Soda,4,1,2,1,4,1,2,1,3,0,2,1,3,0,2,1
+Dr Pepper Zero Sugar,8,7,1,0,8,7,1,0,2,2,0,0,2,2,0,0
+Liquid Death Peach,3,1,2,0,3,1,2,0,1,1,0,0,1,1,0,0
+Liquid Death Sweet Tea,2,2,0,0,2,2,0,0,0,0,0,0,0,0,0,0
+Liquid Death Blueberry,10,10,0,0,10,10,0,0,4,4,0,0,4,4,0,0
+Bubbly Raspberry,14,14,0,0,14,14,0,0,6,6,0,0,6,6,0,0
+Celsius Orange,10,9,1,0,10,9,1,0,5,4,1,0,5,4,1,0
+Diet Coke,14,10,3,1,14,10,3,1,6,4,2,0,6,4,2,0
+Izze Orange,9,8,1,0,9,8,1,0,2,2,0,0,2,2,0,0
+Izze Blackberry,9,9,0,0,9,9,0,0,2,2,0,0,2,2,0,0
+Izze Apple,4,4,0,0,4,4,0,0,2,2,0,0,2,2,0,0
+Izze Grapefruit,9,9,0,0,9,9,0,0,4,4,0,0,4,4,0,0
+Red Bull,10,10,0,0,10,10,0,0,4,4,0,0,4,4,0,0
+Spindrift Lemon,11,8,3,0,11,8,3,0,4,3,1,0,4,3,1,0
+Minute Maid Lemonade,9,9,0,0,9,9,0,0,4,4,0,0,4,4,0,0
+Starry Soda,13,13,0,0,13,13,0,0,4,4,0,0,4,4,0,0
+Coca-Cola Cherry,2,2,0,0,2,2,0,0,1,1,0,0,1,1,0,0
+Strawberry Ginger Ale,6,5,1,0,6,5,1,0,3,2,1,0,3,2,1,0
+Monster Black,3,0,3,0,3,2,1,0,2,0,2,0,2,2,0,0
+Monster White,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+Monster Violet,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Monster Red,12,12,0,0,12,12,0,0,5,5,0,0,5,5,0,0
+Monster Blue,12,11,0,1,12,11,0,1,5,4,0,1,5,4,0,1
+Monster Green,12,12,0,0,12,12,0,0,5,5,0,0,5,5,0,0
+Vita Extra Coconut,6,6,0,0,6,6,0,0,5,5,0,0,5,5,0,0
+Premier Protein,3,3,0,0,3,3,0,0,3,3,0,0,3,3,0,0
+Tropicana Apple,5,3,0,2,5,3,0,2,4,2,0,2,4,2,0,2
+Tropicana Pineapple,5,5,0,0,5,5,0,0,2,2,0,0,2,2,0,0
+Lux Soap,1,1,0,0,1,1,0,0,1,1,0,0,1,1,0,0
+Safeguard Soap,10,9,1,0,10,9,1,0,7,6,1,0,7,6,1,0
+Dettol Soap,2,2,0,0,2,2,0,0,0,0,0,0,0,0,0,0
+Trash Bags,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+MG Pen Set,5,5,0,0,5,5,0,0,1,1,0,0,1,1,0,0

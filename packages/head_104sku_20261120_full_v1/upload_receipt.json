@@ -1,0 +1,11 @@
+{
+  "host": "INTERNAL_HOST",
+  "weight": "/srv/projects/shared/yolo_weight/yolo26m_head_104sku_20261120_full_v1_best.pt",
+  "support": "/srv/projects/shared/yolo_weight/head_104sku_20261120_full_v1",
+  "sha256": "64d7dd445f767f0ddc31a271fcaea3e60ef6d4882ea834f5b703351037a32f36",
+  "bytes": 44434443,
+  "class_count": 104,
+  "production_activated": false,
+  "existing_wrist_unchanged": true,
+  "verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "corrections": {
+    "corrected_images": 16,
+    "corrected_instances": 17,
+    "original_files_modified": false,
+    "heldout_labels_modified": false,
+    "review_authority": "assistant_visual_review"
+  },
+  "additions": {
+    "added_images": 161,
+    "added_instances": 415,
+    "original_files_modified": false,
+    "heldout_labels_modified": false,
+    "review_authority": "assistant_visual_review"
+  },
+  "explicit_gt_patch": {
+    "edited_images": 3,
+    "removed_known_instances": 5,
+    "added_known_instances": 10,
+    "original_label_files_modified": false,
+    "matching_scope": "after prior controls; exact class and normalized geometry",
+    "test_or_val_edited": false
+  },
+  "ignored_regions": 11103,
+  "reviewed_background_regions": {
+    "injected_regions": 53,
+    "thin_regions_skipped": 1,
+    "native_rotated_bbox_corner_protection": true,
+    "max_rotation_degrees": 3.0
+  },
+  "reviewed_background_sha256": "3944cf05f74610ba49fe6166a14692ba5a7f29db70fef953dd60cc7a95535f5b"
+}

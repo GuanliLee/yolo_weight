@@ -1,0 +1,43 @@
+{
+  "kind": "YOLO26m_with_real_adapted_EfficientNetB0",
+  "classes": 104,
+  "background_class": 104,
+  "imgsz": 1280,
+  "detector_weights": [
+    "yolo26m_real_proposals_01.pt"
+  ],
+  "classifier_weight": "sku104_real_appearance_20261124.pth",
+  "policy": {
+    "protect": 0.8,
+    "minimum": 0.85,
+    "margin": 0.1,
+    "switch_gain": 0.15,
+    "fallback": true,
+    "background_gate": 0.9,
+    "recovery_floor": 0.03,
+    "recovery_minimum": 0.85,
+    "nms_iou": 0.45
+  },
+  "online_API_required": false,
+  "GT_or_layout_required": false,
+  "shelf_refinement": {
+    "dedup_by_class": {
+      "5": 0.35,
+      "66": 1.0
+    },
+    "dedup_score_ratio": 0.5,
+    "bridge_classes": [
+      66
+    ],
+    "bridge_support_minimum": 0.5,
+    "bridge_minimum_iou": 0.1,
+    "bridge_support_maximum_iou": 0.05,
+    "bridge_y_tolerance": 0.03,
+    "recovery_class_id": 21,
+    "recovery_probability": 1.01,
+    "recovery_margin": 0.1,
+    "recovery_detector_floor": 0.2,
+    "recovery_block_iou": 0.1,
+    "extra_full_sizes": []
+  }
+}

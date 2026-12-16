@@ -1,0 +1,30 @@
+[
+  {
+    "class_id": 60,
+    "bbox": [
+      93.16668701171875,
+      144.3707275390625,
+      186.04112243652344,
+      351.2916259765625
+    ],
+    "confidence": 0.705399751663208,
+    "detector_confidence": 0.705399751663208,
+    "tiled": false,
+    "verified": true,
+    "sku": "Cestbon"
+  },
+  {
+    "class_id": 70,
+    "bbox": [
+      441.579345703125,
+      196.21160888671875,
+      519.1358642578125,
+      335.68426513671875
+    ],
+    "confidence": 0.3334193825721741,
+    "detector_confidence": 0.3334193825721741,
+    "tiled": false,
+    "verified": true,
+    "sku": "Arizona Raspberry Tea"
+  }
+]

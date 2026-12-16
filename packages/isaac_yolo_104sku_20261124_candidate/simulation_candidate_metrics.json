@@ -1,0 +1,383 @@
+{
+  "weight": "/opt/shared_assets/ligl/yolo_isaac_20261124/models/yolo26m_isaac_104sku_20261124_finetune_best.pt",
+  "imgsz": 1280,
+  "confidence": 0.25,
+  "IoU_match": 0.5,
+  "metrics_by_domain": {
+    "sim_val": {
+      "frames": 15,
+      "known_objects": 720,
+      "correct": 657,
+      "wrong": 40,
+      "miss": 23,
+      "extra_false_detections": 80,
+      "ignored_predictions": 1,
+      "SKU_recall": 0.9125,
+      "SKU_precision": 0.8455598455598455,
+      "SKU_F1": 0.8777555110220441,
+      "localized_object_recall": 0.9680555555555556,
+      "whole_frame_all_known_correct_and_no_extra": 0,
+      "validated_class_count": 24,
+      "per_class": {
+        "Cestbon": {
+          "n": 30,
+          "correct": 24,
+          "wrong": 6,
+          "miss": 0,
+          "SKU_recall": 0.8
+        },
+        "Itoen Oolong": {
+          "n": 30,
+          "correct": 24,
+          "wrong": 2,
+          "miss": 4,
+          "SKU_recall": 0.8
+        },
+        "If Coconut": {
+          "n": 30,
+          "correct": 30,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Tropicana": {
+          "n": 30,
+          "correct": 30,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Coca-Cola": {
+          "n": 30,
+          "correct": 15,
+          "wrong": 13,
+          "miss": 2,
+          "SKU_recall": 0.5
+        },
+        "HK Orange Fanta": {
+          "n": 30,
+          "correct": 30,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Nongfu Spring": {
+          "n": 30,
+          "correct": 30,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Daily C Grape Juice": {
+          "n": 30,
+          "correct": 28,
+          "wrong": 1,
+          "miss": 1,
+          "SKU_recall": 0.9333333333333333
+        },
+        "Bottled Coca-Cola": {
+          "n": 30,
+          "correct": 29,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9666666666666667
+        },
+        "Schweppes C": {
+          "n": 30,
+          "correct": 30,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Robuk Velvet Latte": {
+          "n": 30,
+          "correct": 30,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Minute Maid Peach": {
+          "n": 30,
+          "correct": 30,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Wanglaoji": {
+          "n": 30,
+          "correct": 30,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Arizona Green Tea": {
+          "n": 30,
+          "correct": 29,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9666666666666667
+        },
+        "Ganten": {
+          "n": 30,
+          "correct": 23,
+          "wrong": 0,
+          "miss": 7,
+          "SKU_recall": 0.7666666666666667
+        },
+        "Sprite": {
+          "n": 30,
+          "correct": 30,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Pepsi": {
+          "n": 30,
+          "correct": 24,
+          "wrong": 6,
+          "miss": 0,
+          "SKU_recall": 0.8
+        },
+        "Daily C Orange Juice": {
+          "n": 30,
+          "correct": 29,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9666666666666667
+        },
+        "Fanta Strawberry": {
+          "n": 30,
+          "correct": 29,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.9666666666666667
+        },
+        "AD Calcium Milk": {
+          "n": 30,
+          "correct": 29,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.9666666666666667
+        },
+        "Huayang Soda": {
+          "n": 30,
+          "correct": 20,
+          "wrong": 5,
+          "miss": 5,
+          "SKU_recall": 0.6666666666666666
+        },
+        "Aojiru": {
+          "n": 30,
+          "correct": 26,
+          "wrong": 3,
+          "miss": 1,
+          "SKU_recall": 0.8666666666666667
+        },
+        "Miranda Peach": {
+          "n": 30,
+          "correct": 29,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.9666666666666667
+        },
+        "Dahongpao Milk Tea": {
+          "n": 30,
+          "correct": 29,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.9666666666666667
+        }
+      },
+      "confusions": [
+        {
+          "target": "Coca-Cola",
+          "prediction": "Miranda Peach",
+          "count": 9
+        },
+        {
+          "target": "Pepsi",
+          "prediction": "HK Orange Fanta",
+          "count": 6
+        },
+        {
+          "target": "Huayang Soda",
+          "prediction": "Robuk Velvet Latte",
+          "count": 5
+        },
+        {
+          "target": "Cestbon",
+          "prediction": "Itoen Oolong",
+          "count": 4
+        },
+        {
+          "target": "Coca-Cola",
+          "prediction": "Fanta Strawberry",
+          "count": 4
+        },
+        {
+          "target": "Cestbon",
+          "prediction": "Ganten",
+          "count": 2
+        },
+        {
+          "target": "Itoen Oolong",
+          "prediction": "Liquid Death Sweet Tea",
+          "count": 1
+        },
+        {
+          "target": "Dahongpao Milk Tea",
+          "prediction": "Ganten",
+          "count": 1
+        },
+        {
+          "target": "Aojiru",
+          "prediction": "Itoen Oolong",
+          "count": 1
+        },
+        {
+          "target": "Aojiru",
+          "prediction": "Huayang Soda",
+          "count": 1
+        },
+        {
+          "target": "Itoen Oolong",
+          "prediction": "Schweppes C",
+          "count": 1
+        },
+        {
+          "target": "Fanta Strawberry",
+          "prediction": "Bottled Coca-Cola",
+          "count": 1
+        },
+        {
+          "target": "Miranda Peach",
+          "prediction": "Fanta Strawberry",
+          "count": 1
+        },
+        {
+          "target": "AD Calcium Milk",
+          "prediction": "Cestbon",
+          "count": 1
+        },
+        {
+          "target": "Aojiru",
+          "prediction": "If Coconut",
+          "count": 1
+        },
+        {
+          "target": "Daily C Grape Juice",
+          "prediction": "Ganten",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "per_class_precision": {
+    "sim_val": {
+      "Fanta Grape": 0.0,
+      "If Coconut": 0.9375,
+      "Tropicana": 0.967741935483871,
+      "Daily C Grape Juice": 0.9655172413793104,
+      "AD Calcium Milk": 0.9666666666666667,
+      "Aojiru": 0.9285714285714286,
+      "Pepsi Real Sugar": 0.0,
+      "Wanglaoji": 0.967741935483871,
+      "Yili Peach Yogurt": 0.0,
+      "Vita Coconut": 0.0,
+      "Daily C Orange Juice": 1.0,
+      "HK Orange Fanta": 0.6382978723404256,
+      "Robuk Velvet Latte": 0.8108108108108109,
+      "NEVER Coconut Latte": 0.0,
+      "Nongfu Spring": 1.0,
+      "Sprite": 1.0,
+      "Dahongpao Milk Tea": 0.9354838709677419,
+      "Coca-Cola": 0.6,
+      "Ginger Ale": 0.0,
+      "Pepsi": 0.8,
+      "Yili Strawberry Yogurt": 0.0,
+      "Fanta Strawberry": 0.7073170731707317,
+      "Bottled Coca-Cola": 0.90625,
+      "Schweppes C": 0.967741935483871,
+      "MM Yellow": 0.0,
+      "Warheads Watermelon": 0.0,
+      "Warheads Blue Raspberry": 0.0,
+      "Warheads Mixed": 0.0,
+      "Mirinda Orange": 0.0,
+      "Mirinda Apple": 0.0,
+      "MM Red": 0.0,
+      "Frozen Pear": 0.0,
+      "Fanta Mixed Berry": 0.0,
+      "Arizona Lemon Tea": 0.0,
+      "Wangzai Milk": 0.0,
+      "WeatherClock": 0.0,
+      "Sprite Cherry Lime": 0.0,
+      "Arizona Fruit Punch": 0.0,
+      "Fanta Pineapple": 0.0,
+      "PandaTowel": 0.0,
+      "KeyCleanTool": 0.0,
+      "ClipLight": 0.0,
+      "DeskMetalStand": 0.0,
+      "RoseSachet": 0.0,
+      "LuckyTowel": 0.0,
+      "LeafSpoon": 0.0,
+      "HandFan": 0.0,
+      "FoldCup": 0.0,
+      "Lays Original": 0.0,
+      "Lays Cucumber": 0.0,
+      "Lays Barbecue": 0.0,
+      "Danisa Cookies": 0.0,
+      "Pocky Chocolate": 0.0,
+      "RITZ Crackers": 0.0,
+      "Fruit Roll-ups": 0.0,
+      "LOT100 Mango": 0.0,
+      "LOT100 Mixed Fruit": 0.0,
+      "LOT100 Grape": 0.0,
+      "Panda Toy": 0.0,
+      "Itoen Oolong": 0.6857142857142857,
+      "Cestbon": 0.75,
+      "Minute Maid Peach": 0.967741935483871,
+      "Miranda Peach": 0.5686274509803921,
+      "Ganten": 0.8214285714285714,
+      "Huayang Soda": 0.8333333333333334,
+      "Yineng Juice": 0.0,
+      "Arizona Green Tea": 0.9354838709677419,
+      "Arizona Arnold": 0.0,
+      "Arizona Mango": 0.0,
+      "Arizona Watermelon": 0.0,
+      "Arizona Raspberry Tea": 0.0,
+      "Dr Pepper Soda": 0.0,
+      "Dr Pepper Zero Sugar": 0.0,
+      "Liquid Death Peach": 0.0,
+      "Liquid Death Sweet Tea": 0.0,
+      "Liquid Death Blueberry": 0.0,
+      "Bubbly Raspberry": 0.0,
+      "Celsius Orange": 0.0,
+      "Diet Coke": 0.0,
+      "Izze Orange": 0.0,
+      "Izze Blackberry": 0.0,
+      "Izze Apple": 0.0,
+      "Izze Grapefruit": 0.0,
+      "Red Bull": 0.0,
+      "Spindrift Lemon": 0.0,
+      "Minute Maid Lemonade": 0.0,
+      "Starry Soda": 0.0,
+      "Coca-Cola Cherry": 0.0,
+      "Strawberry Ginger Ale": 0.0,
+      "Monster Black": 0.0,
+      "Monster White": 0.0,
+      "Monster Violet": 0.0,
+      "Monster Red": 0.0,
+      "Monster Blue": 0.0,
+      "Monster Green": 0.0,
+      "Vita Extra Coconut": 0.0,
+      "Premier Protein": 0.0,
+      "Tropicana Apple": 0.0,
+      "Tropicana Pineapple": 0.0,
+      "Lux Soap": 0.0,
+      "Safeguard Soap": 0.0,
+      "Dettol Soap": 0.0,
+      "Trash Bags": 0.0,
+      "MG Pen Set": 0.0
+    }
+  }
+}

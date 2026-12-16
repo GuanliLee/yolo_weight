@@ -1,0 +1,9 @@
+{
+  "state": "training",
+  "epoch": 8,
+  "epochs": 8,
+  "only_focus_rows_changed": true,
+  "other100_rows_bitwise_unchanged": true,
+  "frozen_geometry_and_features_unchanged": true,
+  "physical_GPU": 6
+}

@@ -1,0 +1,24 @@
+71类腕部 Candidate H 调用说明
+
+任务：目标检测，只返回检测框；实验候选版，尚未完成正式整景指标验收。
+权重：上一级 wrist71_candidate_h_20261020_best.pt，脚本自动定位。
+类别：classes.json，ID 0..70。
+默认参数：imgsz=640，conf=0.25，iou=0.45，与7992服务默认调用保持一致。
+没有应用 v42 的 postprocess.json，不要把该配置套用在 Candidate H 上。
+
+在本目录运行（python应是安装了Ultralytics和PyTorch的环境）：
+python infer.py /path/to/test.jpg --device 0 --output /tmp/candidate_h_result
+或指定CPU：
+python infer.py /path/to/test.jpg --device cpu --output /tmp/candidate_h_result
+输出目录包含可视化JPG、逐图JSON（框坐标为原图像素坐标）。
+
+当前验证环境：ultralytics 8.4.90，torch 2.11.0+cu128，torchvision 0.26.0+cu128。
+requirements.txt只锁定Ultralytics；torch/torchvision应使用与目标GPU驱动兼容的一组版本。
+
+训练参数补充：
+args.yaml：该次微调运行的原始Ultralytics参数，计划15轮，results.csv记录实际完成15轮。
+preservation_configuration.json：冻结/可训练层及BatchNorm、已有能力保留配置。
+bounded_replay_applied.json：困难样本回放配置和实际采样数量。
+reviewed_controls_applied.json：训练标注修正、补充及背景区域控制的应用记录。
+这是使用自定义训练逻辑的微调，args.yaml不能完整替代原训练代码和数据；若要复训，还需原自定义trainer/损失实现及相同初始化权重。
+args.yaml中的model/data/save_dir等路径保留源机记录，复训前必须改成目标机器上实际存在的路径。

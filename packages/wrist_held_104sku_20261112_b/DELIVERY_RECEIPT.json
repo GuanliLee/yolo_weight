@@ -1,0 +1,17 @@
+{
+  "completed_local": "2026-11-12T15:12:07",
+  "server": "INTERNAL_HOST",
+  "username": "ligl",
+  "weight": "/srv/projects/shared/yolo_weight/yolo26m_wrist_held_104sku_20261112_b_epoch03_candidate.pt",
+  "support_folder": "/srv/projects/shared/yolo_weight/wrist_held_104sku_20261112_b",
+  "original_weight": "/home/liguanli/wrist104_20261109/v7_clear104_20261111/models/reviewed_b_epoch03.pt",
+  "bytes": 112787995,
+  "source_evaluation_sha256": "f935c8e50626dc455d28ac4d0a63c7a4f012d17dda7324594da9422f058f3701",
+  "transfer_completed": true,
+  "remote_file_listing_observed": true,
+  "old_v6_retained": true,
+  "online_service_changed": false,
+  "formal_release": false,
+  "user_requested_test_upload": true,
+  "next_optimization": "Continue video mining for white-box front/lower-panel views, Coke/Pepsi Real Sugar confusion, true closed-empty frames, and missing development classes23/66. Training remains100 physicalGPU6. No new training job launched during this upload task."
+}

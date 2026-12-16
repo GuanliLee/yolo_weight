@@ -1,0 +1,1321 @@
+{
+  "weight": "/home/liguanli/wrist104_20261109/head104_rowprobe_20261122/release_head104_focus4_candidate/yolo26m_head_104sku_20261122_focus4_row_best.pt",
+  "imgsz": 960,
+  "confidence": 0.25,
+  "IoU_match": 0.5,
+  "metrics_by_domain": {
+    "old104": {
+      "frames": 129,
+      "known_objects": 1169,
+      "correct": 1072,
+      "wrong": 34,
+      "miss": 63,
+      "extra_false_detections": 61,
+      "ignored_predictions": 603,
+      "SKU_recall": 0.9170230966638152,
+      "SKU_precision": 0.9185946872322194,
+      "SKU_F1": 0.9178082191780822,
+      "localized_object_recall": 0.9461077844311377,
+      "whole_frame_all_known_correct_and_no_extra": 47,
+      "validated_class_count": 104,
+      "per_class": {
+        "Fanta Strawberry": {
+          "n": 16,
+          "correct": 15,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9375
+        },
+        "Daily C Grape Juice": {
+          "n": 9,
+          "correct": 8,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.8888888888888888
+        },
+        "AD Calcium Milk": {
+          "n": 19,
+          "correct": 19,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Fanta Grape": {
+          "n": 15,
+          "correct": 13,
+          "wrong": 0,
+          "miss": 2,
+          "SKU_recall": 0.8666666666666667
+        },
+        "Pepsi": {
+          "n": 12,
+          "correct": 11,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9166666666666666
+        },
+        "Pepsi Real Sugar": {
+          "n": 17,
+          "correct": 17,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Nongfu Spring": {
+          "n": 12,
+          "correct": 10,
+          "wrong": 0,
+          "miss": 2,
+          "SKU_recall": 0.8333333333333334
+        },
+        "If Coconut": {
+          "n": 14,
+          "correct": 13,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9285714285714286
+        },
+        "Daily C Orange Juice": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Aojiru": {
+          "n": 14,
+          "correct": 12,
+          "wrong": 0,
+          "miss": 2,
+          "SKU_recall": 0.8571428571428571
+        },
+        "Wanglaoji": {
+          "n": 16,
+          "correct": 14,
+          "wrong": 2,
+          "miss": 0,
+          "SKU_recall": 0.875
+        },
+        "Schweppes C": {
+          "n": 10,
+          "correct": 10,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Tropicana": {
+          "n": 15,
+          "correct": 14,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.9333333333333333
+        },
+        "Ginger Ale": {
+          "n": 12,
+          "correct": 12,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Sprite": {
+          "n": 17,
+          "correct": 16,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.9411764705882353
+        },
+        "Dahongpao Milk Tea": {
+          "n": 13,
+          "correct": 13,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "HK Orange Fanta": {
+          "n": 14,
+          "correct": 13,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9285714285714286
+        },
+        "Vita Coconut": {
+          "n": 18,
+          "correct": 17,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9444444444444444
+        },
+        "Robuk Velvet Latte": {
+          "n": 5,
+          "correct": 4,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.8
+        },
+        "Ganten": {
+          "n": 10,
+          "correct": 9,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.9
+        },
+        "NEVER Coconut Latte": {
+          "n": 11,
+          "correct": 11,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Bottled Coca-Cola": {
+          "n": 10,
+          "correct": 9,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9
+        },
+        "Coca-Cola": {
+          "n": 12,
+          "correct": 11,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.9166666666666666
+        },
+        "Yili Strawberry Yogurt": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Yili Peach Yogurt": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "MM Yellow": {
+          "n": 15,
+          "correct": 15,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "MM Red": {
+          "n": 14,
+          "correct": 14,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "HandFan": {
+          "n": 18,
+          "correct": 18,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Warheads Mixed": {
+          "n": 11,
+          "correct": 10,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9090909090909091
+        },
+        "Warheads Blue Raspberry": {
+          "n": 15,
+          "correct": 13,
+          "wrong": 0,
+          "miss": 2,
+          "SKU_recall": 0.8666666666666667
+        },
+        "Warheads Watermelon": {
+          "n": 15,
+          "correct": 14,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9333333333333333
+        },
+        "WeatherClock": {
+          "n": 5,
+          "correct": 5,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Wangzai Milk": {
+          "n": 8,
+          "correct": 8,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Fanta Pineapple": {
+          "n": 12,
+          "correct": 12,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "FoldCup": {
+          "n": 7,
+          "correct": 5,
+          "wrong": 0,
+          "miss": 2,
+          "SKU_recall": 0.7142857142857143
+        },
+        "Fanta Mixed Berry": {
+          "n": 13,
+          "correct": 13,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Miranda Peach": {
+          "n": 12,
+          "correct": 12,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Frozen Pear": {
+          "n": 8,
+          "correct": 8,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Mirinda Orange": {
+          "n": 8,
+          "correct": 8,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Arizona Lemon Tea": {
+          "n": 9,
+          "correct": 7,
+          "wrong": 0,
+          "miss": 2,
+          "SKU_recall": 0.7777777777777778
+        },
+        "Minute Maid Peach": {
+          "n": 18,
+          "correct": 18,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "KeyCleanTool": {
+          "n": 12,
+          "correct": 10,
+          "wrong": 2,
+          "miss": 0,
+          "SKU_recall": 0.8333333333333334
+        },
+        "Mirinda Apple": {
+          "n": 13,
+          "correct": 13,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Arizona Fruit Punch": {
+          "n": 13,
+          "correct": 11,
+          "wrong": 2,
+          "miss": 0,
+          "SKU_recall": 0.8461538461538461
+        },
+        "Sprite Cherry Lime": {
+          "n": 5,
+          "correct": 5,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "LuckyTowel": {
+          "n": 13,
+          "correct": 12,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9230769230769231
+        },
+        "LeafSpoon": {
+          "n": 13,
+          "correct": 12,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.9230769230769231
+        },
+        "RoseSachet": {
+          "n": 3,
+          "correct": 2,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.6666666666666666
+        },
+        "DeskMetalStand": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "ClipLight": {
+          "n": 6,
+          "correct": 5,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.8333333333333334
+        },
+        "PandaTowel": {
+          "n": 5,
+          "correct": 4,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.8
+        },
+        "MG Pen Set": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Lux Soap": {
+          "n": 14,
+          "correct": 14,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Lays Original": {
+          "n": 14,
+          "correct": 11,
+          "wrong": 2,
+          "miss": 1,
+          "SKU_recall": 0.7857142857142857
+        },
+        "Lays Cucumber": {
+          "n": 22,
+          "correct": 22,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Cestbon": {
+          "n": 12,
+          "correct": 11,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9166666666666666
+        },
+        "Arizona Raspberry Tea": {
+          "n": 6,
+          "correct": 6,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Huayang Soda": {
+          "n": 4,
+          "correct": 3,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.75
+        },
+        "Lays Barbecue": {
+          "n": 18,
+          "correct": 18,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Arizona Green Tea": {
+          "n": 21,
+          "correct": 17,
+          "wrong": 0,
+          "miss": 4,
+          "SKU_recall": 0.8095238095238095
+        },
+        "Panda Toy": {
+          "n": 25,
+          "correct": 17,
+          "wrong": 0,
+          "miss": 8,
+          "SKU_recall": 0.68
+        },
+        "Itoen Oolong": {
+          "n": 9,
+          "correct": 9,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Arizona Watermelon": {
+          "n": 10,
+          "correct": 8,
+          "wrong": 0,
+          "miss": 2,
+          "SKU_recall": 0.8
+        },
+        "Fruit Roll-ups": {
+          "n": 11,
+          "correct": 9,
+          "wrong": 0,
+          "miss": 2,
+          "SKU_recall": 0.8181818181818182
+        },
+        "Danisa Cookies": {
+          "n": 5,
+          "correct": 5,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "RITZ Crackers": {
+          "n": 7,
+          "correct": 7,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Pocky Chocolate": {
+          "n": 5,
+          "correct": 5,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "LOT100 Grape": {
+          "n": 6,
+          "correct": 6,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Monster White": {
+          "n": 9,
+          "correct": 8,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.8888888888888888
+        },
+        "LOT100 Mango": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "LOT100 Mixed Fruit": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Arizona Mango": {
+          "n": 10,
+          "correct": 7,
+          "wrong": 2,
+          "miss": 1,
+          "SKU_recall": 0.7
+        },
+        "Arizona Arnold": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Yineng Juice": {
+          "n": 12,
+          "correct": 11,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9166666666666666
+        },
+        "Dr Pepper Zero Sugar": {
+          "n": 18,
+          "correct": 18,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Celsius Orange": {
+          "n": 18,
+          "correct": 16,
+          "wrong": 0,
+          "miss": 2,
+          "SKU_recall": 0.8888888888888888
+        },
+        "Dr Pepper Soda": {
+          "n": 14,
+          "correct": 11,
+          "wrong": 2,
+          "miss": 1,
+          "SKU_recall": 0.7857142857142857
+        },
+        "Izze Orange": {
+          "n": 15,
+          "correct": 14,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.9333333333333333
+        },
+        "Liquid Death Sweet Tea": {
+          "n": 11,
+          "correct": 11,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Bubbly Raspberry": {
+          "n": 9,
+          "correct": 9,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Diet Coke": {
+          "n": 12,
+          "correct": 12,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Izze Blackberry": {
+          "n": 9,
+          "correct": 8,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.8888888888888888
+        },
+        "Vita Extra Coconut": {
+          "n": 13,
+          "correct": 10,
+          "wrong": 0,
+          "miss": 3,
+          "SKU_recall": 0.7692307692307693
+        },
+        "Izze Grapefruit": {
+          "n": 11,
+          "correct": 11,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Liquid Death Peach": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Strawberry Ginger Ale": {
+          "n": 6,
+          "correct": 6,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Liquid Death Blueberry": {
+          "n": 5,
+          "correct": 5,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Monster Black": {
+          "n": 17,
+          "correct": 15,
+          "wrong": 0,
+          "miss": 2,
+          "SKU_recall": 0.8823529411764706
+        },
+        "Coca-Cola Cherry": {
+          "n": 24,
+          "correct": 22,
+          "wrong": 2,
+          "miss": 0,
+          "SKU_recall": 0.9166666666666666
+        },
+        "Monster Red": {
+          "n": 16,
+          "correct": 13,
+          "wrong": 1,
+          "miss": 2,
+          "SKU_recall": 0.8125
+        },
+        "Monster Green": {
+          "n": 15,
+          "correct": 9,
+          "wrong": 4,
+          "miss": 2,
+          "SKU_recall": 0.6
+        },
+        "Starry Soda": {
+          "n": 20,
+          "correct": 19,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.95
+        },
+        "Minute Maid Lemonade": {
+          "n": 9,
+          "correct": 9,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Izze Apple": {
+          "n": 15,
+          "correct": 15,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Spindrift Lemon": {
+          "n": 8,
+          "correct": 8,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Red Bull": {
+          "n": 17,
+          "correct": 15,
+          "wrong": 1,
+          "miss": 1,
+          "SKU_recall": 0.8823529411764706
+        },
+        "Monster Violet": {
+          "n": 12,
+          "correct": 11,
+          "wrong": 1,
+          "miss": 0,
+          "SKU_recall": 0.9166666666666666
+        },
+        "Monster Blue": {
+          "n": 14,
+          "correct": 12,
+          "wrong": 2,
+          "miss": 0,
+          "SKU_recall": 0.8571428571428571
+        },
+        "Tropicana Pineapple": {
+          "n": 12,
+          "correct": 11,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.9166666666666666
+        },
+        "Tropicana Apple": {
+          "n": 11,
+          "correct": 11,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Premier Protein": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Safeguard Soap": {
+          "n": 8,
+          "correct": 8,
+          "wrong": 0,
+          "miss": 0,
+          "SKU_recall": 1.0
+        },
+        "Dettol Soap": {
+          "n": 9,
+          "correct": 8,
+          "wrong": 0,
+          "miss": 1,
+          "SKU_recall": 0.8888888888888888
+        },
+        "Trash Bags": {
+          "n": 11,
+          "correct": 8,
+          "wrong": 0,
+          "miss": 3,
+          "SKU_recall": 0.7272727272727273
+        }
+      },
+      "confusions": [
+        {
+          "target": "KeyCleanTool",
+          "prediction": "ClipLight",
+          "count": 2
+        },
+        {
+          "target": "Arizona Fruit Punch",
+          "prediction": "Arizona Lemon Tea",
+          "count": 2
+        },
+        {
+          "target": "Wanglaoji",
+          "prediction": "Lays Barbecue",
+          "count": 2
+        },
+        {
+          "target": "Monster Green",
+          "prediction": "Mirinda Apple",
+          "count": 2
+        },
+        {
+          "target": "Monster Green",
+          "prediction": "Izze Apple",
+          "count": 2
+        },
+        {
+          "target": "Monster Blue",
+          "prediction": "Arizona Mango",
+          "count": 2
+        },
+        {
+          "target": "Tropicana",
+          "prediction": "Daily C Orange Juice",
+          "count": 1
+        },
+        {
+          "target": "Sprite",
+          "prediction": "Sprite Cherry Lime",
+          "count": 1
+        },
+        {
+          "target": "PandaTowel",
+          "prediction": "WeatherClock",
+          "count": 1
+        },
+        {
+          "target": "RoseSachet",
+          "prediction": "Warheads Mixed",
+          "count": 1
+        },
+        {
+          "target": "LeafSpoon",
+          "prediction": "Red Bull",
+          "count": 1
+        },
+        {
+          "target": "Lays Original",
+          "prediction": "Minute Maid Peach",
+          "count": 1
+        },
+        {
+          "target": "Arizona Mango",
+          "prediction": "Yineng Juice",
+          "count": 1
+        },
+        {
+          "target": "Dr Pepper Soda",
+          "prediction": "Coca-Cola",
+          "count": 1
+        },
+        {
+          "target": "Izze Orange",
+          "prediction": "Mirinda Orange",
+          "count": 1
+        },
+        {
+          "target": "Dr Pepper Soda",
+          "prediction": "Dr Pepper Zero Sugar",
+          "count": 1
+        },
+        {
+          "target": "Coca-Cola Cherry",
+          "prediction": "Coca-Cola",
+          "count": 1
+        },
+        {
+          "target": "Red Bull",
+          "prediction": "Coca-Cola Cherry",
+          "count": 1
+        },
+        {
+          "target": "Starry Soda",
+          "prediction": "Monster Black",
+          "count": 1
+        },
+        {
+          "target": "Monster Violet",
+          "prediction": "Safeguard Soap",
+          "count": 1
+        },
+        {
+          "target": "Monster Red",
+          "prediction": "Wangzai Milk",
+          "count": 1
+        },
+        {
+          "target": "Monster White",
+          "prediction": "Vita Extra Coconut",
+          "count": 1
+        },
+        {
+          "target": "Coca-Cola Cherry",
+          "prediction": "Bubbly Raspberry",
+          "count": 1
+        },
+        {
+          "target": "Coca-Cola",
+          "prediction": "MM Red",
+          "count": 1
+        },
+        {
+          "target": "Lays Original",
+          "prediction": "Lays Cucumber",
+          "count": 1
+        },
+        {
+          "target": "Izze Blackberry",
+          "prediction": "Coca-Cola Cherry",
+          "count": 1
+        },
+        {
+          "target": "Arizona Mango",
+          "prediction": "LOT100 Mango",
+          "count": 1
+        },
+        {
+          "target": "Ganten",
+          "prediction": "Lux Soap",
+          "count": 1
+        }
+      ]
+    },
+    "sim_val": {
+      "frames": 15,
+      "known_objects": 720,
+      "correct": 0,
+      "wrong": 7,
+      "miss": 713,
+      "extra_false_detections": 1,
+      "ignored_predictions": 0,
+      "SKU_recall": 0.0,
+      "SKU_precision": 0.0,
+      "SKU_F1": 0.0,
+      "localized_object_recall": 0.009722222222222222,
+      "whole_frame_all_known_correct_and_no_extra": 0,
+      "validated_class_count": 24,
+      "per_class": {
+        "Coca-Cola": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Bottled Coca-Cola": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Minute Maid Peach": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 2,
+          "miss": 28,
+          "SKU_recall": 0.0
+        },
+        "Wanglaoji": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Aojiru": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Ganten": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 1,
+          "miss": 29,
+          "SKU_recall": 0.0
+        },
+        "Dahongpao Milk Tea": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Fanta Strawberry": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Itoen Oolong": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Pepsi": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "If Coconut": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Robuk Velvet Latte": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Tropicana": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Cestbon": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Daily C Grape Juice": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 1,
+          "miss": 29,
+          "SKU_recall": 0.0
+        },
+        "Arizona Green Tea": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "HK Orange Fanta": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Sprite": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Huayang Soda": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Nongfu Spring": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 2,
+          "miss": 28,
+          "SKU_recall": 0.0
+        },
+        "Schweppes C": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "AD Calcium Milk": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        },
+        "Miranda Peach": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 1,
+          "miss": 29,
+          "SKU_recall": 0.0
+        },
+        "Daily C Orange Juice": {
+          "n": 30,
+          "correct": 0,
+          "wrong": 0,
+          "miss": 30,
+          "SKU_recall": 0.0
+        }
+      },
+      "confusions": [
+        {
+          "target": "Minute Maid Peach",
+          "prediction": "Warheads Watermelon",
+          "count": 2
+        },
+        {
+          "target": "Nongfu Spring",
+          "prediction": "Warheads Mixed",
+          "count": 2
+        },
+        {
+          "target": "Miranda Peach",
+          "prediction": "Warheads Watermelon",
+          "count": 1
+        },
+        {
+          "target": "Ganten",
+          "prediction": "Warheads Blue Raspberry",
+          "count": 1
+        },
+        {
+          "target": "Daily C Grape Juice",
+          "prediction": "Warheads Mixed",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "per_class_precision": {
+    "old104": {
+      "Fanta Grape": 0.9285714285714286,
+      "If Coconut": 1.0,
+      "Tropicana": 1.0,
+      "Daily C Grape Juice": 1.0,
+      "AD Calcium Milk": 1.0,
+      "Aojiru": 1.0,
+      "Pepsi Real Sugar": 1.0,
+      "Wanglaoji": 0.9333333333333333,
+      "Yili Peach Yogurt": 1.0,
+      "Vita Coconut": 1.0,
+      "Daily C Orange Juice": 0.5,
+      "HK Orange Fanta": 0.9285714285714286,
+      "Robuk Velvet Latte": 1.0,
+      "NEVER Coconut Latte": 0.9166666666666666,
+      "Nongfu Spring": 1.0,
+      "Sprite": 0.8888888888888888,
+      "Dahongpao Milk Tea": 1.0,
+      "Coca-Cola": 0.6111111111111112,
+      "Ginger Ale": 1.0,
+      "Pepsi": 1.0,
+      "Yili Strawberry Yogurt": 1.0,
+      "Fanta Strawberry": 1.0,
+      "Bottled Coca-Cola": 1.0,
+      "Schweppes C": 1.0,
+      "MM Yellow": 1.0,
+      "Warheads Watermelon": 1.0,
+      "Warheads Blue Raspberry": 0.9285714285714286,
+      "Warheads Mixed": 0.9090909090909091,
+      "Mirinda Orange": 0.8888888888888888,
+      "Mirinda Apple": 0.8666666666666667,
+      "MM Red": 0.9333333333333333,
+      "Frozen Pear": 1.0,
+      "Fanta Mixed Berry": 1.0,
+      "Arizona Lemon Tea": 0.7,
+      "Wangzai Milk": 0.8,
+      "WeatherClock": 0.625,
+      "Sprite Cherry Lime": 0.625,
+      "Arizona Fruit Punch": 0.8461538461538461,
+      "Fanta Pineapple": 1.0,
+      "PandaTowel": 1.0,
+      "KeyCleanTool": 1.0,
+      "ClipLight": 0.7142857142857143,
+      "DeskMetalStand": 1.0,
+      "RoseSachet": 0.6666666666666666,
+      "LuckyTowel": 1.0,
+      "LeafSpoon": 0.9230769230769231,
+      "HandFan": 1.0,
+      "FoldCup": 1.0,
+      "Lays Original": 0.9166666666666666,
+      "Lays Cucumber": 0.9565217391304348,
+      "Lays Barbecue": 0.8571428571428571,
+      "Danisa Cookies": 1.0,
+      "Pocky Chocolate": 1.0,
+      "RITZ Crackers": 1.0,
+      "Fruit Roll-ups": 1.0,
+      "LOT100 Mango": 0.8,
+      "LOT100 Mixed Fruit": 1.0,
+      "LOT100 Grape": 1.0,
+      "Panda Toy": 1.0,
+      "Itoen Oolong": 1.0,
+      "Cestbon": 1.0,
+      "Minute Maid Peach": 0.9473684210526315,
+      "Miranda Peach": 0.9230769230769231,
+      "Ganten": 1.0,
+      "Huayang Soda": 1.0,
+      "Yineng Juice": 0.8461538461538461,
+      "Arizona Green Tea": 1.0,
+      "Arizona Arnold": 1.0,
+      "Arizona Mango": 0.5833333333333334,
+      "Arizona Watermelon": 1.0,
+      "Arizona Raspberry Tea": 1.0,
+      "Dr Pepper Soda": 0.7333333333333333,
+      "Dr Pepper Zero Sugar": 0.9473684210526315,
+      "Liquid Death Peach": 1.0,
+      "Liquid Death Sweet Tea": 0.8461538461538461,
+      "Liquid Death Blueberry": 0.8333333333333334,
+      "Bubbly Raspberry": 0.8181818181818182,
+      "Celsius Orange": 1.0,
+      "Diet Coke": 0.9230769230769231,
+      "Izze Orange": 0.9333333333333333,
+      "Izze Blackberry": 1.0,
+      "Izze Apple": 0.8333333333333334,
+      "Izze Grapefruit": 0.9166666666666666,
+      "Red Bull": 0.8823529411764706,
+      "Spindrift Lemon": 1.0,
+      "Minute Maid Lemonade": 1.0,
+      "Starry Soda": 0.8636363636363636,
+      "Coca-Cola Cherry": 0.8461538461538461,
+      "Strawberry Ginger Ale": 1.0,
+      "Monster Black": 0.8333333333333334,
+      "Monster White": 0.8888888888888888,
+      "Monster Violet": 0.7333333333333333,
+      "Monster Red": 0.9285714285714286,
+      "Monster Blue": 0.8,
+      "Monster Green": 0.9,
+      "Vita Extra Coconut": 0.9090909090909091,
+      "Premier Protein": 1.0,
+      "Tropicana Apple": 1.0,
+      "Tropicana Pineapple": 1.0,
+      "Lux Soap": 0.875,
+      "Safeguard Soap": 0.8888888888888888,
+      "Dettol Soap": 0.8888888888888888,
+      "Trash Bags": 1.0,
+      "MG Pen Set": 1.0
+    },
+    "sim_val": {
+      "Fanta Grape": 0.0,
+      "If Coconut": 0.0,
+      "Tropicana": 0.0,
+      "Daily C Grape Juice": 0.0,
+      "AD Calcium Milk": 0.0,
+      "Aojiru": 0.0,
+      "Pepsi Real Sugar": 0.0,
+      "Wanglaoji": 0.0,
+      "Yili Peach Yogurt": 0.0,
+      "Vita Coconut": 0.0,
+      "Daily C Orange Juice": 0.0,
+      "HK Orange Fanta": 0.0,
+      "Robuk Velvet Latte": 0.0,
+      "NEVER Coconut Latte": 0.0,
+      "Nongfu Spring": 0.0,
+      "Sprite": 0.0,
+      "Dahongpao Milk Tea": 0.0,
+      "Coca-Cola": 0.0,
+      "Ginger Ale": 0.0,
+      "Pepsi": 0.0,
+      "Yili Strawberry Yogurt": 0.0,
+      "Fanta Strawberry": 0.0,
+      "Bottled Coca-Cola": 0.0,
+      "Schweppes C": 0.0,
+      "MM Yellow": 0.0,
+      "Warheads Watermelon": 0.0,
+      "Warheads Blue Raspberry": 0.0,
+      "Warheads Mixed": 0.0,
+      "Mirinda Orange": 0.0,
+      "Mirinda Apple": 0.0,
+      "MM Red": 0.0,
+      "Frozen Pear": 0.0,
+      "Fanta Mixed Berry": 0.0,
+      "Arizona Lemon Tea": 0.0,
+      "Wangzai Milk": 0.0,
+      "WeatherClock": 0.0,
+      "Sprite Cherry Lime": 0.0,
+      "Arizona Fruit Punch": 0.0,
+      "Fanta Pineapple": 0.0,
+      "PandaTowel": 0.0,
+      "KeyCleanTool": 0.0,
+      "ClipLight": 0.0,
+      "DeskMetalStand": 0.0,
+      "RoseSachet": 0.0,
+      "LuckyTowel": 0.0,
+      "LeafSpoon": 0.0,
+      "HandFan": 0.0,
+      "FoldCup": 0.0,
+      "Lays Original": 0.0,
+      "Lays Cucumber": 0.0,
+      "Lays Barbecue": 0.0,
+      "Danisa Cookies": 0.0,
+      "Pocky Chocolate": 0.0,
+      "RITZ Crackers": 0.0,
+      "Fruit Roll-ups": 0.0,
+      "LOT100 Mango": 0.0,
+      "LOT100 Mixed Fruit": 0.0,
+      "LOT100 Grape": 0.0,
+      "Panda Toy": 0.0,
+      "Itoen Oolong": 0.0,
+      "Cestbon": 0.0,
+      "Minute Maid Peach": 0.0,
+      "Miranda Peach": 0.0,
+      "Ganten": 0.0,
+      "Huayang Soda": 0.0,
+      "Yineng Juice": 0.0,
+      "Arizona Green Tea": 0.0,
+      "Arizona Arnold": 0.0,
+      "Arizona Mango": 0.0,
+      "Arizona Watermelon": 0.0,
+      "Arizona Raspberry Tea": 0.0,
+      "Dr Pepper Soda": 0.0,
+      "Dr Pepper Zero Sugar": 0.0,
+      "Liquid Death Peach": 0.0,
+      "Liquid Death Sweet Tea": 0.0,
+      "Liquid Death Blueberry": 0.0,
+      "Bubbly Raspberry": 0.0,
+      "Celsius Orange": 0.0,
+      "Diet Coke": 0.0,
+      "Izze Orange": 0.0,
+      "Izze Blackberry": 0.0,
+      "Izze Apple": 0.0,
+      "Izze Grapefruit": 0.0,
+      "Red Bull": 0.0,
+      "Spindrift Lemon": 0.0,
+      "Minute Maid Lemonade": 0.0,
+      "Starry Soda": 0.0,
+      "Coca-Cola Cherry": 0.0,
+      "Strawberry Ginger Ale": 0.0,
+      "Monster Black": 0.0,
+      "Monster White": 0.0,
+      "Monster Violet": 0.0,
+      "Monster Red": 0.0,
+      "Monster Blue": 0.0,
+      "Monster Green": 0.0,
+      "Vita Extra Coconut": 0.0,
+      "Premier Protein": 0.0,
+      "Tropicana Apple": 0.0,
+      "Tropicana Pineapple": 0.0,
+      "Lux Soap": 0.0,
+      "Safeguard Soap": 0.0,
+      "Dettol Soap": 0.0,
+      "Trash Bags": 0.0,
+      "MG Pen Set": 0.0
+    }
+  }
+}

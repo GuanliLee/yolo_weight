@@ -1,0 +1,27 @@
+{
+  "weight_filename": "yolo26m_wrist_held_104sku_20261110_v6_candidate.pt",
+  "weight_sha256": "4c6732e27cd9fec5563dd2d98d2033ff1e2c4060479e1b09d447bf515094b9ce",
+  "support_files": [
+    "MODEL_INFO.json",
+    "training_coverage.json",
+    "held_selection.py",
+    "test_review_complete.json",
+    "evaluation_metrics.json",
+    "scope_active104.json",
+    "paired_old_class_results.json",
+    "requirements.txt",
+    "composition_audit.json",
+    "test_dataset_frozen.json",
+    "held_policy.json",
+    "test_parent101_predictions.json",
+    "wrist104_training_report.html",
+    "test_label_review_overrides.json",
+    "README.txt",
+    "infer_wrist104.py",
+    "fresh_test_coverage.json",
+    "test_predictions.json",
+    "SELECTION_FROZEN.json",
+    "classes104.json"
+  ],
+  "production_alias_changed": false
+}

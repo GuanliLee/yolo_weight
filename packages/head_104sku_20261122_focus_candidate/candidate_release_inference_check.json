@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "frames": 129,
+  "per_object_operating_outcomes_preserved": true,
+  "weight": "/home/liguanli/wrist104_20261109/head104_focus_20261122/release_head104_focus_candidate/yolo26m_head_104sku_20261122_focus_candidate.pt",
+  "counts": {
+    "known_objects": 1169,
+    "correct": 1058,
+    "wrong": 44,
+    "miss": 67,
+    "extra_false_detections": 68
+  },
+  "physical_gpu": 6,
+  "production_activated": false
+}

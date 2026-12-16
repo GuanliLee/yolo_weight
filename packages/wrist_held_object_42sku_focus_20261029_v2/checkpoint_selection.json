@@ -1,0 +1,879 @@
+{
+  "selected_unix": 1793262799.5954626,
+  "selected_weights": "/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/models/guarded_exports/best.pt",
+  "selection_inputs": "106 validation images only; no regression results used to choose this checkpoint",
+  "criterion": "Original/non-focus/empty-FP guards, maximize correct held class+IoU>=.5, then focus correct, then fewer wrong classes.",
+  "training_mode": "Frozen baseline backbone, geometry, BN and non-focus classifier rows; only eight focus classifier rows adapted",
+  "fixed_state_audit": {
+    "all_non_classifier_state_exactly_baseline": true,
+    "non_focus_classifier_rows_exactly_baseline": true,
+    "focus_ids": [
+      2,
+      10,
+      39,
+      40,
+      41,
+      44,
+      48,
+      49
+    ]
+  },
+  "eligible_candidates": 6,
+  "validation_improved_with_guards": true,
+  "baseline": {
+    "tag": "baseline_validation",
+    "weights": "/opt/shared_assets/ligl/wrist42_held_20261029/models/wrist71_held42_native_v1.pt",
+    "overall": {
+      "frames": 106,
+      "source_groups": 52,
+      "positive_targets": 91,
+      "correct": 74,
+      "wrong_class": 13,
+      "wrong_target_or_localization": 0,
+      "no_detection": 4,
+      "empty_frames": 15,
+      "correct_empty": 5,
+      "empty_false_positives": 10,
+      "held_recognition_recall": 0.8131868131868132,
+      "reported_label_precision": 0.7628865979381443,
+      "sku_only_correct": 74,
+      "outcomes": {
+        "correct": 74,
+        "no_detection": 4,
+        "wrong_class": 13,
+        "false_positive_empty": 10,
+        "correct_empty": 5
+      }
+    },
+    "focus": {
+      "frames": 55,
+      "source_groups": 20,
+      "positive_targets": 55,
+      "correct": 43,
+      "wrong_class": 9,
+      "wrong_target_or_localization": 0,
+      "no_detection": 3,
+      "empty_frames": 0,
+      "correct_empty": 0,
+      "empty_false_positives": 0,
+      "held_recognition_recall": 0.7818181818181819,
+      "reported_label_precision": 0.8269230769230769,
+      "sku_only_correct": 43,
+      "outcomes": {
+        "correct": 43,
+        "wrong_class": 9,
+        "no_detection": 3
+      }
+    },
+    "other_classes": {
+      "frames": 36,
+      "source_groups": 32,
+      "positive_targets": 36,
+      "correct": 31,
+      "wrong_class": 4,
+      "wrong_target_or_localization": 0,
+      "no_detection": 1,
+      "empty_frames": 0,
+      "correct_empty": 0,
+      "empty_false_positives": 0,
+      "held_recognition_recall": 0.8611111111111112,
+      "reported_label_precision": 0.8857142857142857,
+      "sku_only_correct": 31,
+      "outcomes": {
+        "correct": 31,
+        "no_detection": 1,
+        "wrong_class": 4
+      }
+    },
+    "original_validation": {
+      "frames": 42,
+      "source_groups": 36,
+      "positive_targets": 42,
+      "correct": 37,
+      "wrong_class": 4,
+      "wrong_target_or_localization": 0,
+      "no_detection": 1,
+      "empty_frames": 0,
+      "correct_empty": 0,
+      "empty_false_positives": 0,
+      "held_recognition_recall": 0.8809523809523809,
+      "reported_label_precision": 0.9024390243902439,
+      "sku_only_correct": 37,
+      "outcomes": {
+        "correct": 37,
+        "no_detection": 1,
+        "wrong_class": 4
+      }
+    },
+    "added_validation": {
+      "frames": 64,
+      "source_groups": 22,
+      "positive_targets": 49,
+      "correct": 37,
+      "wrong_class": 9,
+      "wrong_target_or_localization": 0,
+      "no_detection": 3,
+      "empty_frames": 15,
+      "correct_empty": 5,
+      "empty_false_positives": 10,
+      "held_recognition_recall": 0.7551020408163265,
+      "reported_label_precision": 0.6607142857142857,
+      "sku_only_correct": 37,
+      "outcomes": {
+        "false_positive_empty": 10,
+        "correct": 37,
+        "wrong_class": 9,
+        "correct_empty": 5,
+        "no_detection": 3
+      }
+    }
+  },
+  "winner": {
+    "tag": "guarded_best_validation",
+    "weights": "/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/models/guarded_exports/best.pt",
+    "overall": {
+      "frames": 106,
+      "source_groups": 52,
+      "positive_targets": 91,
+      "correct": 84,
+      "wrong_class": 6,
+      "wrong_target_or_localization": 0,
+      "no_detection": 1,
+      "empty_frames": 15,
+      "correct_empty": 5,
+      "empty_false_positives": 10,
+      "held_recognition_recall": 0.9230769230769231,
+      "reported_label_precision": 0.84,
+      "sku_only_correct": 84,
+      "outcomes": {
+        "correct": 84,
+        "no_detection": 1,
+        "wrong_class": 6,
+        "false_positive_empty": 10,
+        "correct_empty": 5
+      }
+    },
+    "focus": {
+      "frames": 55,
+      "source_groups": 20,
+      "positive_targets": 55,
+      "correct": 53,
+      "wrong_class": 2,
+      "wrong_target_or_localization": 0,
+      "no_detection": 0,
+      "empty_frames": 0,
+      "correct_empty": 0,
+      "empty_false_positives": 0,
+      "held_recognition_recall": 0.9636363636363636,
+      "reported_label_precision": 0.9636363636363636,
+      "sku_only_correct": 53,
+      "outcomes": {
+        "correct": 53,
+        "wrong_class": 2
+      }
+    },
+    "other_classes": {
+      "frames": 36,
+      "source_groups": 32,
+      "positive_targets": 36,
+      "correct": 31,
+      "wrong_class": 4,
+      "wrong_target_or_localization": 0,
+      "no_detection": 1,
+      "empty_frames": 0,
+      "correct_empty": 0,
+      "empty_false_positives": 0,
+      "held_recognition_recall": 0.8611111111111112,
+      "reported_label_precision": 0.8857142857142857,
+      "sku_only_correct": 31,
+      "outcomes": {
+        "correct": 31,
+        "no_detection": 1,
+        "wrong_class": 4
+      }
+    },
+    "original_validation": {
+      "frames": 42,
+      "source_groups": 36,
+      "positive_targets": 42,
+      "correct": 37,
+      "wrong_class": 4,
+      "wrong_target_or_localization": 0,
+      "no_detection": 1,
+      "empty_frames": 0,
+      "correct_empty": 0,
+      "empty_false_positives": 0,
+      "held_recognition_recall": 0.8809523809523809,
+      "reported_label_precision": 0.9024390243902439,
+      "sku_only_correct": 37,
+      "outcomes": {
+        "correct": 37,
+        "no_detection": 1,
+        "wrong_class": 4
+      }
+    },
+    "added_validation": {
+      "frames": 64,
+      "source_groups": 22,
+      "positive_targets": 49,
+      "correct": 47,
+      "wrong_class": 2,
+      "wrong_target_or_localization": 0,
+      "no_detection": 0,
+      "empty_frames": 15,
+      "correct_empty": 5,
+      "empty_false_positives": 10,
+      "held_recognition_recall": 0.9591836734693877,
+      "reported_label_precision": 0.7966101694915254,
+      "sku_only_correct": 47,
+      "outcomes": {
+        "false_positive_empty": 10,
+        "correct": 47,
+        "wrong_class": 2,
+        "correct_empty": 5
+      }
+    }
+  },
+  "candidates": [
+    {
+      "tag": "guarded_best_validation",
+      "weights": "/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/models/guarded_exports/best.pt",
+      "overall": {
+        "frames": 106,
+        "source_groups": 52,
+        "positive_targets": 91,
+        "correct": 84,
+        "wrong_class": 6,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 15,
+        "correct_empty": 5,
+        "empty_false_positives": 10,
+        "held_recognition_recall": 0.9230769230769231,
+        "reported_label_precision": 0.84,
+        "sku_only_correct": 84,
+        "outcomes": {
+          "correct": 84,
+          "no_detection": 1,
+          "wrong_class": 6,
+          "false_positive_empty": 10,
+          "correct_empty": 5
+        }
+      },
+      "focus": {
+        "frames": 55,
+        "source_groups": 20,
+        "positive_targets": 55,
+        "correct": 53,
+        "wrong_class": 2,
+        "wrong_target_or_localization": 0,
+        "no_detection": 0,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.9636363636363636,
+        "reported_label_precision": 0.9636363636363636,
+        "sku_only_correct": 53,
+        "outcomes": {
+          "correct": 53,
+          "wrong_class": 2
+        }
+      },
+      "other_classes": {
+        "frames": 36,
+        "source_groups": 32,
+        "positive_targets": 36,
+        "correct": 31,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8611111111111112,
+        "reported_label_precision": 0.8857142857142857,
+        "sku_only_correct": 31,
+        "outcomes": {
+          "correct": 31,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "original_validation": {
+        "frames": 42,
+        "source_groups": 36,
+        "positive_targets": 42,
+        "correct": 37,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8809523809523809,
+        "reported_label_precision": 0.9024390243902439,
+        "sku_only_correct": 37,
+        "outcomes": {
+          "correct": 37,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "added_validation": {
+        "frames": 64,
+        "source_groups": 22,
+        "positive_targets": 49,
+        "correct": 47,
+        "wrong_class": 2,
+        "wrong_target_or_localization": 0,
+        "no_detection": 0,
+        "empty_frames": 15,
+        "correct_empty": 5,
+        "empty_false_positives": 10,
+        "held_recognition_recall": 0.9591836734693877,
+        "reported_label_precision": 0.7966101694915254,
+        "sku_only_correct": 47,
+        "outcomes": {
+          "false_positive_empty": 10,
+          "correct": 47,
+          "wrong_class": 2,
+          "correct_empty": 5
+        }
+      }
+    },
+    {
+      "tag": "guarded_last_validation",
+      "weights": "/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/models/guarded_exports/last.pt",
+      "overall": {
+        "frames": 106,
+        "source_groups": 52,
+        "positive_targets": 91,
+        "correct": 84,
+        "wrong_class": 6,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 15,
+        "correct_empty": 5,
+        "empty_false_positives": 10,
+        "held_recognition_recall": 0.9230769230769231,
+        "reported_label_precision": 0.84,
+        "sku_only_correct": 84,
+        "outcomes": {
+          "correct": 84,
+          "no_detection": 1,
+          "wrong_class": 6,
+          "false_positive_empty": 10,
+          "correct_empty": 5
+        }
+      },
+      "focus": {
+        "frames": 55,
+        "source_groups": 20,
+        "positive_targets": 55,
+        "correct": 53,
+        "wrong_class": 2,
+        "wrong_target_or_localization": 0,
+        "no_detection": 0,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.9636363636363636,
+        "reported_label_precision": 0.9636363636363636,
+        "sku_only_correct": 53,
+        "outcomes": {
+          "correct": 53,
+          "wrong_class": 2
+        }
+      },
+      "other_classes": {
+        "frames": 36,
+        "source_groups": 32,
+        "positive_targets": 36,
+        "correct": 31,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8611111111111112,
+        "reported_label_precision": 0.8857142857142857,
+        "sku_only_correct": 31,
+        "outcomes": {
+          "correct": 31,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "original_validation": {
+        "frames": 42,
+        "source_groups": 36,
+        "positive_targets": 42,
+        "correct": 37,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8809523809523809,
+        "reported_label_precision": 0.9024390243902439,
+        "sku_only_correct": 37,
+        "outcomes": {
+          "correct": 37,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "added_validation": {
+        "frames": 64,
+        "source_groups": 22,
+        "positive_targets": 49,
+        "correct": 47,
+        "wrong_class": 2,
+        "wrong_target_or_localization": 0,
+        "no_detection": 0,
+        "empty_frames": 15,
+        "correct_empty": 5,
+        "empty_false_positives": 10,
+        "held_recognition_recall": 0.9591836734693877,
+        "reported_label_precision": 0.7966101694915254,
+        "sku_only_correct": 47,
+        "outcomes": {
+          "false_positive_empty": 10,
+          "correct": 47,
+          "wrong_class": 2,
+          "correct_empty": 5
+        }
+      }
+    },
+    {
+      "tag": "guarded_epoch0_validation",
+      "weights": "/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/models/guarded_exports/epoch0.pt",
+      "overall": {
+        "frames": 106,
+        "source_groups": 52,
+        "positive_targets": 91,
+        "correct": 80,
+        "wrong_class": 7,
+        "wrong_target_or_localization": 0,
+        "no_detection": 4,
+        "empty_frames": 15,
+        "correct_empty": 6,
+        "empty_false_positives": 9,
+        "held_recognition_recall": 0.8791208791208791,
+        "reported_label_precision": 0.8333333333333334,
+        "sku_only_correct": 80,
+        "outcomes": {
+          "correct": 80,
+          "no_detection": 4,
+          "wrong_class": 7,
+          "false_positive_empty": 9,
+          "correct_empty": 6
+        }
+      },
+      "focus": {
+        "frames": 55,
+        "source_groups": 20,
+        "positive_targets": 55,
+        "correct": 49,
+        "wrong_class": 3,
+        "wrong_target_or_localization": 0,
+        "no_detection": 3,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8909090909090909,
+        "reported_label_precision": 0.9423076923076923,
+        "sku_only_correct": 49,
+        "outcomes": {
+          "correct": 49,
+          "wrong_class": 3,
+          "no_detection": 3
+        }
+      },
+      "other_classes": {
+        "frames": 36,
+        "source_groups": 32,
+        "positive_targets": 36,
+        "correct": 31,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8611111111111112,
+        "reported_label_precision": 0.8857142857142857,
+        "sku_only_correct": 31,
+        "outcomes": {
+          "correct": 31,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "original_validation": {
+        "frames": 42,
+        "source_groups": 36,
+        "positive_targets": 42,
+        "correct": 37,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8809523809523809,
+        "reported_label_precision": 0.9024390243902439,
+        "sku_only_correct": 37,
+        "outcomes": {
+          "correct": 37,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "added_validation": {
+        "frames": 64,
+        "source_groups": 22,
+        "positive_targets": 49,
+        "correct": 43,
+        "wrong_class": 3,
+        "wrong_target_or_localization": 0,
+        "no_detection": 3,
+        "empty_frames": 15,
+        "correct_empty": 6,
+        "empty_false_positives": 9,
+        "held_recognition_recall": 0.8775510204081632,
+        "reported_label_precision": 0.7818181818181819,
+        "sku_only_correct": 43,
+        "outcomes": {
+          "false_positive_empty": 9,
+          "correct": 43,
+          "wrong_class": 3,
+          "correct_empty": 6,
+          "no_detection": 3
+        }
+      }
+    },
+    {
+      "tag": "guarded_epoch3_validation",
+      "weights": "/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/models/guarded_exports/epoch3.pt",
+      "overall": {
+        "frames": 106,
+        "source_groups": 52,
+        "positive_targets": 91,
+        "correct": 83,
+        "wrong_class": 6,
+        "wrong_target_or_localization": 0,
+        "no_detection": 2,
+        "empty_frames": 15,
+        "correct_empty": 6,
+        "empty_false_positives": 9,
+        "held_recognition_recall": 0.9120879120879121,
+        "reported_label_precision": 0.8469387755102041,
+        "sku_only_correct": 83,
+        "outcomes": {
+          "correct": 83,
+          "no_detection": 2,
+          "wrong_class": 6,
+          "false_positive_empty": 9,
+          "correct_empty": 6
+        }
+      },
+      "focus": {
+        "frames": 55,
+        "source_groups": 20,
+        "positive_targets": 55,
+        "correct": 52,
+        "wrong_class": 2,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.9454545454545454,
+        "reported_label_precision": 0.9629629629629629,
+        "sku_only_correct": 52,
+        "outcomes": {
+          "correct": 52,
+          "wrong_class": 2,
+          "no_detection": 1
+        }
+      },
+      "other_classes": {
+        "frames": 36,
+        "source_groups": 32,
+        "positive_targets": 36,
+        "correct": 31,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8611111111111112,
+        "reported_label_precision": 0.8857142857142857,
+        "sku_only_correct": 31,
+        "outcomes": {
+          "correct": 31,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "original_validation": {
+        "frames": 42,
+        "source_groups": 36,
+        "positive_targets": 42,
+        "correct": 37,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8809523809523809,
+        "reported_label_precision": 0.9024390243902439,
+        "sku_only_correct": 37,
+        "outcomes": {
+          "correct": 37,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "added_validation": {
+        "frames": 64,
+        "source_groups": 22,
+        "positive_targets": 49,
+        "correct": 46,
+        "wrong_class": 2,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 15,
+        "correct_empty": 6,
+        "empty_false_positives": 9,
+        "held_recognition_recall": 0.9387755102040817,
+        "reported_label_precision": 0.8070175438596491,
+        "sku_only_correct": 46,
+        "outcomes": {
+          "false_positive_empty": 9,
+          "correct": 46,
+          "wrong_class": 2,
+          "correct_empty": 6,
+          "no_detection": 1
+        }
+      }
+    },
+    {
+      "tag": "guarded_epoch6_validation",
+      "weights": "/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/models/guarded_exports/epoch6.pt",
+      "overall": {
+        "frames": 106,
+        "source_groups": 52,
+        "positive_targets": 91,
+        "correct": 84,
+        "wrong_class": 6,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 15,
+        "correct_empty": 5,
+        "empty_false_positives": 10,
+        "held_recognition_recall": 0.9230769230769231,
+        "reported_label_precision": 0.84,
+        "sku_only_correct": 84,
+        "outcomes": {
+          "correct": 84,
+          "no_detection": 1,
+          "wrong_class": 6,
+          "false_positive_empty": 10,
+          "correct_empty": 5
+        }
+      },
+      "focus": {
+        "frames": 55,
+        "source_groups": 20,
+        "positive_targets": 55,
+        "correct": 53,
+        "wrong_class": 2,
+        "wrong_target_or_localization": 0,
+        "no_detection": 0,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.9636363636363636,
+        "reported_label_precision": 0.9636363636363636,
+        "sku_only_correct": 53,
+        "outcomes": {
+          "correct": 53,
+          "wrong_class": 2
+        }
+      },
+      "other_classes": {
+        "frames": 36,
+        "source_groups": 32,
+        "positive_targets": 36,
+        "correct": 31,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8611111111111112,
+        "reported_label_precision": 0.8857142857142857,
+        "sku_only_correct": 31,
+        "outcomes": {
+          "correct": 31,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "original_validation": {
+        "frames": 42,
+        "source_groups": 36,
+        "positive_targets": 42,
+        "correct": 37,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8809523809523809,
+        "reported_label_precision": 0.9024390243902439,
+        "sku_only_correct": 37,
+        "outcomes": {
+          "correct": 37,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "added_validation": {
+        "frames": 64,
+        "source_groups": 22,
+        "positive_targets": 49,
+        "correct": 47,
+        "wrong_class": 2,
+        "wrong_target_or_localization": 0,
+        "no_detection": 0,
+        "empty_frames": 15,
+        "correct_empty": 5,
+        "empty_false_positives": 10,
+        "held_recognition_recall": 0.9591836734693877,
+        "reported_label_precision": 0.7966101694915254,
+        "sku_only_correct": 47,
+        "outcomes": {
+          "false_positive_empty": 10,
+          "correct": 47,
+          "wrong_class": 2,
+          "correct_empty": 5
+        }
+      }
+    },
+    {
+      "tag": "guarded_epoch9_validation",
+      "weights": "/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/models/guarded_exports/epoch9.pt",
+      "overall": {
+        "frames": 106,
+        "source_groups": 52,
+        "positive_targets": 91,
+        "correct": 84,
+        "wrong_class": 6,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 15,
+        "correct_empty": 5,
+        "empty_false_positives": 10,
+        "held_recognition_recall": 0.9230769230769231,
+        "reported_label_precision": 0.84,
+        "sku_only_correct": 84,
+        "outcomes": {
+          "correct": 84,
+          "no_detection": 1,
+          "wrong_class": 6,
+          "false_positive_empty": 10,
+          "correct_empty": 5
+        }
+      },
+      "focus": {
+        "frames": 55,
+        "source_groups": 20,
+        "positive_targets": 55,
+        "correct": 53,
+        "wrong_class": 2,
+        "wrong_target_or_localization": 0,
+        "no_detection": 0,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.9636363636363636,
+        "reported_label_precision": 0.9636363636363636,
+        "sku_only_correct": 53,
+        "outcomes": {
+          "correct": 53,
+          "wrong_class": 2
+        }
+      },
+      "other_classes": {
+        "frames": 36,
+        "source_groups": 32,
+        "positive_targets": 36,
+        "correct": 31,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8611111111111112,
+        "reported_label_precision": 0.8857142857142857,
+        "sku_only_correct": 31,
+        "outcomes": {
+          "correct": 31,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "original_validation": {
+        "frames": 42,
+        "source_groups": 36,
+        "positive_targets": 42,
+        "correct": 37,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "empty_frames": 0,
+        "correct_empty": 0,
+        "empty_false_positives": 0,
+        "held_recognition_recall": 0.8809523809523809,
+        "reported_label_precision": 0.9024390243902439,
+        "sku_only_correct": 37,
+        "outcomes": {
+          "correct": 37,
+          "no_detection": 1,
+          "wrong_class": 4
+        }
+      },
+      "added_validation": {
+        "frames": 64,
+        "source_groups": 22,
+        "positive_targets": 49,
+        "correct": 47,
+        "wrong_class": 2,
+        "wrong_target_or_localization": 0,
+        "no_detection": 0,
+        "empty_frames": 15,
+        "correct_empty": 5,
+        "empty_false_positives": 10,
+        "held_recognition_recall": 0.9591836734693877,
+        "reported_label_precision": 0.7966101694915254,
+        "sku_only_correct": 47,
+        "outcomes": {
+          "false_positive_empty": 10,
+          "correct": 47,
+          "wrong_class": 2,
+          "correct_empty": 5
+        }
+      }
+    }
+  ]
+}

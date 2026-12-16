@@ -1,0 +1,16 @@
+{
+  "recommended_detector": "yolo26m_head_104sku_20261215_table_guarded_candidate.pt",
+  "classification_weight": "yolo26m_table_sku_crop_review_20261215.pt",
+  "winner": {
+    "policy": {
+      "main_conf": 0.15,
+      "switch_conf": 0.86,
+      "rescue_conf": 0.98,
+      "tiles": false,
+      "containment": 0.72,
+      "min_rescue_raw": 0.05
+    }
+  },
+  "detector_sha256": "d4e3854ae6857ca8cf1d055120627a8ec3b081619aac0babef67de8092ba7e7a",
+  "classification_sha256": "cc76df089be198e5005336b8adfe25e1b476d6bf72b36264814bf156266bc1ca"
+}

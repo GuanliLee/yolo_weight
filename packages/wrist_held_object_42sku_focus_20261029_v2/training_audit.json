@@ -1,0 +1,32 @@
+{
+  "training_mode": "Only final classifier rows for eight focus IDs; backbone, box branch, BN stats and other class rows frozen",
+  "trainable_tensors": [
+    "model.23.cv3.0.2.weight",
+    "model.23.cv3.0.2.bias",
+    "model.23.cv3.1.2.weight",
+    "model.23.cv3.1.2.bias",
+    "model.23.cv3.2.2.weight",
+    "model.23.cv3.2.2.bias",
+    "model.23.one2one_cv3.0.2.weight",
+    "model.23.one2one_cv3.0.2.bias",
+    "model.23.one2one_cv3.1.2.weight",
+    "model.23.one2one_cv3.1.2.bias",
+    "model.23.one2one_cv3.2.2.weight",
+    "model.23.one2one_cv3.2.2.bias"
+  ],
+  "focus_ids": [
+    2,
+    10,
+    39,
+    40,
+    41,
+    44,
+    48,
+    49
+  ],
+  "criterion": "ultralytics.utils.loss.E2ELoss",
+  "final_export": "Restore all non-focus state exactly from baseline before evaluation",
+  "initial_weights": "/opt/shared_assets/ligl/wrist42_held_20261029/models/wrist71_held42_native_v1.pt",
+  "training_unique_images": 1611,
+  "note": "Previous holdout observed; subsequent use is regression only, no fresh independent test"
+}

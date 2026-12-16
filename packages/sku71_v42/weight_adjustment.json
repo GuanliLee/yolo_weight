@@ -1,0 +1,94 @@
+{
+  "created_at": 1792067293.1398602,
+  "recipient_sha256": "547bd6c33bdbdef6bd30b730e96792d87ad1155cc24e96886448c3c96912f90f",
+  "donor_sha256": "547bd6c33bdbdef6bd30b730e96792d87ad1155cc24e96886448c3c96912f90f",
+  "class_id": 19,
+  "blend": 0.0,
+  "bias_offset": -0.08,
+  "changed": [
+    {
+      "checkpoint_model": "ema",
+      "tensor": "cv3.0.bias",
+      "class_id": 19,
+      "values": 1,
+      "changed_values": 1
+    },
+    {
+      "checkpoint_model": "ema",
+      "tensor": "cv3.0.weight",
+      "class_id": 19,
+      "values": 256,
+      "changed_values": 0
+    },
+    {
+      "checkpoint_model": "ema",
+      "tensor": "cv3.1.bias",
+      "class_id": 19,
+      "values": 1,
+      "changed_values": 1
+    },
+    {
+      "checkpoint_model": "ema",
+      "tensor": "cv3.1.weight",
+      "class_id": 19,
+      "values": 256,
+      "changed_values": 0
+    },
+    {
+      "checkpoint_model": "ema",
+      "tensor": "cv3.2.bias",
+      "class_id": 19,
+      "values": 1,
+      "changed_values": 1
+    },
+    {
+      "checkpoint_model": "ema",
+      "tensor": "cv3.2.weight",
+      "class_id": 19,
+      "values": 256,
+      "changed_values": 0
+    },
+    {
+      "checkpoint_model": "ema",
+      "tensor": "one2one_cv3.0.bias",
+      "class_id": 19,
+      "values": 1,
+      "changed_values": 1
+    },
+    {
+      "checkpoint_model": "ema",
+      "tensor": "one2one_cv3.0.weight",
+      "class_id": 19,
+      "values": 256,
+      "changed_values": 0
+    },
+    {
+      "checkpoint_model": "ema",
+      "tensor": "one2one_cv3.1.bias",
+      "class_id": 19,
+      "values": 1,
+      "changed_values": 1
+    },
+    {
+      "checkpoint_model": "ema",
+      "tensor": "one2one_cv3.1.weight",
+      "class_id": 19,
+      "values": 256,
+      "changed_values": 0
+    },
+    {
+      "checkpoint_model": "ema",
+      "tensor": "one2one_cv3.2.bias",
+      "class_id": 19,
+      "values": 1,
+      "changed_values": 1
+    },
+    {
+      "checkpoint_model": "ema",
+      "tensor": "one2one_cv3.2.weight",
+      "class_id": 19,
+      "values": 256,
+      "changed_values": 0
+    }
+  ]
+}

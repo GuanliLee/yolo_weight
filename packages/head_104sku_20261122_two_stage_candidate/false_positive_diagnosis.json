@@ -1,0 +1,1093 @@
+{
+  "counts": {
+    "same_SKU_duplicate_iou50": 17,
+    "different_SKU_overlap": 9,
+    "same_SKU_poor_geometry": 30,
+    "unmatched": 1
+  },
+  "examples": [
+    {
+      "id": "h104_aaded232836b4011906c3fa44bad932e_200",
+      "class_name": "Wanglaoji",
+      "nearest_GT": "Wanglaoji",
+      "iou": 0.5652671295249296,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        0.0,
+        256.16461181640625,
+        38.86833190917969,
+        360.5397644042969
+      ],
+      "gt_bbox": [
+        0.0,
+        263.04,
+        28.8,
+        392.16
+      ]
+    },
+    {
+      "id": "h104_ad8c42560ae746a78e08d30e79459228_26",
+      "class_name": "Sprite",
+      "nearest_GT": "Sprite",
+      "iou": 0.5139490024427575,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        208.06051635742188,
+        244.54421997070312,
+        262.3033447265625,
+        333.01605224609375
+      ],
+      "gt_bbox": [
+        192.0,
+        265.44,
+        256.64,
+        340.8
+      ]
+    },
+    {
+      "id": "h104_144b459ceb44426292552a547c9e56f4_46",
+      "class_name": "MM Yellow",
+      "nearest_GT": "Schweppes C",
+      "iou": 0.17012666220237369,
+      "kind": "different_SKU_overlap",
+      "bbox": [
+        0.0,
+        219.78268432617188,
+        10.75555419921875,
+        382.7274169921875
+      ],
+      "gt_bbox": [
+        0.0,
+        171.84,
+        48.0,
+        375.84
+      ]
+    },
+    {
+      "id": "h104_3d044d5fd4464eee9aabe49a5eb3785d_24",
+      "class_name": "Sprite",
+      "nearest_GT": "Sprite",
+      "iou": 0.3173318233419361,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        0.014567057602107525,
+        273.3147888183594,
+        27.756057739257812,
+        386.7474060058594
+      ],
+      "gt_bbox": [
+        0.0,
+        250.56,
+        65.92,
+        367.68
+      ]
+    },
+    {
+      "id": "h104_3d044d5fd4464eee9aabe49a5eb3785d_24",
+      "class_name": "HK Orange Fanta",
+      "nearest_GT": "HK Orange Fanta",
+      "iou": 0.5250570953001407,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        358.76385498046875,
+        233.21871948242188,
+        410.06103515625,
+        305.5695495605469
+      ],
+      "gt_bbox": [
+        347.52,
+        233.76,
+        408.32,
+        342.72
+      ]
+    },
+    {
+      "id": "h104_3d044d5fd4464eee9aabe49a5eb3785d_24",
+      "class_name": "Ginger Ale",
+      "nearest_GT": "Ginger Ale",
+      "iou": 0.5206403096064081,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        437.07568359375,
+        230.8002166748047,
+        487.23455810546875,
+        323.86859130859375
+      ],
+      "gt_bbox": [
+        439.68,
+        244.8,
+        499.2,
+        350.88
+      ]
+    },
+    {
+      "id": "h104_c02b7ec12dc247d6b72c81bbeee7c938_102",
+      "class_name": "Nongfu Spring",
+      "nearest_GT": "Nongfu Spring",
+      "iou": 0.32754708648039343,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        557.2125244140625,
+        200.2316131591797,
+        602.793701171875,
+        353.5654296875
+      ],
+      "gt_bbox": [
+        518.4,
+        199.68,
+        606.08,
+        443.04
+      ]
+    },
+    {
+      "id": "h104_ed96fca0863a4fdf8444c39e4ea37760_328",
+      "class_name": "Fanta Grape",
+      "nearest_GT": "Fanta Grape",
+      "iou": 0.5957109837805358,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        602.7581787109375,
+        270.370849609375,
+        640.0,
+        410.166259765625
+      ],
+      "gt_bbox": [
+        584.32,
+        256.8,
+        640.0,
+        413.76
+      ]
+    },
+    {
+      "id": "h104_e15b3ee7603e4252a3391fcb67e18602_42",
+      "class_name": "WeatherClock",
+      "nearest_GT": "WeatherClock",
+      "iou": 0.44639570229973197,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        519.3190307617188,
+        264.589111328125,
+        576.54638671875,
+        368.32958984375
+      ],
+      "gt_bbox": [
+        503.68,
+        254.88,
+        556.16,
+        360.96
+      ]
+    },
+    {
+      "id": "h104_c8f197f9ee2340049a6564b943066088_20",
+      "class_name": "Warheads Blue Raspberry",
+      "nearest_GT": "Warheads Blue Raspberry",
+      "iou": 0.3849550517261376,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        47.54478073120117,
+        267.3740234375,
+        101.13841247558594,
+        382.8235778808594
+      ],
+      "gt_bbox": [
+        71.04,
+        293.76,
+        97.92,
+        384.0
+      ]
+    },
+    {
+      "id": "h104_f688ce7f6861496eb206fa53b259c87d_18",
+      "class_name": "Ganten",
+      "nearest_GT": "Miranda Peach",
+      "iou": 0.11878260516902847,
+      "kind": "different_SKU_overlap",
+      "bbox": [
+        0.0,
+        223.5936737060547,
+        25.58026695251465,
+        384.7060546875
+      ],
+      "gt_bbox": [
+        12.16,
+        282.72,
+        90.24,
+        395.04
+      ]
+    },
+    {
+      "id": "h104_f688ce7f6861496eb206fa53b259c87d_18",
+      "class_name": "Sprite Cherry Lime",
+      "nearest_GT": "Sprite",
+      "iou": 0.4741334039047665,
+      "kind": "different_SKU_overlap",
+      "bbox": [
+        258.68927001953125,
+        253.49649047851562,
+        316.7724609375,
+        335.61224365234375
+      ],
+      "gt_bbox": [
+        274.56,
+        235.68,
+        325.76,
+        324.48
+      ]
+    },
+    {
+      "id": "h104_0d60d3b3cd9041f7954de9369f16198c_230",
+      "class_name": "Mirinda Apple",
+      "nearest_GT": "Mirinda Apple",
+      "iou": 0.24063496634759202,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        607.65478515625,
+        262.703369140625,
+        640.0,
+        348.958251953125
+      ],
+      "gt_bbox": [
+        564.48,
+        276.48,
+        639.36,
+        397.44
+      ]
+    },
+    {
+      "id": "h104_26c6f2cb9d43498b82d2ac7ae55729f3_13",
+      "class_name": "Sprite Cherry Lime",
+      "nearest_GT": "Sprite Cherry Lime",
+      "iou": 0.2741710839737679,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        316.97064208984375,
+        236.4813232421875,
+        371.827392578125,
+        322.8980712890625
+      ],
+      "gt_bbox": [
+        313.6,
+        273.6,
+        376.32,
+        398.4
+      ]
+    },
+    {
+      "id": "h104_26c6f2cb9d43498b82d2ac7ae55729f3_13",
+      "class_name": "Arizona Fruit Punch",
+      "nearest_GT": "Arizona Fruit Punch",
+      "iou": 0.12659761848423823,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        0.0,
+        228.28067016601562,
+        9.129098892211914,
+        365.73382568359375
+      ],
+      "gt_bbox": [
+        0.0,
+        213.12,
+        54.4,
+        305.76
+      ]
+    },
+    {
+      "id": "h104_26c6f2cb9d43498b82d2ac7ae55729f3_13",
+      "class_name": "Sprite Cherry Lime",
+      "nearest_GT": "Sprite Cherry Lime",
+      "iou": 0.3996914240452831,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        315.9532775878906,
+        252.07321166992188,
+        373.6878356933594,
+        336.39288330078125
+      ],
+      "gt_bbox": [
+        313.6,
+        273.6,
+        376.32,
+        398.4
+      ]
+    },
+    {
+      "id": "h104_e198c966f01640a0874c19fcd4441b2b_37",
+      "class_name": "Arizona Fruit Punch",
+      "nearest_GT": "Arizona Fruit Punch",
+      "iou": 0.1309217449886224,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        0.0,
+        228.36361694335938,
+        8.859559059143066,
+        363.9122009277344
+      ],
+      "gt_bbox": [
+        0.0,
+        213.12,
+        49.28,
+        300.0
+      ]
+    },
+    {
+      "id": "h104_96c200a5ad4b49dd90653c5cc56bf101_31",
+      "class_name": "Arizona Lemon Tea",
+      "nearest_GT": "Arizona Fruit Punch",
+      "iou": 0.2574095395552605,
+      "kind": "different_SKU_overlap",
+      "bbox": [
+        622.8475952148438,
+        236.910888671875,
+        640.0,
+        415.126953125
+      ],
+      "gt_bbox": [
+        585.6,
+        222.72,
+        640.0,
+        367.2
+      ]
+    },
+    {
+      "id": "h104_8505491ee9d74927b5008b522520217c_44",
+      "class_name": "HandFan",
+      "nearest_GT": "FoldCup",
+      "iou": 0.0,
+      "kind": "unmatched",
+      "bbox": [
+        621.9114990234375,
+        224.74142456054688,
+        639.8739624023438,
+        386.9837646484375
+      ],
+      "gt_bbox": [
+        74.24,
+        284.64,
+        177.92,
+        402.72
+      ]
+    },
+    {
+      "id": "h104_79a2dce88fa746749677e6c8b912066a_16",
+      "class_name": "Miranda Peach",
+      "nearest_GT": "Miranda Peach",
+      "iou": 0.39614325520181,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        324.7330627441406,
+        238.06549072265625,
+        383.0018005371094,
+        348.6138610839844
+      ],
+      "gt_bbox": [
+        325.12,
+        275.04,
+        396.8,
+        394.56
+      ]
+    },
+    {
+      "id": "h104_dfbff5b370fa4232b13499dd96ae1251_39",
+      "class_name": "Arizona Watermelon",
+      "nearest_GT": "Arizona Watermelon",
+      "iou": 0.41688753228151776,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        314.4611511230469,
+        219.68980407714844,
+        365.08184814453125,
+        347.32244873046875
+      ],
+      "gt_bbox": [
+        315.52,
+        241.92,
+        380.16,
+        416.64
+      ]
+    },
+    {
+      "id": "h104_dfbff5b370fa4232b13499dd96ae1251_39",
+      "class_name": "Panda Toy",
+      "nearest_GT": "Panda Toy",
+      "iou": 0.48715976204464356,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        377.32000732421875,
+        249.805419921875,
+        452.5576171875,
+        312.9634704589844
+      ],
+      "gt_bbox": [
+        375.04,
+        248.64,
+        455.68,
+        369.6
+      ]
+    },
+    {
+      "id": "h104_6091e647189d450ca83d57d5ccbaa51f_26",
+      "class_name": "Lays Barbecue",
+      "nearest_GT": "Lays Cucumber",
+      "iou": 0.13070001476488052,
+      "kind": "different_SKU_overlap",
+      "bbox": [
+        0.0,
+        221.604248046875,
+        19.82549285888672,
+        377.7469177246094
+      ],
+      "gt_bbox": [
+        0.0,
+        208.8,
+        104.32,
+        435.84
+      ]
+    },
+    {
+      "id": "h104_29b99dcecc364fa5b146122c3e2fed58_32",
+      "class_name": "Miranda Peach",
+      "nearest_GT": "Miranda Peach",
+      "iou": 0.40557661366833997,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        262.33447265625,
+        247.7880859375,
+        317.525146484375,
+        344.404052734375
+      ],
+      "gt_bbox": [
+        254.72,
+        275.04,
+        321.92,
+        393.12
+      ]
+    },
+    {
+      "id": "h104_617fccecc4b34357ab3cbbd97c728229_194",
+      "class_name": "Mirinda Orange",
+      "nearest_GT": "HK Orange Fanta",
+      "iou": 0.2794830642758038,
+      "kind": "different_SKU_overlap",
+      "bbox": [
+        0.0,
+        274.70965576171875,
+        15.490987777709961,
+        387.831787109375
+      ],
+      "gt_bbox": [
+        0.0,
+        276.0,
+        52.48,
+        371.04
+      ]
+    },
+    {
+      "id": "h104_3f339263a34047f88ff164229477eb04_26",
+      "class_name": "Arizona Mango",
+      "nearest_GT": "Arizona Mango",
+      "iou": 0.5392528162076888,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        372.44403076171875,
+        212.75808715820312,
+        418.30096435546875,
+        324.7579040527344
+      ],
+      "gt_bbox": [
+        375.68,
+        226.08,
+        430.72,
+        350.88
+      ]
+    },
+    {
+      "id": "h104_6769604aefaa450b95946a8f9a84088e_18",
+      "class_name": "Bubbly Raspberry",
+      "nearest_GT": "Bubbly Raspberry",
+      "iou": 0.42666321348690783,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        322.70086669921875,
+        254.91259765625,
+        387.22210693359375,
+        355.86761474609375
+      ],
+      "gt_bbox": [
+        321.92,
+        279.84,
+        392.96,
+        419.04
+      ]
+    },
+    {
+      "id": "h104_0b5cfd21eca940379abcf8663bc5dd8d_28",
+      "class_name": "Coca-Cola Cherry",
+      "nearest_GT": "Coca-Cola Cherry",
+      "iou": 0.637811152969147,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        574.6358642578125,
+        237.9569549560547,
+        635.280517578125,
+        334.7068786621094
+      ],
+      "gt_bbox": [
+        577.28,
+        237.6,
+        636.8,
+        381.12
+      ]
+    },
+    {
+      "id": "h104_b8b58064d36e4b3dbcc603f486e0ffde_35",
+      "class_name": "Liquid Death Blueberry",
+      "nearest_GT": "Liquid Death Blueberry",
+      "iou": 0.37041801662041945,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        388.2950134277344,
+        245.53292846679688,
+        454.03411865234375,
+        383.64776611328125
+      ],
+      "gt_bbox": [
+        398.72,
+        287.04,
+        475.52,
+        426.24
+      ]
+    },
+    {
+      "id": "h104_b8b58064d36e4b3dbcc603f486e0ffde_35",
+      "class_name": "Dr Pepper Soda",
+      "nearest_GT": "Dr Pepper Soda",
+      "iou": 0.40283844763373916,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        287.1878356933594,
+        262.09454345703125,
+        351.86865234375,
+        360.9015808105469
+      ],
+      "gt_bbox": [
+        289.92,
+        287.04,
+        359.68,
+        423.84
+      ]
+    },
+    {
+      "id": "h104_94f171a55e1242d19462a34d5f262291_20",
+      "class_name": "Starry Soda",
+      "nearest_GT": "Starry Soda",
+      "iou": 0.432073355835741,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        217.07461547851562,
+        230.879150390625,
+        272.96331787109375,
+        329.35638427734375
+      ],
+      "gt_bbox": [
+        197.76,
+        249.12,
+        272.64,
+        372.96
+      ]
+    },
+    {
+      "id": "h104_3c8f6c4c495548bf89536dbb5fe4c068_238",
+      "class_name": "Starry Soda",
+      "nearest_GT": "Starry Soda",
+      "iou": 0.5150826293570512,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        334.3129577636719,
+        230.47900390625,
+        389.9284362792969,
+        318.46337890625
+      ],
+      "gt_bbox": [
+        330.88,
+        241.92,
+        392.96,
+        364.8
+      ]
+    },
+    {
+      "id": "h104_ffe4ac1f01a34ba386ca6c0d543a7a24_16",
+      "class_name": "Red Bull",
+      "nearest_GT": "Red Bull",
+      "iou": 0.3852214351204815,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        288.5133056640625,
+        255.87510681152344,
+        341.5487976074219,
+        355.0235290527344
+      ],
+      "gt_bbox": [
+        282.88,
+        277.92,
+        344.96,
+        430.08
+      ]
+    },
+    {
+      "id": "h104_8003807934fe4fb5bf4d932bc981fbdd_28",
+      "class_name": "Monster Violet",
+      "nearest_GT": "Monster Violet",
+      "iou": 0.5817961798964945,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        500.2169189453125,
+        211.5624237060547,
+        554.1947021484375,
+        289.64129638671875
+      ],
+      "gt_bbox": [
+        500.48,
+        211.68,
+        560.0,
+        332.16
+      ]
+    },
+    {
+      "id": "h104_3064c79ef19d4dd7bf32a4d622fc9a79_25",
+      "class_name": "Lux Soap",
+      "nearest_GT": "Lux Soap",
+      "iou": 0.40377067711368936,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        539.477783203125,
+        254.6510009765625,
+        602.193359375,
+        333.9320983886719
+      ],
+      "gt_bbox": [
+        549.76,
+        268.8,
+        624.64,
+        360.96
+      ]
+    },
+    {
+      "id": "h104_f96db7508e9a45399676b22f9feadf4c_187",
+      "class_name": "Monster Green",
+      "nearest_GT": "Monster Green",
+      "iou": 0.5530882341194776,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        227.77719116210938,
+        218.02194213867188,
+        280.1592712402344,
+        331.0258483886719
+      ],
+      "gt_bbox": [
+        217.6,
+        232.8,
+        275.2,
+        357.12
+      ]
+    },
+    {
+      "id": "h104_e19da5ae2b9f4096891c62b5c6adb49e_180",
+      "class_name": "Monster Violet",
+      "nearest_GT": "Monster Violet",
+      "iou": 0.32261993903679614,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        284.88623046875,
+        237.853271484375,
+        339.5374450683594,
+        325.20379638671875
+      ],
+      "gt_bbox": [
+        280.96,
+        263.04,
+        341.12,
+        415.2
+      ]
+    },
+    {
+      "id": "h104_afc399eff3d4415ca26581b0cd3510ca_33",
+      "class_name": "Dettol Soap",
+      "nearest_GT": "Dettol Soap",
+      "iou": 0.4139076211868886,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        305.3289794921875,
+        285.6416015625,
+        355.53717041015625,
+        313.3016052246094
+      ],
+      "gt_bbox": [
+        302.08,
+        283.68,
+        357.12,
+        344.64
+      ]
+    },
+    {
+      "id": "h104_afc399eff3d4415ca26581b0cd3510ca_33",
+      "class_name": "Dettol Soap",
+      "nearest_GT": "Dettol Soap",
+      "iou": 0.5205047544671697,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        302.9306335449219,
+        310.1656188964844,
+        363.0475769042969,
+        345.1309509277344
+      ],
+      "gt_bbox": [
+        302.08,
+        283.68,
+        357.12,
+        344.64
+      ]
+    },
+    {
+      "id": "h104_afc399eff3d4415ca26581b0cd3510ca_33",
+      "class_name": "Dettol Soap",
+      "nearest_GT": "Dettol Soap",
+      "iou": 0.3505468857932712,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        305.76190185546875,
+        325.9909362792969,
+        367.70770263671875,
+        358.1136474609375
+      ],
+      "gt_bbox": [
+        299.52,
+        309.6,
+        367.36,
+        392.64
+      ]
+    },
+    {
+      "id": "h104_afc399eff3d4415ca26581b0cd3510ca_33",
+      "class_name": "Dettol Soap",
+      "nearest_GT": "Dettol Soap",
+      "iou": 0.2783540061121871,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        301.0511169433594,
+        340.651123046875,
+        358.2645263671875,
+        368.058837890625
+      ],
+      "gt_bbox": [
+        299.52,
+        309.6,
+        367.36,
+        392.64
+      ]
+    },
+    {
+      "id": "h104_afc399eff3d4415ca26581b0cd3510ca_33",
+      "class_name": "Dettol Soap",
+      "nearest_GT": "Dettol Soap",
+      "iou": 0.40255741978896253,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        310.11883544921875,
+        348.3697204589844,
+        370.48736572265625,
+        388.878662109375
+      ],
+      "gt_bbox": [
+        299.52,
+        309.6,
+        367.36,
+        392.64
+      ]
+    },
+    {
+      "id": "h104_afc399eff3d4415ca26581b0cd3510ca_33",
+      "class_name": "MG Pen Set",
+      "nearest_GT": "MG Pen Set",
+      "iou": 0.5532682973237172,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        477.42620849609375,
+        320.9329528808594,
+        544.6461181640625,
+        418.2268981933594
+      ],
+      "gt_bbox": [
+        477.44,
+        320.16,
+        568.96,
+        449.28
+      ]
+    },
+    {
+      "id": "h104_0feb76beedf04aeab98c74959afd6d95_226",
+      "class_name": "Dettol Soap",
+      "nearest_GT": "Dettol Soap",
+      "iou": 0.3499862119806714,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        309.11199951171875,
+        338.3577575683594,
+        370.509521484375,
+        373.63641357421875
+      ],
+      "gt_bbox": [
+        304.0,
+        300.0,
+        366.08,
+        367.2
+      ]
+    },
+    {
+      "id": "h104_0feb76beedf04aeab98c74959afd6d95_226",
+      "class_name": "Dettol Soap",
+      "nearest_GT": "Dettol Soap",
+      "iou": 0.2041912695455227,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        316.09295654296875,
+        337.4606628417969,
+        376.64471435546875,
+        355.2704772949219
+      ],
+      "gt_bbox": [
+        304.0,
+        300.0,
+        366.08,
+        367.2
+      ]
+    },
+    {
+      "id": "h104_recent_31a0ab7582af41d182ba86b399ed4bb9_531",
+      "class_name": "Liquid Death Sweet Tea",
+      "nearest_GT": "Liquid Death Sweet Tea",
+      "iou": 0.5203723674962605,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        469.6155700683594,
+        191.9160614013672,
+        527.3641357421875,
+        298.9124450683594
+      ],
+      "gt_bbox": [
+        477.44,
+        202.08,
+        545.28,
+        319.2
+      ]
+    },
+    {
+      "id": "h104_recent_37cd7c2e602c4459baf45d7379a90a00_558",
+      "class_name": "Liquid Death Sweet Tea",
+      "nearest_GT": "Liquid Death Sweet Tea",
+      "iou": 0.5551014035340676,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        479.14447021484375,
+        193.7638397216797,
+        537.74951171875,
+        302.2275390625
+      ],
+      "gt_bbox": [
+        484.48,
+        203.04,
+        558.72,
+        316.8
+      ]
+    },
+    {
+      "id": "h104_recent_9c829647ea9b4dff80b30c4d840895c8_889",
+      "class_name": "Starry Soda",
+      "nearest_GT": "Starry Soda",
+      "iou": 0.4358283829106314,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        312.96417236328125,
+        193.99462890625,
+        364.77642822265625,
+        280.555908203125
+      ],
+      "gt_bbox": [
+        314.24,
+        211.2,
+        376.32,
+        324.96
+      ]
+    },
+    {
+      "id": "h104_recent_eb578170364947c79abfe04588f43dcc_1321",
+      "class_name": "Bubbly Raspberry",
+      "nearest_GT": "Bubbly Raspberry",
+      "iou": 0.4087620129460899,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        105.80914306640625,
+        202.34530639648438,
+        165.07151794433594,
+        300.100830078125
+      ],
+      "gt_bbox": [
+        83.84,
+        220.8,
+        161.28,
+        341.76
+      ]
+    },
+    {
+      "id": "h104_recent_dcdb6429641b484db5ef4614cfb9a104_452",
+      "class_name": "Coca-Cola",
+      "nearest_GT": "Coca-Cola",
+      "iou": 0.37497611892997823,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        162.4173126220703,
+        201.1373291015625,
+        216.05941772460938,
+        272.74224853515625
+      ],
+      "gt_bbox": [
+        151.68,
+        221.76,
+        219.52,
+        312.96
+      ]
+    },
+    {
+      "id": "h104_recent_62e6863a1a9e4fd28ae0954b32c1da1a_527",
+      "class_name": "Coca-Cola",
+      "nearest_GT": "Coca-Cola",
+      "iou": 0.5854253679192106,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        160.57957458496094,
+        196.818359375,
+        215.83596801757812,
+        292.5552673339844
+      ],
+      "gt_bbox": [
+        151.04,
+        217.92,
+        217.6,
+        306.24
+      ]
+    },
+    {
+      "id": "h104_recent_3a1908834a224b3caaa8f8872a0ddfa9_874",
+      "class_name": "Monster Blue",
+      "nearest_GT": "Monster Blue",
+      "iou": 0.5477469826598764,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        566.7579345703125,
+        181.1119384765625,
+        625.1175537109375,
+        302.45562744140625
+      ],
+      "gt_bbox": [
+        569.6,
+        195.84,
+        639.36,
+        334.08
+      ]
+    },
+    {
+      "id": "h104_recent_30da06e1ca4f42b88a6e0cc6d0ac70cb_471",
+      "class_name": "Izze Apple",
+      "nearest_GT": "Monster Green",
+      "iou": 0.3036104041095475,
+      "kind": "different_SKU_overlap",
+      "bbox": [
+        619.86669921875,
+        205.377197265625,
+        640.0,
+        383.86077880859375
+      ],
+      "gt_bbox": [
+        585.6,
+        193.92,
+        640.0,
+        336.96
+      ]
+    },
+    {
+      "id": "h104_recent_30da06e1ca4f42b88a6e0cc6d0ac70cb_471",
+      "class_name": "Monster Blue",
+      "nearest_GT": "Monster Blue",
+      "iou": 0.45429146810354304,
+      "kind": "same_SKU_poor_geometry",
+      "bbox": [
+        385.113525390625,
+        180.8983154296875,
+        437.24114990234375,
+        270.31011962890625
+      ],
+      "gt_bbox": [
+        384.0,
+        192.96,
+        442.24,
+        334.56
+      ]
+    },
+    {
+      "id": "h104_recent_92f84e53f76a4ac1903d35f5f5d3356e_482",
+      "class_name": "Liquid Death Peach",
+      "nearest_GT": "Liquid Death Peach",
+      "iou": 0.5201831235977956,
+      "kind": "same_SKU_duplicate_iou50",
+      "bbox": [
+        389.98779296875,
+        210.97787475585938,
+        450.7017517089844,
+        334.07177734375
+      ],
+      "gt_bbox": [
+        378.88,
+        232.8,
+        453.76,
+        372.96
+      ]
+    },
+    {
+      "id": "h104_recent_750f5737344c4d338ffb329b6a906e35_586",
+      "class_name": "Arizona Mango",
+      "nearest_GT": "Monster Blue",
+      "iou": 0.1721111916014055,
+      "kind": "different_SKU_overlap",
+      "bbox": [
+        621.6664428710938,
+        211.84994506835938,
+        639.8700561523438,
+        375.61639404296875
+      ],
+      "gt_bbox": [
+        579.2,
+        180.96,
+        635.52,
+        336.0
+      ]
+    },
+    {
+      "id": "h104_recent_ef375333a9c546949beeeb271f08c693_550",
+      "class_name": "Lux Soap",
+      "nearest_GT": "Ganten",
+      "iou": 0.5873395824380234,
+      "kind": "different_SKU_overlap",
+      "bbox": [
+        162.8311004638672,
+        188.56979370117188,
+        232.7134246826172,
+        314.95989990234375
+      ],
+      "gt_bbox": [
+        167.04,
+        184.8,
+        219.52,
+        358.08
+      ]
+    }
+  ]
+}

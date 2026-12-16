@@ -1,0 +1,661 @@
+{
+  "scene": "scene_20261202_141037_365034",
+  "right_shelf_only": true,
+  "frame_count": 1,
+  "before": {
+    "overall": {
+      "frames": 1,
+      "confirmed_front_references": 48,
+      "correct": 45,
+      "wrong": 3,
+      "miss": 0,
+      "confirmed_front_SKU_recall": 0.9375,
+      "confirmed_front_localization_recall": 1.0,
+      "score_scope": "Confirmed front-object references only; not full-image accuracy.",
+      "full_image_accuracy": null,
+      "full_image_precision": null,
+      "unverified_prediction_count": 296,
+      "per_class": {
+        "AD Calcium Milk": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Wanglaoji": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Sprite": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Coca-Cola": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Pepsi": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Wangzai Milk": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "WeatherClock": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "miss": 0
+        },
+        "PandaTowel": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "KeyCleanTool": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "ClipLight": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "DeskMetalStand": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "RoseSachet": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "LuckyTowel": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "LeafSpoon": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "HandFan": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "FoldCup": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Panda Toy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Dr Pepper Soda": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Dr Pepper Zero Sugar": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Liquid Death Peach": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Liquid Death Sweet Tea": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Liquid Death Blueberry": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Bubbly Raspberry": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Celsius Orange": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Diet Coke": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Izze Orange": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Izze Blackberry": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Izze Apple": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Izze Grapefruit": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Red Bull": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Spindrift Lemon": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Minute Maid Lemonade": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Starry Soda": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Coca-Cola Cherry": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Strawberry Ginger Ale": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "miss": 0
+        },
+        "Monster Black": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Monster White": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Monster Violet": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Monster Red": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Monster Blue": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Monster Green": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Vita Extra Coconut": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Premier Protein": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Tropicana Apple": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Tropicana Pineapple": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Safeguard Soap": {
+          "n": 2,
+          "correct": 1,
+          "wrong": 1,
+          "miss": 0
+        },
+        "Dettol Soap": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        }
+      },
+      "confusions": [
+        {
+          "target": "Safeguard Soap",
+          "predicted": "Lux Soap",
+          "count": 1
+        },
+        {
+          "target": "WeatherClock",
+          "predicted": "PandaTowel",
+          "count": 1
+        },
+        {
+          "target": "Strawberry Ginger Ale",
+          "predicted": "Starry Soda",
+          "count": 1
+        }
+      ]
+    },
+    "focus": {
+      "correct": 1,
+      "wrong": 0,
+      "miss": 0
+    },
+    "other": {
+      "correct": 44,
+      "wrong": 3,
+      "miss": 0
+    },
+    "lost_all": 0,
+    "lost_other": 0
+  },
+  "after": {
+    "overall": {
+      "frames": 1,
+      "confirmed_front_references": 48,
+      "correct": 45,
+      "wrong": 3,
+      "miss": 0,
+      "confirmed_front_SKU_recall": 0.9375,
+      "confirmed_front_localization_recall": 1.0,
+      "score_scope": "Confirmed front-object references only; not full-image accuracy.",
+      "full_image_accuracy": null,
+      "full_image_precision": null,
+      "unverified_prediction_count": 295,
+      "per_class": {
+        "AD Calcium Milk": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Wanglaoji": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Sprite": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Coca-Cola": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Pepsi": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Wangzai Milk": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "WeatherClock": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "miss": 0
+        },
+        "PandaTowel": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "KeyCleanTool": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "ClipLight": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "DeskMetalStand": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "RoseSachet": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "LuckyTowel": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "LeafSpoon": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "HandFan": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "FoldCup": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Panda Toy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Dr Pepper Soda": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Dr Pepper Zero Sugar": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Liquid Death Peach": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Liquid Death Sweet Tea": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Liquid Death Blueberry": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Bubbly Raspberry": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Celsius Orange": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Diet Coke": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Izze Orange": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Izze Blackberry": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Izze Apple": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Izze Grapefruit": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Red Bull": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Spindrift Lemon": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Minute Maid Lemonade": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Starry Soda": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Coca-Cola Cherry": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Strawberry Ginger Ale": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "miss": 0
+        },
+        "Monster Black": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Monster White": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Monster Violet": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Monster Red": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Monster Blue": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Monster Green": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Vita Extra Coconut": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Premier Protein": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Tropicana Apple": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Tropicana Pineapple": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        },
+        "Safeguard Soap": {
+          "n": 2,
+          "correct": 1,
+          "wrong": 1,
+          "miss": 0
+        },
+        "Dettol Soap": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "miss": 0
+        }
+      },
+      "confusions": [
+        {
+          "target": "Safeguard Soap",
+          "predicted": "Lux Soap",
+          "count": 1
+        },
+        {
+          "target": "WeatherClock",
+          "predicted": "PandaTowel",
+          "count": 1
+        },
+        {
+          "target": "Strawberry Ginger Ale",
+          "predicted": "Starry Soda",
+          "count": 1
+        }
+      ]
+    },
+    "focus": {
+      "correct": 1,
+      "wrong": 0,
+      "miss": 0
+    },
+    "other": {
+      "correct": 44,
+      "wrong": 3,
+      "miss": 0
+    },
+    "lost_all": 0,
+    "lost_other": 0
+  }
+}

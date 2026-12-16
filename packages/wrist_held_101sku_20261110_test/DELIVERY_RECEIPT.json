@@ -1,0 +1,30 @@
+{
+  "completed_at": "2026-11-10T17:12:56.533689+08:00",
+  "host": "INTERNAL_HOST",
+  "user": "ligl",
+  "candidate": "/srv/projects/shared/yolo_weight/yolo26m_wrist_held_101sku_104ids_20261110_v5_candidate.pt",
+  "baseline": "/srv/projects/shared/yolo_weight/yolo26m_wrist_held_101sku_104ids_20261110_v3b_baseline.pt",
+  "support_folder": "/srv/projects/shared/yolo_weight/wrist_held_101sku_20261110_test",
+  "weight_bytes": {
+    "yolo26m_wrist_held_101sku_104ids_20261110_v5_candidate.pt": 112763675,
+    "yolo26m_wrist_held_101sku_104ids_20261110_v3b_baseline.pt": 56564059
+  },
+  "support_files": [
+    "MODEL_INFO.json",
+    "README.txt",
+    "classes104.json",
+    "held_policy.json",
+    "held_selection.py",
+    "infer_wrist101.py",
+    "known_regression_metrics.json",
+    "requirements.txt",
+    "scope_active101.json"
+  ],
+  "checksum_performed": false,
+  "old_weights_preserved": true,
+  "online_service_changed": false,
+  "five_frame_voting_changed": false,
+  "formal_release": false,
+  "active_classes": 101,
+  "original_output_ids": 104
+}

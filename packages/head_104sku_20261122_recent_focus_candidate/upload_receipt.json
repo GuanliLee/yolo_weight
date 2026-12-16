@@ -1,0 +1,8 @@
+{
+  "host": "INTERNAL_HOST",
+  "destination": "/srv/projects/shared/yolo_weight/head_104sku_20261122_recent_focus_candidate",
+  "upload_verified": true,
+  "files": 40,
+  "SKU_classes": 104,
+  "production_activated": false
+}

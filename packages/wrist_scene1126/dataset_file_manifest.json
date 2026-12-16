@@ -1,0 +1,526 @@
+{
+  "dataset\\classes104.json": {
+    "bytes": 2760,
+    "sha256": "ad7767a68060ca1a9655642a21ff8c1c631b8443bc8382a67d9766cba87f92c9"
+  },
+  "dataset\\DATA_READY.json": {
+    "bytes": 1793,
+    "sha256": "bf1dd1798003d8bdea6a9e443ac1e8785f37a283a00f74eda124b1ac7bff431d"
+  },
+  "dataset\\frame_manifest.json": {
+    "bytes": 44618,
+    "sha256": "04a487034a409ca40fe8cb0f3f01eb1068fd7826483c9d0a1447d444e08033e8"
+  },
+  "dataset\\index.json": {
+    "bytes": 69831,
+    "sha256": "26dc94ae7968a27cc66367dedc616bba5b4921db7b6cc0b02a5adffce2669770"
+  },
+  "dataset\\crops\\test\\96fb9383649947c683e07b17184686be_cam_high_f000330_obj000.jpg": {
+    "bytes": 1693,
+    "sha256": "9f1ea06be0113685d074b8646ee74e5f26a762caef4bf26961a061efa8540b03"
+  },
+  "dataset\\crops\\test\\96fb9383649947c683e07b17184686be_cam_high_f000810_obj005.jpg": {
+    "bytes": 1773,
+    "sha256": "ad526e0077e2b5ae616fe2ce4df93445f92f9f72d0d0fa52bc73b0a468299575"
+  },
+  "dataset\\crops\\test\\96fb9383649947c683e07b17184686be_cam_left_wrist_f000750_obj004.jpg": {
+    "bytes": 1304,
+    "sha256": "bbf281b8983580056c3032a7e03d2f5e9aaa9cdf45d175f25f43e047955a9bbe"
+  },
+  "dataset\\crops\\test\\96fb9383649947c683e07b17184686be_cam_left_wrist_f000750_obj005.jpg": {
+    "bytes": 1274,
+    "sha256": "d40b26811df572ed7cda3df97bc31545e45bc3bc719e4cbc6a8c857393eba7b2"
+  },
+  "dataset\\crops\\test\\96fb9383649947c683e07b17184686be_cam_right_wrist_f000030_obj007.jpg": {
+    "bytes": 1305,
+    "sha256": "dffbdfe43d36ddc0b932dca59efe683db6931d2f2d93722c57fb2c8cd66e2848"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj008.jpg": {
+    "bytes": 1196,
+    "sha256": "ef2491ab95b0952a0fa13db726bb78332686ed7da62c8c345667f9a2e2e2ce92"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj009.jpg": {
+    "bytes": 1183,
+    "sha256": "66d9f7f4bb168943c5f87f21e2aa69f0e4d2559bcecda7daa9631a0ae1a8452b"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj010.jpg": {
+    "bytes": 1112,
+    "sha256": "80f1b85cdb167eb538bcde215785b7fa5a9e383ac21d71fae5ccd2292b7c4b9e"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj011.jpg": {
+    "bytes": 1152,
+    "sha256": "26ab0bad8e6ffd64f984021ea39d28cba221c92ac6d94922480f05ef77d5af26"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj012.jpg": {
+    "bytes": 1145,
+    "sha256": "e81fee95f22f16cbaeead40dc9798ce27f58b81db958b2c89e577f2793d05499"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj013.jpg": {
+    "bytes": 1167,
+    "sha256": "c10dd6f409ddfb52869034a14730931c67bf1968cf6bdd21b28a45b0297b7b85"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj014.jpg": {
+    "bytes": 1229,
+    "sha256": "91134a85dd81de9e39cb503eb4a04e9e299aeaf6fb319c763fcbd8054b22137f"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj015.jpg": {
+    "bytes": 1256,
+    "sha256": "5153ca474148ad2865d2364a509c1d2547097ac098116aa352369834cce26941"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj020.jpg": {
+    "bytes": 1754,
+    "sha256": "61c42dbb6f22de9882ba2d6f894e79db266ff59f2b271403676b4b8a204e92e4"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj025.jpg": {
+    "bytes": 1039,
+    "sha256": "0de95be2c49df2a517b56a864156db6fad8d5cf9598355e30eaf86235b0dba91"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj026.jpg": {
+    "bytes": 1077,
+    "sha256": "4e99c81ef0b932fed650391def48636b14babd7299975e5fc1d1403bbad05a4c"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj027.jpg": {
+    "bytes": 1015,
+    "sha256": "4cee0623b8465fdfa4c313d0a2fa88dc8d2f6367073ccd8278ee78c7d20c4df3"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj028.jpg": {
+    "bytes": 1048,
+    "sha256": "19b08869dc5ffaad20286c2b5e96a0e3e43f5400d15cf4b12434f2a559f4a391"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj029.jpg": {
+    "bytes": 994,
+    "sha256": "4be4ccdd38fe5f5ccac51ce1cd72e113094a157477bb4e4f7f6d73c2494672e0"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj030.jpg": {
+    "bytes": 1007,
+    "sha256": "c6be91df3fd6cbeb30d022c4015a4b1ecb5fda9f79f4bb1538bd879740d1ce38"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj031.jpg": {
+    "bytes": 969,
+    "sha256": "59138ac6d56b8ae837ed9650f3abee94cf518d833276ee78eb96b1b044dc19b1"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj032.jpg": {
+    "bytes": 924,
+    "sha256": "d108e9358df153bff249ac4a4b0ab95d90aafcdeb3fb178890af0da9c6fa0ec9"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj033.jpg": {
+    "bytes": 1084,
+    "sha256": "2315fbe9ee5a28eafbfe6447bc3148c423e85da87c01d658bed48815f78579a9"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj034.jpg": {
+    "bytes": 993,
+    "sha256": "b624a8c527250d4546ec58119bfd894258278839206dc8b332d666081bbe6f1d"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj043.jpg": {
+    "bytes": 1168,
+    "sha256": "674ef9fc7674f9571621953b5c31b6ccf15203e43c238c294abc3529565fd4bf"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj044.jpg": {
+    "bytes": 1191,
+    "sha256": "01d57dee64df4c78b7546ee0c76b414ba3d5bc84e06198e68745274da0ef6ed1"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj045.jpg": {
+    "bytes": 1206,
+    "sha256": "efc7027060d36e67b3403dfb06c6d3aa22b6dbd6625b39305f9efb9f939973f6"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj046.jpg": {
+    "bytes": 1215,
+    "sha256": "05b590359808964d3649cf49c3004d1f52d7e4ffb939a73bc1dfe7ae3202b918"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj047.jpg": {
+    "bytes": 1091,
+    "sha256": "df4425e5833aa8314cde8e7ae7ac0088524a974756cee59dfba0f78ee0b6f321"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030_obj048.jpg": {
+    "bytes": 1104,
+    "sha256": "497be9cd7ed4c82a7434fe4ca2d48b2709e7859a5b24c1a067fd60c7cb2aaf6b"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000180_obj004.jpg": {
+    "bytes": 1851,
+    "sha256": "8a8215751d161536a16ad9d6a45f1f109ff02f6eec2757815c08a60dfa7ee862"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_left_wrist_f000330_obj002.jpg": {
+    "bytes": 1240,
+    "sha256": "0e86a3be8a00a5d03037961a9250bf6cd39552f4df38e7c48fe9ba2f15d0c76a"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_left_wrist_f000330_obj003.jpg": {
+    "bytes": 1295,
+    "sha256": "f038df407bd04adc8011283b97da2b5c122a8b01059a1a69c1e3dc375f998e0b"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_left_wrist_f000330_obj004.jpg": {
+    "bytes": 1152,
+    "sha256": "158f894fc09faa1115af3c0ab2f0e4dd244c2e5e953a4484f57e9776e81fb1a2"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_left_wrist_f000330_obj005.jpg": {
+    "bytes": 1145,
+    "sha256": "eb998af032031d228144cbe234bfdc177f052b51fe3e5d0e55946c69b799fcd3"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_left_wrist_f000330_obj008.jpg": {
+    "bytes": 1126,
+    "sha256": "50167dbbfcd8a0f3f2acaad26d1b2f875f3408e8d0bcca9690a321cd99b13f47"
+  },
+  "dataset\\crops\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_left_wrist_f000330_obj009.jpg": {
+    "bytes": 1078,
+    "sha256": "cd91b4b6316d2f3ab16eb4eaa0578660236be26c40b82d65f572124de419d393"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj006.jpg": {
+    "bytes": 1001,
+    "sha256": "098d65a425daa8245fda6ba9576b248f547cb2d9bfb0bfcd22134512c146681d"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj007.jpg": {
+    "bytes": 1016,
+    "sha256": "22bd638d4e7f38f51e8c94dab26a7a875e976f2cfc4433e401279fbb49152775"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj008.jpg": {
+    "bytes": 1098,
+    "sha256": "1c9d7368c14106b9567d2e6c6ed13a496426069cd2cca0e3c0135eedcc56d745"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj009.jpg": {
+    "bytes": 1077,
+    "sha256": "31031c9b7efcbb4204ab934d44437501650fa54ae3d8a4d384fcbcf7f571fd54"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj010.jpg": {
+    "bytes": 1025,
+    "sha256": "85562b350b89a996b837e82cfdc3eb8445f01eb430306d757650d617c012ddb8"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj011.jpg": {
+    "bytes": 1070,
+    "sha256": "5eb244a0dcdd1f4dbd801b7e6de0a2f918645360d9403c4335b492b30be7359a"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj012.jpg": {
+    "bytes": 1162,
+    "sha256": "7699a09714c7666784c502e9831254065e2815a964162b3274420e1dff84eae9"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj013.jpg": {
+    "bytes": 1224,
+    "sha256": "1d23c0dada9e5fae98c4ad4727eaa306b99a034aef667665502e4723358c52bc"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj015.jpg": {
+    "bytes": 1287,
+    "sha256": "a92eab10e079061ea21c6461a0eb1b82f81263de2e6055ad45df0fc54d00c2f3"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj016.jpg": {
+    "bytes": 1842,
+    "sha256": "aa1201ebe53dd1f8ed472e03d2c88bd19f1b87ee9fd803aa020822b9c45b536c"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj019.jpg": {
+    "bytes": 1140,
+    "sha256": "97778cc07a85a57b75ed9e1916b5f4c11295441f9453db08bf817a53d9971b94"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj020.jpg": {
+    "bytes": 1159,
+    "sha256": "2f7e017f16516f03232a42a4b2e20735ab9e3274f64a8de355cb2c3948f316ce"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj023.jpg": {
+    "bytes": 1164,
+    "sha256": "1125834ae0c0402607f2220ea45afc574d09c81a2a95ba97a664dba8af831bd2"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj024.jpg": {
+    "bytes": 1184,
+    "sha256": "b34987271273df7da376bdd700b61e12904dfe388f4bf10d809fe1ab22664e9c"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj025.jpg": {
+    "bytes": 1214,
+    "sha256": "3074c9c8d6bfa814625881f0dbcdcdf6d3bd4ba080e47a88c8414b437cb6e5c1"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj026.jpg": {
+    "bytes": 1195,
+    "sha256": "460a99c21a8ce942c5746543dab0bbbe07597087cda95b92bf1644b4635059d4"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj027.jpg": {
+    "bytes": 1142,
+    "sha256": "d95c42a422c1db08beae70b8fe9029955410dab67c99d93637fc02666a887da4"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj028.jpg": {
+    "bytes": 1157,
+    "sha256": "34e679b3b6ae19cc6015f716757451db4a257c7fb338fc092d0dfd97fe32d9a6"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj029.jpg": {
+    "bytes": 1097,
+    "sha256": "9d021e06f8353ae36d5a8bb094c9c35dc2a2d9c22a04437dfa9c81e06be73af9"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj030.jpg": {
+    "bytes": 1104,
+    "sha256": "9fe5a46c64c16492a13bde48b4ec0475e915dce9c8419b186f39e9c0009694b2"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj031.jpg": {
+    "bytes": 1353,
+    "sha256": "400784eb3d064a60c4d5df84c264dca7daab9cb01186ee7638515fe2cda2725d"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj032.jpg": {
+    "bytes": 1429,
+    "sha256": "ca0028618eb7936bdbb4c9e649f215272fcb36b66b77afe5cf4a49a4a23340dd"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj035.jpg": {
+    "bytes": 1101,
+    "sha256": "95d631453fcab8a1141004aa668ed495eec666a5371932c623ecd9c36d637da2"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj036.jpg": {
+    "bytes": 1109,
+    "sha256": "5c9d0360190481383f04aaefdc191de10ef6933a3d2275b4f2fc2f1973d7f3bd"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj037.jpg": {
+    "bytes": 969,
+    "sha256": "83957ed346a34120e48d31e648dd69f271110ef3a2e5aeb5b69572e4a4f12766"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj038.jpg": {
+    "bytes": 963,
+    "sha256": "9f87b26cb104f6b7dae8957132e1e5f8ed4c4126f6d7a5875f3704231ca4dc30"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj039.jpg": {
+    "bytes": 1087,
+    "sha256": "2ad0ece1d52c1ed178fbc7563578383bde887a47d348cdd75bfa0dab2dfea2b9"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj040.jpg": {
+    "bytes": 987,
+    "sha256": "97dc4df62bf957df324fad169afe3d2b6b07d891953f13febb71239bb2526f00"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj041.jpg": {
+    "bytes": 994,
+    "sha256": "bdb55cb362882fa3b619acb70798421a52c63bd8bfe8ef06e953aad4731ec7af"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj042.jpg": {
+    "bytes": 901,
+    "sha256": "d0727d570a0bc510070282ca03eaaa78524a7f2aad507c7aad9045196d0012a2"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj043.jpg": {
+    "bytes": 1066,
+    "sha256": "a50940c8df68f2b739dfa46246b22536377b44c330ce1edcd125ef3071e7df50"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030_obj044.jpg": {
+    "bytes": 1066,
+    "sha256": "8fd34cd7aa7fbc10f2d3191ec8998f55da169d0b7bb765ab0f1e5e1f9205d93b"
+  },
+  "dataset\\crops\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000750_obj002.jpg": {
+    "bytes": 1987,
+    "sha256": "d8fcca4eeabe74f9f5380fed4c367d7e8f92dfc5c1e15e737c735fcdde73ae22"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_high_f000420_obj003.jpg": {
+    "bytes": 1822,
+    "sha256": "81e97ebcd42819e67fbfea2c8e108b8f73f3dfd03e758b1571a25eb5e4550921"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_high_f000690_obj002.jpg": {
+    "bytes": 1811,
+    "sha256": "f7098ec76028dc6425793035bff41cd730f986dc0a913c55dd7b7b8cfc24a4b3"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240_obj006.jpg": {
+    "bytes": 1447,
+    "sha256": "da0a02cd3af62f7eee00ef66ec932a580bfb798ef5f01bcb6a86e3f74dfef88d"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240_obj007.jpg": {
+    "bytes": 1472,
+    "sha256": "3ad53e6728ffe96dc005a34783aa105ceb936457ab2d2d942e0944bf33cba573"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240_obj020.jpg": {
+    "bytes": 1134,
+    "sha256": "16060af2c24ca7219ebc80a088923d2b73edd53403e188d08542b26fec2f4c29"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240_obj021.jpg": {
+    "bytes": 1162,
+    "sha256": "f9cf54f353a2e20e0abe1f3d6fba283f77e9a943c94cbcee2b758afb54403bac"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240_obj024.jpg": {
+    "bytes": 1358,
+    "sha256": "3ca1dbe7f9b5d31c44d7360b84af7a1d579b4f282c9dbf8d72f6c321a0d83d94"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240_obj025.jpg": {
+    "bytes": 1399,
+    "sha256": "92a9151f929d2d9623c0db7dd4d94e60681b245499a04d3c640cb5f60dc3381e"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240_obj038.jpg": {
+    "bytes": 1196,
+    "sha256": "4aa6ec0ce8d44770d1753de9b954f346341eca7f552175a8514c1ec295e7a1b7"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240_obj039.jpg": {
+    "bytes": 1052,
+    "sha256": "8d20bf15fd3af859b0dfa9658789ec8b37d8921cf16f7513851b1efcca9258c0"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240_obj040.jpg": {
+    "bytes": 1117,
+    "sha256": "eba09a5a7c56405fc432e93106d8f3277baa2d021ff1f93a4c32116513252f10"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240_obj041.jpg": {
+    "bytes": 1002,
+    "sha256": "66b8455333884c1578f08ad56bfe7aa3e0b3b37c72cd7c256a66f04112a9f614"
+  },
+  "dataset\\crops\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_right_wrist_f000270_obj017.jpg": {
+    "bytes": 1182,
+    "sha256": "e245ecbee1dcc116b45c2c8852368ad216aeccdc309a45be68467c963ba9c367"
+  },
+  "dataset\\crops\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000030_obj004.jpg": {
+    "bytes": 1238,
+    "sha256": "ae18edb6519cfdeb0a9f676ce01201c24b86444769d231ce2add2bf754cb1fb8"
+  },
+  "dataset\\crops\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000030_obj005.jpg": {
+    "bytes": 1217,
+    "sha256": "03c74206fbf3dae057757163419560eda54a85268c0e4f75ae6c197afb7475aa"
+  },
+  "dataset\\crops\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000030_obj011.jpg": {
+    "bytes": 1798,
+    "sha256": "4730f2052c9d128aee3786a35683207ac78f247eacd232128a1582473d196c97"
+  },
+  "dataset\\crops\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000030_obj018.jpg": {
+    "bytes": 1152,
+    "sha256": "aadb6f9d502ba8fbf696382aa0275416555708539bd923e1851e692d2f1d2a9d"
+  },
+  "dataset\\crops\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000030_obj019.jpg": {
+    "bytes": 1147,
+    "sha256": "f4eb34915cfea540cd39fea8baa3863589eaca903c64f4e1abc959c2ee60578d"
+  },
+  "dataset\\crops\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000030_obj022.jpg": {
+    "bytes": 1197,
+    "sha256": "b020b20961ffcec3cb4ed8a792f7fe6ffa574b390c1ce254d0111c9732ca527c"
+  },
+  "dataset\\crops\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000030_obj023.jpg": {
+    "bytes": 1199,
+    "sha256": "71982abea587d4d2f7ebe4e28a92ad0379ad4eeb6747cf3870aff11a1dd7e587"
+  },
+  "dataset\\crops\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000330_obj000.jpg": {
+    "bytes": 1659,
+    "sha256": "0f55b636b4d9ac1b51b4e9e8f99b47de4dffa2f164637140091d4e76a362fea3"
+  },
+  "dataset\\crops\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_left_wrist_f000330_obj000.jpg": {
+    "bytes": 1342,
+    "sha256": "d855ea6380ddc478ab97fdca70fe9bf93d2cf80936591c2521509611aaf62a9b"
+  },
+  "dataset\\crops\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_right_wrist_f000030_obj008.jpg": {
+    "bytes": 1380,
+    "sha256": "6f2783fb678edc7c8d98c1b5b6f21c4aa40264987e08a1ee53d62b790d987326"
+  },
+  "dataset\\yolo\\images\\test\\96fb9383649947c683e07b17184686be_cam_high_f000330.jpg": {
+    "bytes": 6516,
+    "sha256": "4ef84997928fb5e247c55ee1232b72c7737578de77ebcc92b60add15b68b8204"
+  },
+  "dataset\\yolo\\images\\test\\96fb9383649947c683e07b17184686be_cam_high_f000330.txt": {
+    "bytes": 48,
+    "sha256": "842af459a98944e266c5392a30632e40327255bcbe4bc38575791229adf8f7b5"
+  },
+  "dataset\\yolo\\images\\test\\96fb9383649947c683e07b17184686be_cam_high_f000810.jpg": {
+    "bytes": 6701,
+    "sha256": "e120dd16ea714d10d92c6911875adab310485171974ef87c6114f357b3b87a9e"
+  },
+  "dataset\\yolo\\images\\test\\96fb9383649947c683e07b17184686be_cam_high_f000810.txt": {
+    "bytes": 48,
+    "sha256": "66a1f4bacd54c7cc7df7ec03b91947bb80138bcf304ec86dc8894e3fdf123d66"
+  },
+  "dataset\\yolo\\images\\test\\96fb9383649947c683e07b17184686be_cam_left_wrist_f000750.jpg": {
+    "bytes": 6813,
+    "sha256": "47e7d2c2ce75296161a37a4708f65e4f6daf39c970bc4aa8e2d04a120f308bbb"
+  },
+  "dataset\\yolo\\images\\test\\96fb9383649947c683e07b17184686be_cam_left_wrist_f000750.txt": {
+    "bytes": 96,
+    "sha256": "21022f45cf85184897cf9330e1359ccb16008ce85649783ea16ff0e82a1cca6e"
+  },
+  "dataset\\yolo\\images\\test\\96fb9383649947c683e07b17184686be_cam_right_wrist_f000030.jpg": {
+    "bytes": 6183,
+    "sha256": "c447ed23adff0f95dc87275d430552fafa88bc0b904e1aee28e77ddb0f32cc56"
+  },
+  "dataset\\yolo\\images\\test\\96fb9383649947c683e07b17184686be_cam_right_wrist_f000030.txt": {
+    "bytes": 48,
+    "sha256": "d3a3d3a9aec8f8b11e59e3208ed4c52606d4a2dbd3a1c05ac8f04196b2f0cbce"
+  },
+  "dataset\\yolo\\images\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030.jpg": {
+    "bytes": 21523,
+    "sha256": "e28ea89bb79cfc60c0b2234c5be0164ea0b2375a821444a8ae040cc12aab29ed"
+  },
+  "dataset\\yolo\\images\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000030.txt": {
+    "bytes": 1200,
+    "sha256": "6e46bc38a3a9968f1af250504507718776cc8fdbefd27b34ba8385898590a0be"
+  },
+  "dataset\\yolo\\images\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000180.jpg": {
+    "bytes": 6763,
+    "sha256": "e8370632ba76afc035075272b0ac7f90a2ad74512ecc9d262fad1d9fbb7ed349"
+  },
+  "dataset\\yolo\\images\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_high_f000180.txt": {
+    "bytes": 48,
+    "sha256": "b43352296c7ad0e3be92141fab0d7110614a618ee96648b4416e8730ba9009a8"
+  },
+  "dataset\\yolo\\images\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_left_wrist_f000330.jpg": {
+    "bytes": 9205,
+    "sha256": "c0e7b4c331d374df929fa87676393e4d8b7c7cca0bdefeec5a54d89f7e0af863"
+  },
+  "dataset\\yolo\\images\\train\\8e6e65dd336149eb9fad9723c619c3cc_cam_left_wrist_f000330.txt": {
+    "bytes": 288,
+    "sha256": "adbbfccda6fabb964e62efa75a5743529185ce3b7d951b5ff69a154a465dd966"
+  },
+  "dataset\\yolo\\images\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030.jpg": {
+    "bytes": 25790,
+    "sha256": "88c010b68a278b70622c2745b1a04c63ac016ee5b99b7753db000d7203df2449"
+  },
+  "dataset\\yolo\\images\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000030.txt": {
+    "bytes": 1535,
+    "sha256": "8020ba885e5f1dda3c7976ab93f5670199bc5059ba00b458ae2b7fc23051c230"
+  },
+  "dataset\\yolo\\images\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000750.jpg": {
+    "bytes": 6990,
+    "sha256": "09bdf157bc832d0778cb2e3967f95036b6c34d1e7b764cf4411315ae7a216753"
+  },
+  "dataset\\yolo\\images\\train\\d58543d091a04fa7b7e77339286f02e4_cam_high_f000750.txt": {
+    "bytes": 48,
+    "sha256": "9eed942ca9a8786abe221d02eb2e45a20e7dba4a998cf124baff7802dfad4aee"
+  },
+  "dataset\\yolo\\images\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_high_f000420.jpg": {
+    "bytes": 6667,
+    "sha256": "5d03fdb3f847dbdb66a319c0d8038983a988d4925ff7ce9bcbaaa85e4bd3c684"
+  },
+  "dataset\\yolo\\images\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_high_f000420.txt": {
+    "bytes": 48,
+    "sha256": "979a20991a473da10490e6d36b75323cac19db41deb5f59ee639d17c4f7262fd"
+  },
+  "dataset\\yolo\\images\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_high_f000690.jpg": {
+    "bytes": 6839,
+    "sha256": "ca6f9d05d6c86534078c2b4c663a0bb5c0ac56e25c71f9b830b02f65dbccb4b7"
+  },
+  "dataset\\yolo\\images\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_high_f000690.txt": {
+    "bytes": 48,
+    "sha256": "5f73c59ed6c9ba23ee7e7bb35f08b83224a27ca93d9ac5b883ef70ce6c445228"
+  },
+  "dataset\\yolo\\images\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240.jpg": {
+    "bytes": 12335,
+    "sha256": "622aad8496b2b199087c94d72424af536f2fc0c41c6279e3974aaa7b480e6f09"
+  },
+  "dataset\\yolo\\images\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_left_wrist_f000240.txt": {
+    "bytes": 480,
+    "sha256": "fabce25f74c4ed379ed74603879deab15ccccd81f425deac1ac021c65bcdbaa0"
+  },
+  "dataset\\yolo\\images\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_right_wrist_f000270.jpg": {
+    "bytes": 6234,
+    "sha256": "c7ea6db0f06ebeb350e5b41df4590e445c0e597519207b795b270da9695341b1"
+  },
+  "dataset\\yolo\\images\\train\\e13789b3e9b44133ad228f7cc8e44c40_cam_right_wrist_f000270.txt": {
+    "bytes": 48,
+    "sha256": "c5f4d817a8eafc935e3263afdfc9731bb6f12557182dc5f5d23b05716fe3840b"
+  },
+  "dataset\\yolo\\images\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000030.jpg": {
+    "bytes": 10783,
+    "sha256": "4ec35dff5f9b3dfb4959787ea6dfd000fabe26f7509f29ea2df39b881714e7b9"
+  },
+  "dataset\\yolo\\images\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000030.txt": {
+    "bytes": 336,
+    "sha256": "e07c5a5f624b505ecefe07423151273ca12b0d8ed34cfa6f7b25600fbcf4e69f"
+  },
+  "dataset\\yolo\\images\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000330.jpg": {
+    "bytes": 6511,
+    "sha256": "850bf4494a313976ce7dab8ac93a15727ef5d62ca792a0768c71241222ee75c5"
+  },
+  "dataset\\yolo\\images\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_high_f000330.txt": {
+    "bytes": 48,
+    "sha256": "a8c533cd94780f6d68742544617a82e00ffb33883307b051eef9c6eef926e258"
+  },
+  "dataset\\yolo\\images\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_left_wrist_f000330.jpg": {
+    "bytes": 6148,
+    "sha256": "5f756029e668919b1aa08d5dcf092b554db4dec6d2966fedde69fb6c56262b7f"
+  },
+  "dataset\\yolo\\images\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_left_wrist_f000330.txt": {
+    "bytes": 48,
+    "sha256": "966f08904e9a39e028aa917fa67591c0eb7a9b1a5a1eb4e5f566a09e6d511ab8"
+  },
+  "dataset\\yolo\\images\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_right_wrist_f000030.jpg": {
+    "bytes": 6338,
+    "sha256": "c1e556471c10c22213f9febddad1dff7885049bf7d5210f43c8ae61c2a89c967"
+  },
+  "dataset\\yolo\\images\\val\\ffc242ca339d4f4fb9e4a546b45ad407_cam_right_wrist_f000030.txt": {
+    "bytes": 48,
+    "sha256": "72833a906e2628e415d4f249e722e9c1fa6daee505a8c71cd148b1910199b79e"
+  }
+}

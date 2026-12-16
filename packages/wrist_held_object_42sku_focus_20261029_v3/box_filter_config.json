@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "weights_sha256": "156fb2073d1a23df946d07900015e1ed78f325adec7918b96f6dbaae792e52ad",
+  "input_confidence": 0.25,
+  "input_nms_iou": 0.45,
+  "imgsz": 640,
+  "max_det": 100,
+  "end2end": false,
+  "classes": [
+    4,
+    5,
+    66,
+    22,
+    60,
+    41,
+    17,
+    16,
+    3,
+    10,
+    21,
+    47,
+    63,
+    46,
+    11,
+    64,
+    1,
+    59,
+    40,
+    49,
+    48,
+    45,
+    57,
+    55,
+    56,
+    44,
+    61,
+    62,
+    30,
+    24,
+    14,
+    58,
+    39,
+    19,
+    52,
+    12,
+    43,
+    23,
+    15,
+    2,
+    7,
+    35
+  ],
+  "default": {
+    "name": "unchanged",
+    "nms_iou": 1.0,
+    "containment": null
+  },
+  "per_class": {
+    "4": {
+      "name": "nms0.4_containNone",
+      "nms_iou": 0.4,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "5": {
+      "name": "nms0.4_containNone",
+      "nms_iou": 0.4,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "66": {
+      "name": "nms0.45_containNone",
+      "nms_iou": 0.45,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "22": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "60": {
+      "name": "nms0.35_containNone",
+      "nms_iou": 0.35,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "41": {
+      "name": "nms0.3_contain0.85",
+      "nms_iou": 0.3,
+      "containment": 0.85,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "17": {
+      "name": "nms0.35_containNone",
+      "nms_iou": 0.35,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "16": {
+      "name": "nms0.3_contain0.75",
+      "nms_iou": 0.3,
+      "containment": 0.75,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "3": {
+      "name": "nms0.3_contain0.75",
+      "nms_iou": 0.3,
+      "containment": 0.75,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "10": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "21": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "47": {
+      "name": "nms0.3_contain0.75",
+      "nms_iou": 0.3,
+      "containment": 0.75,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "63": {
+      "name": "nearfield0.75_nms0.4",
+      "nms_iou": 0.4,
+      "containment": null,
+      "nearfield_containment": 0.75
+    },
+    "46": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "11": {
+      "name": "nms0.4_contain0.75",
+      "nms_iou": 0.4,
+      "containment": 0.75,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "64": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "1": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "59": {
+      "name": "nearfield0.85_nms1.0",
+      "nms_iou": 1.0,
+      "containment": null,
+      "nearfield_containment": 0.85
+    },
+    "40": {
+      "name": "nms0.3_contain0.75",
+      "nms_iou": 0.3,
+      "containment": 0.75,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "49": {
+      "name": "nms0.3_contain0.75",
+      "nms_iou": 0.3,
+      "containment": 0.75,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "48": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "45": {
+      "name": "nms0.3_contain0.85",
+      "nms_iou": 0.3,
+      "containment": 0.85,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "57": {
+      "name": "nms0.3_contain0.75",
+      "nms_iou": 0.3,
+      "containment": 0.75,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "55": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "56": {
+      "name": "nms0.3_contain0.95",
+      "nms_iou": 0.3,
+      "containment": 0.95,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "44": {
+      "name": "nms0.45_containNone",
+      "nms_iou": 0.45,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "61": {
+      "name": "unchanged",
+      "nms_iou": 1.0,
+      "containment": null
+    },
+    "62": {
+      "name": "nms0.35_containNone",
+      "nms_iou": 0.35,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "30": {
+      "name": "nms0.4_contain0.75",
+      "nms_iou": 0.4,
+      "containment": 0.75,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "24": {
+      "name": "nms0.3_contain0.75",
+      "nms_iou": 0.3,
+      "containment": 0.75,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "14": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "58": {
+      "name": "nearfield0.95_nms0.3",
+      "nms_iou": 0.3,
+      "containment": null,
+      "nearfield_containment": 0.95
+    },
+    "39": {
+      "name": "nms0.3_contain0.75",
+      "nms_iou": 0.3,
+      "containment": 0.75,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "19": {
+      "name": "nms0.3_contain0.95",
+      "nms_iou": 0.3,
+      "containment": 0.95,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "52": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "12": {
+      "name": "nms0.35_containNone",
+      "nms_iou": 0.35,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "43": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "23": {
+      "name": "nms0.35_containNone",
+      "nms_iou": 0.35,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "15": {
+      "name": "nms0.3_containNone",
+      "nms_iou": 0.3,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "2": {
+      "name": "nms0.35_containNone",
+      "nms_iou": 0.35,
+      "containment": null,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "7": {
+      "name": "nms0.35_contain0.85",
+      "nms_iou": 0.35,
+      "containment": 0.85,
+      "container_confidence": 0.5,
+      "area_ratio": 1.35
+    },
+    "35": {
+      "name": "nearfield0.75_nms0.3",
+      "nms_iou": 0.3,
+      "containment": null,
+      "nearfield_containment": 0.75
+    }
+  },
+  "policy": "Rules selected per class to reduce duplicate predictions without losing any baseline frame/class TP count on current partial validation. No minimum box-size cutoff. Validation tuning, not independent test results."
+}

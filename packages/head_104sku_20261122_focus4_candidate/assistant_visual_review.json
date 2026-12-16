@@ -1,0 +1,15 @@
+{
+  "approved": [
+    {"id":"7275c82bd9be7aef90fa","reason":"Red Arizona can has the Watermelon geometric band and watermelon graphics, matching69; Fruit Punch37 reference is purple."},
+    {"id":"e8402c4978a73940d12e","reason":"Rear can independently shows the red Watermelon body and distinct geometric band, matching69, not purple Fruit Punch37."},
+    {"id":"6f8685c3ecfdc5babe41","reason":"Foreground can visibly has the black lower panel and ZERO SUGAR text; its training label changes71 to72."},
+    {"id":"c44c3390607c9861628b","reason":"Gold/blue Liquid Death package matches75 reference; it is visibly different from silver/blue Red Bull83."}
+  ],
+  "rejected": [
+    {"id":"bb63960d88912d442d5a","reason":"Full context shows a genuine green Monster behind a foreground red Monster. The existing rectangle concerns the occluded rear green can, so relabeling it red would be incorrect. Keep its class and flag the occlusion/box ambiguity."},
+    {"id":"dfa7dbeb6d2f11690719","reason":"Full context confirms a Warheads tube. Cropped-only review confused it with Itoen; keep27."},
+    {"id":"f5d4b5e893e4e47d0a4b","reason":"Full context supports Arizona Mango; do not change it to Yineng Juice based on the cropped-only result."}
+  ],
+  "chips_policy":"Prior user instruction retained: no chip-flavor validation label changes.",
+  "validation_protocol":"Preserve all129 images and1169 original boxes. Version class-ID changes; reevaluate all compared models on the same v2 labels."
+}

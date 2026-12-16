@@ -1,0 +1,19 @@
+{
+  "time": 1794360749.6480856,
+  "path": "/srv/projects/shared/yolo_weight/wrist_held_104sku_20261110_v6/coverage_completion_20261111",
+  "classes": 104,
+  "supplement": {
+    "images": 105,
+    "positive_images": 105,
+    "empty_images": 0,
+    "counts": {
+      "correct": 88,
+      "wrong_class": 11,
+      "miss": 6
+    },
+    "correct": 88,
+    "accuracy": 0.8380952380952381
+  },
+  "model_changed": false,
+  "report_bytes": 890868
+}

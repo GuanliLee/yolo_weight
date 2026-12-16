@@ -1,0 +1,9 @@
+腕部夹爪夹持物识别 v3（2026-10-29）已放到 10.101。用途：识别夹爪实际夹住的商品，重点补强橙汁、键盘工具、阅读灯、毛巾和乐事口味区分。状态：候选版：未通过全部发布门槛，暂不替换正式权重。权重：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3_candidate.pt；配套目录：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3/。旧验证 91 个夹持目标：正式版 74/91、v2 84/91、v3 84/91；新增来源测试：正式版 36/42、v2 42/42、v3 42/42。以上正确需类别正确且框 IoU≥0.50，仅代表离线样本，尚未进行机器人实测。
+
+单图命令（先激活已有 YOLO 环境；closed 仅用于真实闭合状态）：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3
+python infer.py /path/to/wrist_image.jpg --weights /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3_candidate.pt --gripper-state closed --device cpu --output /tmp/wrist_held_v3_image
+
+视频命令（必须提供同步的真实夹爪状态）：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3
+python held_runtime.py --video /path/to/wrist_video.mp4 --states /path/to/gripper_states.jsonl --weights /srv/projects/shared/yolo_weight/wrist_held_object_42sku_focus_20261029_v3_candidate.pt --device cpu --output /tmp/wrist_held_v3_video.jsonl

@@ -1,0 +1,9 @@
+{
+  "finite": true,
+  "trainable_tensors_with_grad": 84,
+  "frozen_tensors_with_grad": 0,
+  "correct_teacher_anchors": 33,
+  "kl_after_student_perturbation": 9.985765245801304e-06,
+  "weights_saved": false,
+  "sample_split": "training_only"
+}

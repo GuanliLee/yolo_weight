@@ -1,0 +1,74 @@
+{
+  "real_sku_recognizer.py": {
+    "bytes": 7784,
+    "sha256": "938e7f2734f35241683b1d47ab68a134f0c2c1224495cf0ebc64db7d53a83a9b"
+  },
+  "FROZEN_SELECTION.json": {
+    "bytes": 45033,
+    "sha256": "63ac574e2ac914c4990687ca12a7ec1b57aa63db0ae96f52a19b2ee0669fad90"
+  },
+  "heldout_sim_test_metrics.json": {
+    "bytes": 3650,
+    "sha256": "22bc26f02452dd3b512aaccfcf8775e0ffcf4883c6d4286de6ccef49ecab7498"
+  },
+  "sku104_real_appearance_20261124.pth": {
+    "bytes": 16866351,
+    "sha256": "674ea607ada6ecaf9bd735a47fd5a4e74a987394c3196a44c9d1663043142fb2"
+  },
+  "POLICY_CHECKS.json": {
+    "bytes": 92,
+    "sha256": "960d52a79c8e1bdf354078d8b7f394c549d1472ebeb0a54c987b2b3d0f602aa3"
+  },
+  "MODEL_PROVENANCE.json": {
+    "bytes": 23289,
+    "sha256": "efa08b47f163890dba4394049558711f9b5a05bada68b9bba12c1c339fb50829"
+  },
+  "shelf_recovery_head.py": {
+    "bytes": 1770,
+    "sha256": "058a329228582ce7617b47f2830e407c7d028705529e4408b4403330170f12ac"
+  },
+  "README.txt": {
+    "bytes": 900,
+    "sha256": "9c756e2ba8aeba1e233172826e5bf5e5bddd3a64074f314ad5db2d39bad39f9e"
+  },
+  "sku_classifier.py": {
+    "bytes": 1506,
+    "sha256": "47e9d3d8515a17d96e933053caeebdfe8d19019d0912ded6f6d84a0be2e43b6f"
+  },
+  "old104_validation_cases.json": {
+    "bytes": 1958680,
+    "sha256": "95d649f1b623dc09ccc932df8947b8a4a1845199e0ca43f2c561cd8accff61c9"
+  },
+  "inference_config.json": {
+    "bytes": 1028,
+    "sha256": "9bf5599e80d1f931fd47fc0da002bf4737375f7b7bbb6749e8260d284d0dfa76"
+  },
+  "heldout_test_cases.json": {
+    "bytes": 1139577,
+    "sha256": "8de4a62ee53f378bac448611fa50b62f5e39112e56fc1f05bc88f61761af4b99"
+  },
+  "shelf_sku_refiner.py": {
+    "bytes": 6652,
+    "sha256": "ac7633b3624ce9194f3e083fe29f8689a2fae5e84c04f58cbf6eae9d1ce93f38"
+  },
+  "heldout_real_test_metrics.json": {
+    "bytes": 3416,
+    "sha256": "76784e7a1629567223841149eb1acda8bc053e47e9a1af8eb59db04732129529"
+  },
+  "yolo26m_real_proposals_01.pt": {
+    "bytes": 44506271,
+    "sha256": "3ddf7b44598d9c4a2f82331e6dae003056ae854968c620b914ffef847aa53306"
+  },
+  "classes104.json": {
+    "bytes": 2760,
+    "sha256": "ad7767a68060ca1a9655642a21ff8c1c631b8443bc8382a67d9766cba87f92c9"
+  },
+  "user_test_results.json": {
+    "bytes": 149342,
+    "sha256": "01dffeeb66251d4165d9ae39b1eb76048ee2323ca96680d1ddd10bfbbf9d7b4d"
+  },
+  "old104_validation_metrics.json": {
+    "bytes": 14611,
+    "sha256": "01de46f384e95e37797b2ea60829778ca3eda0fe3b11170bbcc397e5b28d21af"
+  }
+}

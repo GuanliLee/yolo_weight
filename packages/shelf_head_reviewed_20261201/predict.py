@@ -1,0 +1,6 @@
+"""Standalone 104-SKU YOLO inference, no API or classification model required."""
+from pathlib import Path
+import argparse,json,time
+import cv2
+from ultralytics import YOLO
+p=argparse.ArgumentParser();p.add_argument('--weights',required=True);p.add_argument('--source',required=True);p.add_argument('--output',default='prediction');p.add_argument('--device',default='0');p.add_argument('--imgsz',type=int,default=1280);p.add_argument('--conf',type=float,default=.25);a=p.parse_args();out=Path(a.output);out.mkdir(parents=True,exist_ok=True);im=cv2.imread(a.source);assert im is not None,a.source;m=YOLO(a.weights);started=time.perf_counter();r=m.predict(im,imgsz=a.imgsz,conf=a.conf,iou=.45,agnostic_nms=True,rect=False,end2end=False,max_det=200,device=a.device,verbose=False)[0];ds=[dict(class_id=int(c),SKU=m.names[int(c)],confidence=float(s),bbox_xyxy=list(map(float,b))) for c,s,b in zip(r.boxes.cls.cpu(),r.boxes.conf.cpu(),r.boxes.xyxy.cpu())];cv2.imwrite(str(out/'prediction.jpg'),r.plot());(out/'prediction.json').write_text(json.dumps(dict(source=a.source,weight=a.weights,objects=ds,seconds=time.perf_counter()-started,stages='YOLO only'),indent=2));print(json.dumps(dict(objects=len(ds),output=str(out),seconds=time.perf_counter()-started)))

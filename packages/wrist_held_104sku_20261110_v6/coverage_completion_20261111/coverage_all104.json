@@ -1,0 +1,3404 @@
+{
+  "0": {
+    "name": "Fanta Grape",
+    "original": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2,
+        "wrong_class": 2,
+        "miss": 1
+      },
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2,
+        "wrong_class": 2,
+        "miss": 1
+      },
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    "supplement_sources": 0
+  },
+  "1": {
+    "name": "If Coconut",
+    "original": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "2": {
+    "name": "Tropicana",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "3": {
+    "name": "Daily C Grape Juice",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "4": {
+    "name": "AD Calcium Milk",
+    "original": {
+      "images": 1,
+      "positive_images": 1,
+      "empty_images": 0,
+      "counts": {
+        "correct": 1
+      },
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 1,
+      "positive_images": 1,
+      "empty_images": 0,
+      "counts": {
+        "correct": 1
+      },
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "5": {
+    "name": "Aojiru",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "6": {
+    "name": "Pepsi Real Sugar",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "7": {
+    "name": "Wanglaoji",
+    "original": {
+      "images": 1,
+      "positive_images": 1,
+      "empty_images": 0,
+      "counts": {
+        "correct": 1
+      },
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 1,
+      "positive_images": 1,
+      "empty_images": 0,
+      "counts": {
+        "correct": 1
+      },
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "8": {
+    "name": "Yili Peach Yogurt",
+    "original": {
+      "images": 4,
+      "positive_images": 4,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4
+      },
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 4,
+      "positive_images": 4,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4
+      },
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "9": {
+    "name": "Vita Coconut",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 3,
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 3,
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    "supplement_sources": 0
+  },
+  "10": {
+    "name": "Daily C Orange Juice",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5,
+        "miss": 1
+      },
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5,
+        "miss": 1
+      },
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    "supplement_sources": 0
+  },
+  "11": {
+    "name": "HK Orange Fanta",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "12": {
+    "name": "Robuk Velvet Latte",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 1,
+        "miss": 2,
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 1,
+        "miss": 2,
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    "supplement_sources": 0
+  },
+  "13": {
+    "name": "NEVER Coconut Latte",
+    "original": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "14": {
+    "name": "Nongfu Spring",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "15": {
+    "name": "Sprite",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2,
+        "wrong_class": 1
+      },
+      "correct": 2,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2,
+        "wrong_class": 1
+      },
+      "correct": 2,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement_sources": 0
+  },
+  "16": {
+    "name": "Dahongpao Milk Tea",
+    "original": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "17": {
+    "name": "Coca-Cola",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "18": {
+    "name": "Ginger Ale",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "19": {
+    "name": "Pepsi",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4,
+        "wrong_class": 2
+      },
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4,
+        "wrong_class": 2
+      },
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement_sources": 0
+  },
+  "20": {
+    "name": "Yili Strawberry Yogurt",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 3
+      },
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 3
+      },
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "supplement_sources": 0
+  },
+  "21": {
+    "name": "Fanta Strawberry",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "22": {
+    "name": "Bottled Coca-Cola",
+    "original": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "23": {
+    "name": "Schweppes C",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "24": {
+    "name": "MM Yellow",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "25": {
+    "name": "Warheads Watermelon",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "26": {
+    "name": "Warheads Blue Raspberry",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "27": {
+    "name": "Warheads Mixed",
+    "original": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4,
+        "wrong_class": 1
+      },
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4,
+        "wrong_class": 1
+      },
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    "supplement_sources": 0
+  },
+  "28": {
+    "name": "Mirinda Orange",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "29": {
+    "name": "Mirinda Apple",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4,
+        "wrong_class": 2
+      },
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4,
+        "wrong_class": 2
+      },
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement_sources": 0
+  },
+  "30": {
+    "name": "MM Red",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "31": {
+    "name": "Frozen Pear",
+    "original": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4,
+        "miss": 1
+      },
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4,
+        "miss": 1
+      },
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    "supplement_sources": 0
+  },
+  "32": {
+    "name": "Fanta Mixed Berry",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "33": {
+    "name": "Arizona Lemon Tea",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "34": {
+    "name": "Wangzai Milk",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3,
+        "miss": 1,
+        "wrong_class": 2
+      },
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3,
+        "miss": 1,
+        "wrong_class": 2
+      },
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    "supplement_sources": 0
+  },
+  "35": {
+    "name": "WeatherClock",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "36": {
+    "name": "Sprite Cherry Lime",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "37": {
+    "name": "Arizona Fruit Punch",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "38": {
+    "name": "Fanta Pineapple",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "39": {
+    "name": "PandaTowel",
+    "original": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "supplement": {
+      "images": 14,
+      "positive_images": 14,
+      "empty_images": 0,
+      "counts": {
+        "correct": 10,
+        "wrong_class": 4
+      },
+      "correct": 10,
+      "accuracy": 0.7142857142857143
+    },
+    "combined": {
+      "images": 14,
+      "positive_images": 14,
+      "empty_images": 0,
+      "counts": {
+        "correct": 10,
+        "wrong_class": 4
+      },
+      "correct": 10,
+      "accuracy": 0.7142857142857143
+    },
+    "supplement_sources": 5
+  },
+  "40": {
+    "name": "KeyCleanTool",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "41": {
+    "name": "ClipLight",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "42": {
+    "name": "DeskMetalStand",
+    "original": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "supplement": {
+      "images": 13,
+      "positive_images": 13,
+      "empty_images": 0,
+      "counts": {
+        "correct": 12,
+        "wrong_class": 1
+      },
+      "correct": 12,
+      "accuracy": 0.9230769230769231
+    },
+    "combined": {
+      "images": 13,
+      "positive_images": 13,
+      "empty_images": 0,
+      "counts": {
+        "correct": 12,
+        "wrong_class": 1
+      },
+      "correct": 12,
+      "accuracy": 0.9230769230769231
+    },
+    "supplement_sources": 5
+  },
+  "43": {
+    "name": "RoseSachet",
+    "original": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "supplement": {
+      "images": 18,
+      "positive_images": 18,
+      "empty_images": 0,
+      "counts": {
+        "correct": 18
+      },
+      "correct": 18,
+      "accuracy": 1.0
+    },
+    "combined": {
+      "images": 18,
+      "positive_images": 18,
+      "empty_images": 0,
+      "counts": {
+        "correct": 18
+      },
+      "correct": 18,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 6
+  },
+  "44": {
+    "name": "LuckyTowel",
+    "original": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "supplement": {
+      "images": 10,
+      "positive_images": 10,
+      "empty_images": 0,
+      "counts": {
+        "correct": 7,
+        "miss": 3
+      },
+      "correct": 7,
+      "accuracy": 0.7
+    },
+    "combined": {
+      "images": 10,
+      "positive_images": 10,
+      "empty_images": 0,
+      "counts": {
+        "correct": 7,
+        "miss": 3
+      },
+      "correct": 7,
+      "accuracy": 0.7
+    },
+    "supplement_sources": 4
+  },
+  "45": {
+    "name": "LeafSpoon",
+    "original": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "supplement": {
+      "images": 13,
+      "positive_images": 13,
+      "empty_images": 0,
+      "counts": {
+        "correct": 13
+      },
+      "correct": 13,
+      "accuracy": 1.0
+    },
+    "combined": {
+      "images": 13,
+      "positive_images": 13,
+      "empty_images": 0,
+      "counts": {
+        "correct": 13
+      },
+      "correct": 13,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 5
+  },
+  "46": {
+    "name": "HandFan",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "47": {
+    "name": "FoldCup",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5,
+        "miss": 1
+      },
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5,
+        "miss": 1
+      },
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    "supplement_sources": 0
+  },
+  "48": {
+    "name": "Lays Original",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "49": {
+    "name": "Lays Cucumber",
+    "original": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "supplement": {
+      "images": 7,
+      "positive_images": 7,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6,
+        "miss": 1
+      },
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    "combined": {
+      "images": 7,
+      "positive_images": 7,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6,
+        "miss": 1
+      },
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    "supplement_sources": 3
+  },
+  "50": {
+    "name": "Lays Barbecue",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "51": {
+    "name": "Danisa Cookies",
+    "original": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "52": {
+    "name": "Pocky Chocolate",
+    "original": {
+      "images": 9,
+      "positive_images": 9,
+      "empty_images": 0,
+      "counts": {
+        "correct": 8,
+        "wrong_class": 1
+      },
+      "correct": 8,
+      "accuracy": 0.8888888888888888
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 9,
+      "positive_images": 9,
+      "empty_images": 0,
+      "counts": {
+        "correct": 8,
+        "wrong_class": 1
+      },
+      "correct": 8,
+      "accuracy": 0.8888888888888888
+    },
+    "supplement_sources": 0
+  },
+  "53": {
+    "name": "RITZ Crackers",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "54": {
+    "name": "Fruit Roll-ups",
+    "original": {
+      "images": 11,
+      "positive_images": 11,
+      "empty_images": 0,
+      "counts": {
+        "correct": 8,
+        "miss": 3
+      },
+      "correct": 8,
+      "accuracy": 0.7272727272727273
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 11,
+      "positive_images": 11,
+      "empty_images": 0,
+      "counts": {
+        "correct": 8,
+        "miss": 3
+      },
+      "correct": 8,
+      "accuracy": 0.7272727272727273
+    },
+    "supplement_sources": 0
+  },
+  "55": {
+    "name": "LOT100 Mango",
+    "original": {
+      "images": 20,
+      "positive_images": 20,
+      "empty_images": 0,
+      "counts": {
+        "correct": 19,
+        "wrong_class": 1
+      },
+      "correct": 19,
+      "accuracy": 0.95
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 20,
+      "positive_images": 20,
+      "empty_images": 0,
+      "counts": {
+        "correct": 19,
+        "wrong_class": 1
+      },
+      "correct": 19,
+      "accuracy": 0.95
+    },
+    "supplement_sources": 0
+  },
+  "56": {
+    "name": "LOT100 Mixed Fruit",
+    "original": {
+      "images": 9,
+      "positive_images": 9,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6,
+        "wrong_class": 3
+      },
+      "correct": 6,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 9,
+      "positive_images": 9,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6,
+        "wrong_class": 3
+      },
+      "correct": 6,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement_sources": 0
+  },
+  "57": {
+    "name": "LOT100 Grape",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "58": {
+    "name": "Panda Toy",
+    "original": {
+      "images": 7,
+      "positive_images": 7,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6,
+        "miss": 1
+      },
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 7,
+      "positive_images": 7,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6,
+        "miss": 1
+      },
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    "supplement_sources": 0
+  },
+  "59": {
+    "name": "Itoen Oolong",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "60": {
+    "name": "Cestbon",
+    "original": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "supplement": {
+      "images": 12,
+      "positive_images": 12,
+      "empty_images": 0,
+      "counts": {
+        "correct": 8,
+        "wrong_class": 2,
+        "miss": 2
+      },
+      "correct": 8,
+      "accuracy": 0.6666666666666666
+    },
+    "combined": {
+      "images": 12,
+      "positive_images": 12,
+      "empty_images": 0,
+      "counts": {
+        "correct": 8,
+        "wrong_class": 2,
+        "miss": 2
+      },
+      "correct": 8,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement_sources": 4
+  },
+  "61": {
+    "name": "Minute Maid Peach",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "62": {
+    "name": "Miranda Peach",
+    "original": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "63": {
+    "name": "Ganten",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5,
+        "miss": 1
+      },
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5,
+        "miss": 1
+      },
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    "supplement_sources": 0
+  },
+  "64": {
+    "name": "Huayang Soda",
+    "original": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "supplement": {
+      "images": 11,
+      "positive_images": 11,
+      "empty_images": 0,
+      "counts": {
+        "correct": 11
+      },
+      "correct": 11,
+      "accuracy": 1.0
+    },
+    "combined": {
+      "images": 11,
+      "positive_images": 11,
+      "empty_images": 0,
+      "counts": {
+        "correct": 11
+      },
+      "correct": 11,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 4
+  },
+  "65": {
+    "name": "Yineng Juice",
+    "original": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "66": {
+    "name": "Arizona Green Tea",
+    "original": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "67": {
+    "name": "Arizona Arnold",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "68": {
+    "name": "Arizona Mango",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "69": {
+    "name": "Arizona Watermelon",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "70": {
+    "name": "Arizona Raspberry Tea",
+    "original": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 2,
+        "miss": 1,
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 2,
+        "miss": 1,
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    "supplement_sources": 0
+  },
+  "71": {
+    "name": "Dr Pepper Soda",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "72": {
+    "name": "Dr Pepper Zero Sugar",
+    "original": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 1,
+        "correct": 1
+      },
+      "correct": 1,
+      "accuracy": 0.5
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 1,
+        "correct": 1
+      },
+      "correct": 1,
+      "accuracy": 0.5
+    },
+    "supplement_sources": 0
+  },
+  "73": {
+    "name": "Liquid Death Peach",
+    "original": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 2
+      },
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 2
+      },
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "supplement_sources": 0
+  },
+  "74": {
+    "name": "Liquid Death Sweet Tea",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "75": {
+    "name": "Liquid Death Blueberry",
+    "original": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "76": {
+    "name": "Bubbly Raspberry",
+    "original": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "77": {
+    "name": "Celsius Orange",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4,
+        "miss": 2
+      },
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4,
+        "miss": 2
+      },
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement_sources": 0
+  },
+  "78": {
+    "name": "Diet Coke",
+    "original": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "supplement": {
+      "images": 7,
+      "positive_images": 7,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 4,
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    "combined": {
+      "images": 7,
+      "positive_images": 7,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 4,
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    "supplement_sources": 3
+  },
+  "79": {
+    "name": "Izze Orange",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "80": {
+    "name": "Izze Blackberry",
+    "original": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "81": {
+    "name": "Izze Apple",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "82": {
+    "name": "Izze Grapefruit",
+    "original": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 1,
+        "correct": 4
+      },
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 5,
+      "positive_images": 5,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 1,
+        "correct": 4
+      },
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    "supplement_sources": 0
+  },
+  "83": {
+    "name": "Red Bull",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "84": {
+    "name": "Spindrift Lemon",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 1,
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 1,
+        "correct": 5
+      },
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    "supplement_sources": 0
+  },
+  "85": {
+    "name": "Minute Maid Lemonade",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "86": {
+    "name": "Starry Soda",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "87": {
+    "name": "Coca-Cola Cherry",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "88": {
+    "name": "Strawberry Ginger Ale",
+    "original": {
+      "images": 11,
+      "positive_images": 11,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 11
+      },
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 11,
+      "positive_images": 11,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 11
+      },
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "supplement_sources": 0
+  },
+  "89": {
+    "name": "Monster Black",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "90": {
+    "name": "Monster White",
+    "original": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "91": {
+    "name": "Monster Violet",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "92": {
+    "name": "Monster Red",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "93": {
+    "name": "Monster Blue",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 2,
+        "correct": 4
+      },
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "wrong_class": 2,
+        "correct": 4
+      },
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement_sources": 0
+  },
+  "94": {
+    "name": "Monster Green",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "95": {
+    "name": "Vita Extra Coconut",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "96": {
+    "name": "Premier Protein",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "correct": 3
+      },
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "97": {
+    "name": "Tropicana Apple",
+    "original": {
+      "images": 17,
+      "positive_images": 17,
+      "empty_images": 0,
+      "counts": {
+        "correct": 17
+      },
+      "correct": 17,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 17,
+      "positive_images": 17,
+      "empty_images": 0,
+      "counts": {
+        "correct": 17
+      },
+      "correct": 17,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "98": {
+    "name": "Tropicana Pineapple",
+    "original": {
+      "images": 15,
+      "positive_images": 15,
+      "empty_images": 0,
+      "counts": {
+        "correct": 12,
+        "miss": 1,
+        "wrong_class": 2
+      },
+      "correct": 12,
+      "accuracy": 0.8
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 15,
+      "positive_images": 15,
+      "empty_images": 0,
+      "counts": {
+        "correct": 12,
+        "miss": 1,
+        "wrong_class": 2
+      },
+      "correct": 12,
+      "accuracy": 0.8
+    },
+    "supplement_sources": 0
+  },
+  "99": {
+    "name": "Lux Soap",
+    "original": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "100": {
+    "name": "Safeguard Soap",
+    "original": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 6,
+      "positive_images": 6,
+      "empty_images": 0,
+      "counts": {
+        "correct": 6
+      },
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "101": {
+    "name": "Dettol Soap",
+    "original": {
+      "images": 4,
+      "positive_images": 4,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4
+      },
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 4,
+      "positive_images": 4,
+      "empty_images": 0,
+      "counts": {
+        "correct": 4
+      },
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  },
+  "102": {
+    "name": "Trash Bags",
+    "original": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "miss": 1,
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 3,
+      "positive_images": 3,
+      "empty_images": 0,
+      "counts": {
+        "miss": 1,
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 0.6666666666666666
+    },
+    "supplement_sources": 0
+  },
+  "103": {
+    "name": "MG Pen Set",
+    "original": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement": {
+      "images": 0,
+      "positive_images": 0,
+      "empty_images": 0,
+      "counts": {},
+      "correct": 0,
+      "accuracy": null
+    },
+    "combined": {
+      "images": 2,
+      "positive_images": 2,
+      "empty_images": 0,
+      "counts": {
+        "correct": 2
+      },
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "supplement_sources": 0
+  }
+}

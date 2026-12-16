@@ -1,0 +1,189 @@
+{
+  "trainable_parameters": 9887682,
+  "feature_and_localization_parameters_frozen": false,
+  "batchnorm_statistics_frozen": true,
+  "classification_towers_trainable": true,
+  "weight_decay": 0.0,
+  "localization_adaptation": true,
+  "feature_parameters_frozen": false,
+  "frozen_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "unfrozen_neck_layers": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "trainable_head_layer": 23,
+  "layers": [
+    {
+      "index": 0,
+      "type": "Conv",
+      "parameters": 1856,
+      "trainable": 0
+    },
+    {
+      "index": 1,
+      "type": "Conv",
+      "parameters": 73984,
+      "trainable": 0
+    },
+    {
+      "index": 2,
+      "type": "C3k2",
+      "parameters": 111872,
+      "trainable": 0
+    },
+    {
+      "index": 3,
+      "type": "Conv",
+      "parameters": 590336,
+      "trainable": 0
+    },
+    {
+      "index": 4,
+      "type": "C3k2",
+      "parameters": 444928,
+      "trainable": 0
+    },
+    {
+      "index": 5,
+      "type": "Conv",
+      "parameters": 2360320,
+      "trainable": 0
+    },
+    {
+      "index": 6,
+      "type": "C3k2",
+      "parameters": 1380352,
+      "trainable": 0
+    },
+    {
+      "index": 7,
+      "type": "Conv",
+      "parameters": 2360320,
+      "trainable": 0
+    },
+    {
+      "index": 8,
+      "type": "C3k2",
+      "parameters": 1380352,
+      "trainable": 0
+    },
+    {
+      "index": 9,
+      "type": "SPPF",
+      "parameters": 656896,
+      "trainable": 0
+    },
+    {
+      "index": 10,
+      "type": "C2PSA",
+      "parameters": 990976,
+      "trainable": 0
+    },
+    {
+      "index": 11,
+      "type": "Upsample",
+      "parameters": 0,
+      "trainable": 0
+    },
+    {
+      "index": 12,
+      "type": "Concat",
+      "parameters": 0,
+      "trainable": 0
+    },
+    {
+      "index": 13,
+      "type": "C3k2",
+      "parameters": 1642496,
+      "trainable": 0
+    },
+    {
+      "index": 14,
+      "type": "Upsample",
+      "parameters": 0,
+      "trainable": 0
+    },
+    {
+      "index": 15,
+      "type": "Concat",
+      "parameters": 0,
+      "trainable": 0
+    },
+    {
+      "index": 16,
+      "type": "C3k2",
+      "parameters": 542720,
+      "trainable": 542720
+    },
+    {
+      "index": 17,
+      "type": "Conv",
+      "parameters": 590336,
+      "trainable": 590336
+    },
+    {
+      "index": 18,
+      "type": "Concat",
+      "parameters": 0,
+      "trainable": 0
+    },
+    {
+      "index": 19,
+      "type": "C3k2",
+      "parameters": 1511424,
+      "trainable": 1511424
+    },
+    {
+      "index": 20,
+      "type": "Conv",
+      "parameters": 2360320,
+      "trainable": 2360320
+    },
+    {
+      "index": 21,
+      "type": "Concat",
+      "parameters": 0,
+      "trainable": 0
+    },
+    {
+      "index": 22,
+      "type": "C3k2",
+      "parameters": 1974784,
+      "trainable": 1974784
+    },
+    {
+      "index": 23,
+      "type": "Detect",
+      "parameters": 2908098,
+      "trainable": 2908098
+    }
+  ],
+  "experimental_changes_relative_to_E": [
+    "initialize from selected E epoch6 instead of original v42",
+    "reviewed TRAIN negative regions receive all-class BCE and exclude teacher",
+    "known positive GT boxes override reviewed background regions"
+  ],
+  "positive_preservation_policy": "exclude_native_assigned_known_GT_anchors_both_branches"
+}

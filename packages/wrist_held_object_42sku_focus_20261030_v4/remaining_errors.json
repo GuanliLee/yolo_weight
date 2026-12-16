@@ -1,0 +1,524 @@
+[
+  {
+    "split": "开发验证",
+    "frame_id": "s3_b5f29ce659811391_f001622",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_17/episode.hdf5",
+    "actual_class": 21,
+    "predicted_class": 17,
+    "confidence": 0.5903246998786926,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "s3_a248f111feb08f53_f001228",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261023_1110_8888/20261023_8888_29/episode.hdf5",
+    "actual_class": 22,
+    "predicted_class": 59,
+    "confidence": 0.9099512100219727,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "s3_44498d3085e3dce2_f001523",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261023_1110_8888/20261023_8888_7.partial/episode.hdf5",
+    "actual_class": 56,
+    "predicted_class": 52,
+    "confidence": 0.3019578158855438,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "s3_a2e915abcda02e33_f001563",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_3/episode.hdf5",
+    "actual_class": 61,
+    "predicted_class": null,
+    "confidence": null,
+    "outcome": "no_detection"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "s3_2fe0cad1efee47c2_f001332",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261023_1110_8888/20261023_8888_45/episode.hdf5",
+    "actual_class": 64,
+    "predicted_class": null,
+    "confidence": null,
+    "outcome": "no_detection"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "focus_50e0e6f8b04e4602_f001271",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_20/episode.hdf5",
+    "actual_class": 40,
+    "predicted_class": 41,
+    "confidence": 0.4758952856063843,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "focus_50e0e6f8b04e4602_f001487",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_20/episode.hdf5",
+    "actual_class": 40,
+    "predicted_class": 41,
+    "confidence": 0.8241809010505676,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "v3_0a8f18e6d32171dd_f000099",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000091/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 2,
+    "confidence": 0.5575696229934692,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "v3_38f722d6a7247c6c_f000097",
+    "source_group": "/data/zerith_data/20261017_scene103/episode_000063/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 41,
+    "confidence": 0.35024818778038025,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "v3_b7d7c4038d234de5_f000080",
+    "source_group": "/data/zerith_data/20261015_scene103/episode_000032/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 41,
+    "confidence": 0.5797504186630249,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "v3_b9030c2f82e7a5c4_f000115",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000153/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 10,
+    "confidence": 0.8154955506324768,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "v3_e5e9e51e713cea8a_f000105",
+    "source_group": "/data/zerith_data/20261018_scene202/episode_000310/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 10,
+    "confidence": 0.5042847394943237,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "v4_3dcd8824eed0f13b_f000116",
+    "source_group": "/data/zerith_data/20261021_scene203/episode_000156/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 35,
+    "confidence": 0.8463615775108337,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "v4_6d676d56e2b77436_f000109",
+    "source_group": "/data/zerith_data/20261024_scene401/episode_000061/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 4,
+    "confidence": 0.629773736000061,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "v4_88ed36274e29dc37_f000101",
+    "source_group": "/data/zerith_data/20261017_scene101/episode_000056/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 62,
+    "confidence": 0.4785883128643036,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "开发验证",
+    "frame_id": "v4_d8f17921a5fbb85f_f000111",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000150/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 10,
+    "confidence": 0.7510769367218018,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "旧回归",
+    "frame_id": "s3_609034b74cc2aadf_f001231",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261022_1048_9090/20261022_9090_2/episode.hdf5",
+    "actual_class": 4,
+    "predicted_class": 15,
+    "confidence": 0.8770202398300171,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "旧回归",
+    "frame_id": "s3_285f8af6948a90b2_f001304",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_15/episode.hdf5",
+    "actual_class": 7,
+    "predicted_class": null,
+    "confidence": null,
+    "outcome": "no_detection"
+  },
+  {
+    "split": "旧回归",
+    "frame_id": "s3_edd52d3f6c9c75a3_f001359",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_11/episode.hdf5",
+    "actual_class": 35,
+    "predicted_class": 39,
+    "confidence": 0.8706046342849731,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "旧回归",
+    "frame_id": "s3_7ca239796bfdb406_f001692",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261023_1505_9099/20261023_9099_15/episode.hdf5",
+    "actual_class": 39,
+    "predicted_class": 59,
+    "confidence": 0.5383959412574768,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "旧回归",
+    "frame_id": "s3_b49375a9601ebcea_f001387",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261023_1110_8888/20261023_8888_4/episode.hdf5",
+    "actual_class": 46,
+    "predicted_class": 47,
+    "confidence": 0.439816415309906,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "旧回归",
+    "frame_id": "s3_d00d6ae8f4ba8624_f001562",
+    "source_group": "/opt/shared_assets/ligl/move_data_sim_20261025/data/move_data/market_recordings/20261021_1114_9930/20261021_9930_32/episode.hdf5",
+    "actual_class": 62,
+    "predicted_class": null,
+    "confidence": null,
+    "outcome": "no_detection"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_096d96bf75ecb724_f000101",
+    "source_group": "/data/zerith_data/20261021_scene203/episode_000244/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 52,
+    "confidence": 0.48807796835899353,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_158f44ceaaa07684_f000092",
+    "source_group": "/data/zerith_data/20261017_scene103/episode_000088/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 46,
+    "confidence": 0.3564770519733429,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_247960b01fa070a4_f000151",
+    "source_group": "/data/zerith_data/20261016_scene102/episode_000011/episode.hdf5",
+    "actual_class": 60,
+    "predicted_class": 5,
+    "confidence": 0.7442299723625183,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_2d81ad9e478795d2_f000107",
+    "source_group": "/data/zerith_data/20261016_scene102/episode_000104/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 23,
+    "confidence": 0.9092609882354736,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_32feba55462d9d9b_f000084",
+    "source_group": "/data/zerith_data/20261024_scene401/episode_000260/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 61,
+    "confidence": 0.9489114880561829,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_3b8e38ee37016d3a_f000105",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000104/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 23,
+    "confidence": 0.9701864123344421,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_3e71f97df8c761e7_f000107",
+    "source_group": "/data/zerith_data/20261016_scene101/episode_000088/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 4,
+    "confidence": 0.9161227345466614,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_4345420218795496_f000099",
+    "source_group": "/data/zerith_data/20261017_scene103/episode_000068/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 41,
+    "confidence": 0.4898338317871094,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_43611a234ac93034_f000122",
+    "source_group": "/data/zerith_data/20261021_scene203/episode_000273/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 45,
+    "confidence": 0.9553203582763672,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_43c0d140dcae9970_f000139",
+    "source_group": "/data/zerith_data/20261024_scene401/episode_000232/episode.hdf5",
+    "actual_class": 1,
+    "predicted_class": 5,
+    "confidence": 0.5952090620994568,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_45373f94d6ce2815_f000077",
+    "source_group": "/data/zerith_data/20261018_scene201/episode_000216/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 21,
+    "confidence": 0.8695536255836487,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_49b82062ff668ab9_f000115",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000137/episode.hdf5",
+    "actual_class": 63,
+    "predicted_class": null,
+    "confidence": null,
+    "outcome": "no_detection"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_49b82062ff668ab9_f000137",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000137/episode.hdf5",
+    "actual_class": 63,
+    "predicted_class": null,
+    "confidence": null,
+    "outcome": "no_detection"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_4d4b04d009549227_f000111",
+    "source_group": "/data/zerith_data/20261024_scene401/episode_000103/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 21,
+    "confidence": 0.9419548511505127,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_4fdb3be6cb7c2788_f000110",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000063/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 14,
+    "confidence": 0.8934448957443237,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_4fdb3be6cb7c2788_f000180",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000063/episode.hdf5",
+    "actual_class": 14,
+    "predicted_class": 60,
+    "confidence": 0.7446750402450562,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_51b8c5e07e28bc62_f000106",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000148/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 10,
+    "confidence": 0.7859442830085754,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_5607cb10976d1a73_f000109",
+    "source_group": "/data/zerith_data/20261024_scene401/episode_000114/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 15,
+    "confidence": 0.9562390446662903,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_569ee0254a41c6e5_f000108",
+    "source_group": "/data/zerith_data/20261024_scene401/episode_000261/episode.hdf5",
+    "actual_class": 46,
+    "predicted_class": 57,
+    "confidence": 0.6612861752510071,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_5936e0504e4b03b0_f000091",
+    "source_group": "/data/zerith_data/20261018_scene201/episode_000009/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 66,
+    "confidence": 0.9270727038383484,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_59b94d9f1e04574c_f000095",
+    "source_group": "/data/zerith_data/20261017_scene102/episode_000221/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 61,
+    "confidence": 0.8983013033866882,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_69b9a03906cda66d_f000092",
+    "source_group": "/data/zerith_data/20261017_scene103/episode_000188/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 43,
+    "confidence": 0.5947153568267822,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_6bb8bcd4846ac3dc_f000097",
+    "source_group": "/data/zerith_data/20261017_scene101/episode_000244/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 64,
+    "confidence": 0.9788836240768433,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_6d9cc8f218253382_f000086",
+    "source_group": "/data/zerith_data/20261017_scene103/episode_000245/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 45,
+    "confidence": 0.9382994174957275,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_74e8da768f2cad34_f000085",
+    "source_group": "/data/zerith_data/20261015_scene103/episode_000133/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 39,
+    "confidence": 0.4538908004760742,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_87285f650aef9c29_f000134",
+    "source_group": "/data/zerith_data/20261024_scene401/episode_000153/episode.hdf5",
+    "actual_class": 2,
+    "predicted_class": 61,
+    "confidence": 0.4434031844139099,
+    "outcome": "wrong_class"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_99cf21587e068e8a_f000081",
+    "source_group": "/data/zerith_data/20261017_scene103/episode_000328/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 24,
+    "confidence": 0.9726845026016235,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_a34463b386efdb21_f000116",
+    "source_group": "/data/zerith_data/20261018_scene202/episode_000130/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 14,
+    "confidence": 0.9350289106369019,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_a6d10d0854c42003_f000097",
+    "source_group": "/data/zerith_data/20261017_scene101/episode_000034/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 17,
+    "confidence": 0.9728090167045593,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_b032979869a07ca5_f000118",
+    "source_group": "/data/zerith_data/20261024_scene401/episode_000268/episode.hdf5",
+    "actual_class": 58,
+    "predicted_class": 58,
+    "confidence": 0.6716630458831787,
+    "outcome": "wrong_target_or_localization"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_b032979869a07ca5_f000141",
+    "source_group": "/data/zerith_data/20261024_scene401/episode_000268/episode.hdf5",
+    "actual_class": 58,
+    "predicted_class": 58,
+    "confidence": 0.4948064386844635,
+    "outcome": "wrong_target_or_localization"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_bf237a094535a49d_f000115",
+    "source_group": "/data/zerith_data/20261018_scene202/episode_000303/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 10,
+    "confidence": 0.7969710230827332,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_cf616ec12c49cd94_f000092",
+    "source_group": "/data/zerith_data/20261017_scene103/episode_000313/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 39,
+    "confidence": 0.71546471118927,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_f159297a264d6a6b_f000152",
+    "source_group": "/data/zerith_data/20261016_scene102/episode_000137/episode.hdf5",
+    "actual_class": 63,
+    "predicted_class": null,
+    "confidence": null,
+    "outcome": "no_detection"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_f1ec37ff0bb7f728_f000116",
+    "source_group": "/data/zerith_data/20261016_scene101/episode_000035/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 17,
+    "confidence": 0.886182427406311,
+    "outcome": "false_positive_empty"
+  },
+  {
+    "split": "最终留出",
+    "frame_id": "v4_fe7c950dc47d5226_f000135",
+    "source_group": "/data/zerith_data/20261024_scene401/episode_000217/episode.hdf5",
+    "actual_class": null,
+    "predicted_class": 3,
+    "confidence": 0.9138750433921814,
+    "outcome": "false_positive_empty"
+  }
+]

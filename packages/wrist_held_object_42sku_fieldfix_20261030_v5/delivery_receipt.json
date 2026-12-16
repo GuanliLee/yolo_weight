@@ -1,0 +1,89 @@
+{
+  "completed_at": "2026-10-30T16:52:33.715336+08:00",
+  "host": "INTERNAL_HOST",
+  "user": "ligl",
+  "target_weight": "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt",
+  "target_package": "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5",
+  "weight_bytes": 139785395,
+  "transfers_acknowledged": 34,
+  "checksum_performed": false,
+  "offline_html_local": "LOCAL_HOME\\Documents\\ChatGPT\\lgl\\output\\wrist_held_eval_20261029\\腕部夹持物识别评估_v5.html",
+  "offline_html_remote": "/srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5/腕部夹持物识别评估_v5.html",
+  "html_upload_acknowledged": true,
+  "old_weights_preserved": true,
+  "online_service_changed": false,
+  "formal_release": false,
+  "selected_checkpoint": "v5_head_kd02_e10_epoch6",
+  "field_dev_v4": {
+    "frames": 228,
+    "source_groups": 55,
+    "positive_targets": 216,
+    "correct": 179,
+    "wrong_class": 19,
+    "wrong_target_or_localization": 0,
+    "no_detection": 18,
+    "empty_frames": 12,
+    "correct_empty": 12,
+    "empty_false_positives": 0,
+    "held_recognition_recall": 0.8287037037037037,
+    "reported_label_precision": 0.9040404040404041,
+    "sku_only_correct": 179,
+    "outcomes": {
+      "correct": 179,
+      "no_detection": 18,
+      "wrong_class": 19,
+      "correct_empty": 12
+    }
+  },
+  "field_dev_v5": {
+    "frames": 228,
+    "source_groups": 55,
+    "positive_targets": 216,
+    "correct": 202,
+    "wrong_class": 9,
+    "wrong_target_or_localization": 0,
+    "no_detection": 5,
+    "empty_frames": 12,
+    "correct_empty": 12,
+    "empty_false_positives": 0,
+    "held_recognition_recall": 0.9351851851851852,
+    "reported_label_precision": 0.957345971563981,
+    "sku_only_correct": 202,
+    "outcomes": {
+      "correct": 202,
+      "no_detection": 5,
+      "wrong_class": 9,
+      "correct_empty": 12
+    }
+  },
+  "nine_frame_grouped_dev": {
+    "v4": {
+      "episodes": 71,
+      "hands": 116,
+      "hand_task_matches": 99,
+      "hand_missing": 3,
+      "grade_agreement": {
+        "human_success_model_success": 55,
+        "human_success_model_failure": 11,
+        "human_failure_model_failure": 5
+      }
+    },
+    "v5": {
+      "episodes": 71,
+      "hands": 116,
+      "hand_task_matches": 108,
+      "hand_missing": 2,
+      "grade_agreement": {
+        "human_success_model_success": 63,
+        "human_failure_model_failure": 5,
+        "human_success_model_failure": 3
+      }
+    }
+  },
+  "extra_old_regression_empty_false_positives": {
+    "v4": 26,
+    "v5": 27
+  },
+  "package_smoke": "passed: original71mapping, confirmation, open/reset, missing/stale/future state suppression",
+  "report_check": "standalone data images; no external resources; JS syntax/anchors/metrics checked; 16 evidence pairs visually inspected; browser rendering not performed"
+}

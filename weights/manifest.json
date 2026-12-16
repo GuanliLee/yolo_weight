@@ -1,0 +1,904 @@
+[
+  {
+    "path": "weights/auxiliary/efficientnet_b0_cctv104_20261201_all_sources_candidate.pth",
+    "family": "auxiliary",
+    "size_bytes": 16866479,
+    "sha256": "fcc092768c7354f53f58eaea80e694b848c91bdb990f0f2917d528c54d282887",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "shelf_cctv_20261201/efficientnet_b0_cctv104_20261201_all_sources_candidate.pth"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/auxiliary/efficientnet_b0_shelf_lowres_104sku_20261201_candidate.pth",
+    "family": "auxiliary",
+    "size_bytes": 16866543,
+    "sha256": "7aabc52bec33cf1adcceddd46f8007731369cd834b44d1d1bc65655bfe3a70c3",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "shelf_repair_20261201/efficientnet_b0_shelf_lowres_104sku_20261201_candidate.pth"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/auxiliary/efficientnet_b0_wrist_104sku_scene1126_20261127_best.pth",
+    "family": "auxiliary",
+    "size_bytes": 16851621,
+    "sha256": "cd710c42e74604545cd0c385d9876dce88b4abf35a1c03543c6b8964cef8a0c5",
+    "sources": [
+      {
+        "origin": "100",
+        "name": "wrist_scene1126_20261127/efficientnet_b0_wrist_104sku_scene1126_20261127_best.pth"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/auxiliary/head104_box_quality_20261122_best.pth",
+    "family": "auxiliary",
+    "size_bytes": 17628699,
+    "sha256": "0410e554f02b22d319491e56320c74d053a8faac095f7ce4cc0bacba575d9599",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_focus4_candidate/head104_box_quality_20261122_best.pth"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_precision_candidate/head104_box_quality_20261122_best.pth"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_recall91_candidate/head104_box_quality_20261122_best.pth"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_recent_focus_candidate/base/head104_box_quality_20261122_best.pth"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_focus4_candidate/teacher/base/head104_box_quality_20261122_best.pth"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/head_104sku_20261122_focus4_candidate/head104_box_quality_20261122_best.pth",
+      "packages/head_104sku_20261122_precision_candidate/head104_box_quality_20261122_best.pth",
+      "packages/head_104sku_20261122_recall91_candidate/head104_box_quality_20261122_best.pth",
+      "packages/head_104sku_20261122_recent_focus_candidate/base/head104_box_quality_20261122_best.pth",
+      "packages/head_104sku_20261122_focus4_candidate/teacher/base/head104_box_quality_20261122_best.pth"
+    ]
+  },
+  {
+    "path": "weights/auxiliary/head104_focus4_20261122_confirmation.pth",
+    "family": "auxiliary",
+    "size_bytes": 16851429,
+    "sha256": "2a4d03ba5f977e99f192a11ee9be3f0b508762dcb908808154128eac135e93ba",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_focus4_candidate/head104_focus4_20261122_confirmation.pth"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/head_104sku_20261122_focus4_candidate/head104_focus4_20261122_confirmation.pth"
+    ]
+  },
+  {
+    "path": "weights/auxiliary/head104_sku_20261122_precision_student_best.pth",
+    "family": "auxiliary",
+    "size_bytes": 16851429,
+    "sha256": "deefbe931abd636943ddec68c31d3462a5dd0c45df9054b5fe6da88f7861abc7",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_precision_candidate/head104_sku_20261122_precision_student_best.pth"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_recent_focus_candidate/base/head104_sku_20261122_precision_student_best.pth"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_focus4_candidate/teacher/base/head104_sku_20261122_precision_student_best.pth"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/head_104sku_20261122_precision_candidate/head104_sku_20261122_precision_student_best.pth",
+      "packages/head_104sku_20261122_recent_focus_candidate/base/head104_sku_20261122_precision_student_best.pth",
+      "packages/head_104sku_20261122_focus4_candidate/teacher/base/head104_sku_20261122_precision_student_best.pth"
+    ]
+  },
+  {
+    "path": "weights/auxiliary/head104_sku_20261122_precision_teacher_best.pth",
+    "family": "auxiliary",
+    "size_bytes": 16851429,
+    "sha256": "51e2447eb20ad12fa55e03d275cdfb686a7d46a015c1cf4f347cfce4d9cd1220",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_precision_candidate/head104_sku_20261122_precision_teacher_best.pth"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_two_stage_candidate/head104_sku_classifier_20261122_best.pth"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_recent_focus_candidate/base/head104_sku_20261122_precision_teacher_best.pth"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_focus4_candidate/teacher/base/head104_sku_20261122_precision_teacher_best.pth"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/head_104sku_20261122_precision_candidate/head104_sku_20261122_precision_teacher_best.pth",
+      "packages/head_104sku_20261122_two_stage_candidate/head104_sku_classifier_20261122_best.pth",
+      "packages/head_104sku_20261122_recent_focus_candidate/base/head104_sku_20261122_precision_teacher_best.pth",
+      "packages/head_104sku_20261122_focus4_candidate/teacher/base/head104_sku_20261122_precision_teacher_best.pth"
+    ]
+  },
+  {
+    "path": "weights/auxiliary/head104_sku_20261122_recall91_candidate.pth",
+    "family": "auxiliary",
+    "size_bytes": 16851429,
+    "sha256": "8e9bfdad41f98c9bd0bb3a53ffe52a639a5d7b469abcaedd28efdaefea2326c0",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_focus4_candidate/head104_sku_20261122_recall91_candidate.pth"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_recall91_candidate/head104_sku_20261122_recall91_candidate.pth"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/head_104sku_20261122_focus4_candidate/head104_sku_20261122_recall91_candidate.pth",
+      "packages/head_104sku_20261122_recall91_candidate/head104_sku_20261122_recall91_candidate.pth"
+    ]
+  },
+  {
+    "path": "weights/auxiliary/head104_sku_20261122_recent_focus_candidate.pth",
+    "family": "auxiliary",
+    "size_bytes": 16851429,
+    "sha256": "27ffabd3f9bfabf4ac29645353b39d18592e0d811320a1311668fc69554ee50f",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_recent_focus_candidate/head104_sku_20261122_recent_focus_candidate.pth"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_focus4_candidate/teacher/head104_sku_20261122_recent_focus_candidate.pth"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/head_104sku_20261122_recent_focus_candidate/head104_sku_20261122_recent_focus_candidate.pth",
+      "packages/head_104sku_20261122_focus4_candidate/teacher/head104_sku_20261122_recent_focus_candidate.pth"
+    ]
+  },
+  {
+    "path": "weights/auxiliary/sku104_real_appearance_20261124.pth",
+    "family": "auxiliary",
+    "size_bytes": 16866351,
+    "sha256": "674ea607ada6ecaf9bd735a47fd5a4e74a987394c3196a44c9d1663043142fb2",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "main_shelf_refined_20261124/sku104_real_appearance_20261124.pth"
+      },
+      {
+        "origin": "workspace",
+        "name": "shelf_locator_20261125/models/sku104_real_appearance_20261124.pth"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/main_shelf_refined_20261124/sku104_real_appearance_20261124.pth"
+    ]
+  },
+  {
+    "path": "weights/desk/yolo26l_desk_8sku_20261103_aug_v2_seg.pt",
+    "family": "desk",
+    "size_bytes": 63566829,
+    "sha256": "eccd611ba2948c9ec04fa1f20769ba584dd480363211ec286046b39d1cbaf868",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26l_desk_drinks8_aug_v2_best.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/desk/yolo26l_desk_8sku_20261103_incremental_seg.pt",
+    "family": "desk",
+    "size_bytes": 63549009,
+    "sha256": "a8daee492be374173a868c0baafa97cd54cb4e07a3cab4e46326e75b13d2f693",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26l_desk_drinks8_incremental_20261103_best.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/head/yolo26m_head_104sku_20261120_full_v1_best.pt",
+    "family": "head",
+    "size_bytes": 44434443,
+    "sha256": "64d7dd445f767f0ddc31a271fcaea3e60ef6d4882ea834f5b703351037a32f36",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_head_104sku_20261120_full_v1_best.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/head/yolo26m_head_104sku_20261122_focus4.pt",
+    "family": "head",
+    "size_bytes": 44436777,
+    "sha256": "f21622b4234b3f49309d775a3c0e5ac096dcb40f7964a7cdf596dfa38d5d95cb",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_head_104sku_20261122_focus4_row_best.pt"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_focus4_candidate/yolo26m_head_104sku_20261122_focus4_row_best.pt"
+      },
+      {
+        "origin": "workspace",
+        "name": "table_20261215/base.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/head_104sku_20261122_focus4_candidate/yolo26m_head_104sku_20261122_focus4_row_best.pt"
+    ]
+  },
+  {
+    "path": "weights/head/yolo26m_head_104sku_20261122_focus_candidate.pt",
+    "family": "head",
+    "size_bytes": 44436777,
+    "sha256": "79fa386f85a20635d90c97e957b63cab05e4f02cdb42937d962678dad3d62980",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_head_104sku_20261122_focus_candidate.pt"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_two_stage_candidate/yolo26m_head_104sku_20261122_focus_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/head_104sku_20261122_two_stage_candidate/yolo26m_head_104sku_20261122_focus_candidate.pt"
+    ]
+  },
+  {
+    "path": "weights/head/yolo26m_head_104sku_20261122_precision_teacher_best.pt",
+    "family": "head",
+    "size_bytes": 44442223,
+    "sha256": "371f0a341f15b7d7e3bdbba52c5ac55047f5a2e1f67cc9c4bb2e26182d5bc1e0",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_precision_candidate/yolo26m_head_104sku_20261122_precision_teacher_best.pt"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_recent_focus_candidate/base/yolo26m_head_104sku_20261122_precision_teacher_best.pt"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_focus4_candidate/teacher/base/yolo26m_head_104sku_20261122_precision_teacher_best.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/head_104sku_20261122_precision_candidate/yolo26m_head_104sku_20261122_precision_teacher_best.pt",
+      "packages/head_104sku_20261122_recent_focus_candidate/base/yolo26m_head_104sku_20261122_precision_teacher_best.pt",
+      "packages/head_104sku_20261122_focus4_candidate/teacher/base/yolo26m_head_104sku_20261122_precision_teacher_best.pt"
+    ]
+  },
+  {
+    "path": "weights/head/yolo26m_head_104sku_20261122_recall91_candidate.pt",
+    "family": "head",
+    "size_bytes": 44442223,
+    "sha256": "1b2491f1c1810723ded49ed056765eaf09139b6edbb774440ac3555ead792d98",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_head_104sku_20261122_recall91_candidate.pt"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_recall91_candidate/yolo26m_head_104sku_20261122_recall91_candidate.pt"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_recent_focus_candidate/yolo26m_head_104sku_20261122_recent_focus_candidate.pt"
+      },
+      {
+        "origin": "101",
+        "name": "head_104sku_20261122_focus4_candidate/teacher/yolo26m_head_104sku_20261122_recent_focus_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/head_104sku_20261122_recall91_candidate/yolo26m_head_104sku_20261122_recall91_candidate.pt",
+      "packages/head_104sku_20261122_recent_focus_candidate/yolo26m_head_104sku_20261122_recent_focus_candidate.pt",
+      "packages/head_104sku_20261122_focus4_candidate/teacher/yolo26m_head_104sku_20261122_recent_focus_candidate.pt"
+    ]
+  },
+  {
+    "path": "weights/head/yolo_head_71sku_v42.pt",
+    "family": "head",
+    "size_bytes": 61847354,
+    "sha256": "720cbd8a2b56674b65cb75b3cbc64175be26b55f7690d2620042e9e51ad3a866",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "best71_v42.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/isaac/yolo26m_isaac_104sku_20261124_real_sim.pt",
+    "family": "isaac",
+    "size_bytes": 44432695,
+    "sha256": "f379ec4e256798a53258bec47f5dd0a97065a989d442b052ebda03cc576921dd",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_isaac_real_104sku_20261124_best.pt"
+      },
+      {
+        "origin": "101",
+        "name": "isaac_real_104sku_20261124_candidate/yolo26m_isaac_real_104sku_20261124_best.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/isaac_real_104sku_20261124_candidate/yolo26m_isaac_real_104sku_20261124_best.pt"
+    ]
+  },
+  {
+    "path": "weights/isaac/yolo26m_isaac_104sku_20261124_sim_only.pt",
+    "family": "isaac",
+    "size_bytes": 44435935,
+    "sha256": "78c1c1ea7b0cfe655e51f6a9d0893783e3a41eba2e4608d9e919506ee7a38717",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_isaac_104sku_20261124_finetune_best.pt"
+      },
+      {
+        "origin": "101",
+        "name": "isaac_yolo_104sku_20261124_candidate/yolo26m_isaac_104sku_20261124_finetune_best.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/isaac_yolo_104sku_20261124_candidate/yolo26m_isaac_104sku_20261124_finetune_best.pt"
+    ]
+  },
+  {
+    "path": "weights/shelf/yolo26m_cctv_104sku_20261201_all_sources_candidate.pt",
+    "family": "shelf",
+    "size_bytes": 88626513,
+    "sha256": "8d481a13744815fb8fe9a427999825eec40f82a3096c2f5e659b65dd9586359a",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "shelf_cctv_20261201/yolo26m_cctv_104sku_20261201_all_sources_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/shelf/yolo26m_head_104sku_20261202_scratch_refined_candidate.pt",
+    "family": "shelf",
+    "size_bytes": 83013101,
+    "sha256": "417f7563379b79211e55cb8d014a905c1a2092eb8d246cb4ae980130a82686f9",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "shelf_cctv_20261202_scratch/random104/refine_1920/models/yolo26m_head_104sku_20261202_scratch_refined_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/shelf/yolo26m_head_104sku_20261202_user_confirmed_candidate.pt",
+    "family": "shelf",
+    "size_bytes": 89010217,
+    "sha256": "6e4eca505f18c4bb879530ae098b28099412556d97c5ce0b0a50af2ca3fa7ac0",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "shelf_cctv_20261202_user_reviewed/models/yolo26m_head_104sku_20261202_user_confirmed_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/shelf/yolo26m_head_104sku_20261204_feishu_both_shelves_candidate.pt",
+    "family": "shelf",
+    "size_bytes": 83040061,
+    "sha256": "6b8751907c25cc3b20781adaee3f48ee92c3cae4fc0f357d341fcf843ea1c36d",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "shelf_cctv_20261204_both/models/yolo26m_head_104sku_20261204_feishu_both_shelves_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/shelf/yolo26m_real_proposals_01.pt",
+    "family": "shelf",
+    "size_bytes": 44506271,
+    "sha256": "3ddf7b44598d9c4a2f82331e6dae003056ae854968c620b914ffef847aa53306",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "main_shelf_refined_20261124/yolo26m_real_proposals_01.pt"
+      },
+      {
+        "origin": "workspace",
+        "name": "shelf_locator_20261125/models/yolo26m_real_proposals_01.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/main_shelf_refined_20261124/yolo26m_real_proposals_01.pt"
+    ]
+  },
+  {
+    "path": "weights/shelf/yolo26m_shelf_cctv_104sku_20261204_refined.pt",
+    "family": "shelf",
+    "size_bytes": 83008795,
+    "sha256": "cb204ed747a57376035283f0be9de80e0d63aa3e3ca514acae9031d8b35ef0d8",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "shelf_cctv_20261204_refined/models/yolo26m_head_104sku_20261204_shelf_refined_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/shelf/yolo26m_shelf_head_104sku_20261201_real_reviewed.pt",
+    "family": "shelf",
+    "size_bytes": 88622461,
+    "sha256": "3d39b2721ddfe1bd9684809f1020ca769286f855e7a2513fb2413801418aa9d5",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "shelf_cctv_20261201/yolo26m_head_104sku_20261201_reviewed_candidate.pt"
+      },
+      {
+        "origin": "workspace",
+        "name": "shelf_head_reviewed_20261201/yolo26m_head_104sku_20261201_reviewed_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/soap/yolo26m_head_3sku_20261105_soap.pt",
+    "family": "soap",
+    "size_bytes": 44094361,
+    "sha256": "5f80a84744408ef715748ed8711bebcd94975ed54b8716d11cbf3315d41ae44c",
+    "sources": [
+      {
+        "origin": "102",
+        "name": "head_soap3_20261105/models/yolo26m_head_soap3_20261105_best.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/head_soap3_20261105/models/yolo26m_head_soap3_20261105_best.pt"
+    ]
+  },
+  {
+    "path": "weights/table/table_detector_retention.pt",
+    "family": "table",
+    "size_bytes": 44425899,
+    "sha256": "c9fa4e13efa3d3b30a950e193dbe7cc5865fe26b2d37958f108e2149e3429311",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "table_20261215_detector/table_detector_retention.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/table/yolo26m_head_104sku_20261215_table_focus_candidate.pt",
+    "family": "table",
+    "size_bytes": 44370137,
+    "sha256": "7e1d795069789345c7945394994e6963008113564ef4a85a7c08cd8f98ab44c8",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "table_20261215/yolo26m_head_104sku_20261215_table_focus_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/table/yolo26m_table_head_104sku_20261215_balanced.pt",
+    "family": "table",
+    "size_bytes": 44370841,
+    "sha256": "421097f3f1f8054dd52b2e907840c68b0e1bda1be005d9697ec85e4a319e915b",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "table_20261215_all104/yolo26m_head_104sku_table_balanced_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/table/yolo26m_table_head_104sku_20261215_detector.pt",
+    "family": "table",
+    "size_bytes": 44370713,
+    "sha256": "602a33f55d4f9cca028665197f5c3170a8f51b8466e4ca958ad733089873c690",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_head_104sku_20261215_table_detector_candidate.pt"
+      },
+      {
+        "origin": "workspace",
+        "name": "table_20261215_detector/table_detector_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/table/yolo26m_table_head_104sku_20261215_expanded.pt",
+    "family": "table",
+    "size_bytes": 104245311,
+    "sha256": "af89c06108622e135d7bef24147486138dff7e04d976cf1c04c39b8c4d42e01e",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_head_104sku_20261215_table_expanded_candidate.pt"
+      },
+      {
+        "origin": "workspace",
+        "name": "table_20261215_all104/yolo26m_head_104sku_table_expanded_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/table/yolo26m_table_head_104sku_20261215_guarded.pt",
+    "family": "table",
+    "size_bytes": 44446009,
+    "sha256": "d4e3854ae6857ca8cf1d055120627a8ec3b081619aac0babef67de8092ba7e7a",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "table_head_104sku_20261215_r2/yolo26m_head_104sku_20261215_table_guarded_candidate.pt"
+      },
+      {
+        "origin": "workspace",
+        "name": "table_20261215/yolo26m_head_104sku_20261215_table_guarded_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/table_head_104sku_20261215_r2/yolo26m_head_104sku_20261215_table_guarded_candidate.pt"
+    ]
+  },
+  {
+    "path": "weights/table/yolo26m_table_head_104sku_20261216_focus.pt",
+    "family": "table",
+    "size_bytes": 44370713,
+    "sha256": "4510941e859073adc935cac7991624eef54def62444aadb4528b08cb07825ae2",
+    "sources": [
+      {
+        "origin": "workspace",
+        "name": "table_20261216_focus/yolo26m_head_104sku_table_focus16_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/table/yolo26m_table_head_104sku_20261216_label_reviewed.pt",
+    "family": "table",
+    "size_bytes": 104245311,
+    "sha256": "daa8a92dd129f34d96f55253b2d9584e5cc49b4a7bf42bce274c4da08ae4f618",
+    "sources": [
+      {
+        "origin": "100",
+        "name": "table_20261216_focus/yolo26m_head_104sku_table_focus16_reviewed_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/table/yolo26m_table_head_104sku_20261216_place_best.pt",
+    "family": "table",
+    "size_bytes": 44420069,
+    "sha256": "2802913f6fbd44085a0c4e35a2b32d31cd6265cfaa951454f37819f89ba99aae",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_head_104sku_20261216_table_place_pair_guarded_best.pt"
+      },
+      {
+        "origin": "workspace",
+        "name": "table_20261216_place/yolo26m_head_104sku_table_place_pair_guarded_best.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/table/yolo26m_table_sku_crop_review_20261215.pt",
+    "family": "table",
+    "size_bytes": 20929302,
+    "sha256": "cc76df089be198e5005336b8adfe25e1b476d6bf72b36264814bf156266bc1ca",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "table_head_104sku_20261215_r2/yolo26m_table_sku_crop_review_20261215.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/table_head_104sku_20261215_r2/yolo26m_table_sku_crop_review_20261215.pt"
+    ]
+  },
+  {
+    "path": "weights/wrist/wrist71_candidate_h_20261020_best.pt",
+    "family": "wrist",
+    "size_bytes": 44197529,
+    "sha256": "d99997c12ab7779ff9f1dd86988491fb318ab5794967b4a56f83645200993f12",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "wrist71_candidate_h_20261020_best.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/wrist/wrist71_reviewed12_epoch6_candidate.pt",
+    "family": "wrist",
+    "size_bytes": 44261199,
+    "sha256": "64890510bd22a2c43b7cbb7de31cff66632c30654d7d749d3985cdb5ea69b419",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "wrist71_reviewed_round2_20261025_candidates/wrist71_reviewed12_epoch6_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/wrist71_reviewed_round2_20261025_candidates/wrist71_reviewed12_epoch6_candidate.pt"
+    ]
+  },
+  {
+    "path": "weights/wrist/wrist71_reviewed4_epoch3_candidate.pt",
+    "family": "wrist",
+    "size_bytes": 44260037,
+    "sha256": "f058a615d465d6f7152ed45fe7c2977fa275d5c0ce8cfc2f7b123311ed746c97",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "wrist71_reviewed_round2_20261025_candidates/wrist71_reviewed4_epoch3_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/wrist71_reviewed_round2_20261025_candidates/wrist71_reviewed4_epoch3_candidate.pt"
+    ]
+  },
+  {
+    "path": "weights/wrist/wrist_general_42sku_20261028_best.pt",
+    "family": "wrist",
+    "size_bytes": 44280625,
+    "sha256": "156fb2073d1a23df946d07900015e1ed78f325adec7918b96f6dbaae792e52ad",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "wrist_general_42sku_20261028_best.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/wrist/wrist_held_object_42sku_20261029_best.pt",
+    "family": "wrist",
+    "size_bytes": 44277089,
+    "sha256": "eaddce79e6c47a594dc727c5a5cac50af4c8ac2919d4ab17211a8461df64da15",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "wrist_held_object_42sku_20261029_best.pt"
+      },
+      {
+        "origin": "101",
+        "name": "yolo_wrist_held42_classes71_20261029_v1.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/wrist/wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt",
+    "family": "wrist",
+    "size_bytes": 139785395,
+    "sha256": "fa1a798ef490bd2aab3fea488e3b589a331de1084c0d1c986140d740eb739d22",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt"
+      },
+      {
+        "origin": "101",
+        "name": "wrist_held_object_42sku_fieldfix_20261030_v5/wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/wrist_held_object_42sku_fieldfix_20261030_v5/wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt"
+    ]
+  },
+  {
+    "path": "weights/wrist/wrist_held_object_42sku_focus_20261029_v2_candidate.pt",
+    "family": "wrist",
+    "size_bytes": 44218841,
+    "sha256": "9e4fa3073dbcc7627d4f8a72135e3254e06b40aad8adee9baa49379bb179d37a",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "wrist_held_object_42sku_focus_20261029_v2_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/wrist/wrist_held_object_42sku_focus_20261029_v3_candidate.pt",
+    "family": "wrist",
+    "size_bytes": 139748873,
+    "sha256": "383a9d940948945ae9b84bde70f464d30048ffa4aae19efcd8a4c660eca46ef0",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "wrist_held_object_42sku_focus_20261029_v3_candidate.pt"
+      },
+      {
+        "origin": "101",
+        "name": "wrist_held_object_42sku_focus_20261029_v3/wrist_held_object_42sku_focus_20261029_v3_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/wrist_held_object_42sku_focus_20261029_v3/wrist_held_object_42sku_focus_20261029_v3_candidate.pt"
+    ]
+  },
+  {
+    "path": "weights/wrist/wrist_held_object_42sku_focus_20261030_v4_candidate.pt",
+    "family": "wrist",
+    "size_bytes": 44270181,
+    "sha256": "35ef47fefb27c3e4dd9eb63ac5c94973b336ab67407c1aa8fe3cfc685c97f6b7",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "wrist_held_object_42sku_focus_20261030_v4_candidate.pt"
+      },
+      {
+        "origin": "101",
+        "name": "wrist_held_object_42sku_focus_20261030_v4/wrist_held_object_42sku_focus_20261030_v4_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": [
+      "packages/wrist_held_object_42sku_focus_20261030_v4/wrist_held_object_42sku_focus_20261030_v4_candidate.pt"
+    ]
+  },
+  {
+    "path": "weights/wrist/yolo26m_wrist_104sku_20261120_itoen_ginger_r.pt",
+    "family": "wrist",
+    "size_bytes": 112728539,
+    "sha256": "9ded7858bfd401a7f599f000f97af8a801ac989a3ba750e17b3b61867bad1e7b",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_wrist_104sku_20261120_itoen_ginger_r_best.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/wrist/yolo26m_wrist_104sku_scene1126_20261127_candidate.pt",
+    "family": "wrist",
+    "size_bytes": 112756491,
+    "sha256": "2b9a7c76e82bcdfed1ba3ee38374bee1b15bcdad614a4fa374e76c37b06f1a79",
+    "sources": [
+      {
+        "origin": "100",
+        "name": "wrist_scene1126_20261127/yolo26m_wrist_104sku_scene1126_20261127_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/wrist/yolo26m_wrist_held_101sku_104ids_20261110_v3b_baseline.pt",
+    "family": "wrist",
+    "size_bytes": 56564059,
+    "sha256": "e8dac31f4305880d8008f53ecbfccb9296b1925022ed76a2d42d48c21cd4dc8e",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_wrist_held_101sku_104ids_20261110_v3b_baseline.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/wrist/yolo26m_wrist_held_101sku_104ids_20261110_v5_candidate.pt",
+    "family": "wrist",
+    "size_bytes": 112763675,
+    "sha256": "1c1fa9e76cd03a55576e21fa275a4f5e80998868f5a5e70c6fc92fa106f6b1c0",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_wrist_held_101sku_104ids_20261110_v5_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/wrist/yolo26m_wrist_held_104sku_20261110_v6_candidate.pt",
+    "family": "wrist",
+    "size_bytes": 112761899,
+    "sha256": "4c6732e27cd9fec5563dd2d98d2033ff1e2c4060479e1b09d447bf515094b9ce",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_wrist_held_104sku_20261110_v6_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/wrist/yolo26m_wrist_held_104sku_20261112_b_epoch03_candidate.pt",
+    "family": "wrist",
+    "size_bytes": 112787995,
+    "sha256": "f935c8e50626dc455d28ac4d0a63c7a4f012d17dda7324594da9422f058f3701",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_wrist_held_104sku_20261112_b_epoch03_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/wrist/yolo26m_wrist_held_104sku_20261113_e3_candidate.pt",
+    "family": "wrist",
+    "size_bytes": 112800667,
+    "sha256": "1e04714b7632f2415004ac48a33d6eecf629f2af985bc4c1a68dc839fa56a9ad",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_wrist_held_104sku_20261113_e3_candidate.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  },
+  {
+    "path": "weights/wrist/yolo26m_wrist_held_104sku_20261119_l_recommended.pt",
+    "family": "wrist",
+    "size_bytes": 56504763,
+    "sha256": "75f523a8f444dc5788c234bc79f3bbdfec3319a142d6e8c8e73492e7c679f23d",
+    "sources": [
+      {
+        "origin": "101",
+        "name": "yolo26m_wrist_held_104sku_20261119_l_recommended.pt"
+      }
+    ],
+    "compatible_package_paths": []
+  }
+]

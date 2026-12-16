@@ -1,0 +1,25 @@
+{
+  "components": [
+    {
+      "class_id": 88,
+      "source": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/new3_warmup_e4_epoch02.pt",
+      "source_sha256": "1ef4348a51fd6b6de4f6e9c4ced7a913de5d90a7121fde5570863bf6f1b491bb"
+    },
+    {
+      "class_id": 97,
+      "source": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/new3_warmup_e4_epoch03.pt",
+      "source_sha256": "e3872db0a2f41d6a4f7ad4a0202e239c1d9001647be412fd84dd5bd83d3d725f"
+    },
+    {
+      "class_id": 98,
+      "source": "/home/liguanli/wrist104_20261109/v6_active104_20261110/models/new3_warmup_e4_epoch02.pt",
+      "source_sha256": "1ef4348a51fd6b6de4f6e9c4ced7a913de5d90a7121fde5570863bf6f1b491bb"
+    }
+  ],
+  "old101_parameters_bitwise_preserved": true,
+  "common_backbone_box_and_buffers_bitwise_preserved": true,
+  "single_native_checkpoint": true,
+  "requires_development_evaluation": true,
+  "test_used": false,
+  "sha256": "4c6732e27cd9fec5563dd2d98d2033ff1e2c4060479e1b09d447bf515094b9ce"
+}

@@ -1,0 +1,54 @@
+{
+  "yolo26m_isaac_real_104sku_20261124_best.pt": {
+    "bytes": 44432695,
+    "sha256": "f379ec4e256798a53258bec47f5dd0a97065a989d442b052ebda03cc576921dd"
+  },
+  "FROZEN_SELECTION.json": {
+    "bytes": 35999,
+    "sha256": "71ba14226e39390b526ab58e293e9fb7eb54df4955e4a564a9704877d03e7367"
+  },
+  "BUILD_COMPLETE.json": {
+    "bytes": 401,
+    "sha256": "d140c347f7525508a6a279191fe2189ee291e6bb95ee2b10ec3c4f4d781927ce"
+  },
+  "DELIVERY_NOTE.txt": {
+    "bytes": 1164,
+    "sha256": "8373d2e8d13e8a8ebaeb6eb544a6a8f8fc6e3f427443fb526a270bacc28751e6"
+  },
+  "MODEL_PROVENANCE.json": {
+    "bytes": 1317,
+    "sha256": "a8fb29c56d066949242c0870d5b93c2b96300388b92134060e74c6e04f0764f5"
+  },
+  "sim_v1_test_metrics.json": {
+    "bytes": 13468,
+    "sha256": "507f097661a0a531d2527cfa7f35b13c34d14d46c332080451913525d1e852e6"
+  },
+  "README.txt": {
+    "bytes": 2019,
+    "sha256": "62cd3030075b370e43b49580d4dfd778054c589d867227be36e994a035d68c68"
+  },
+  "inference_config.json": {
+    "bytes": 332,
+    "sha256": "a34bb4ac7b9d6e78e99bd6e960b054c0040b502f0cd26c41ccbb33fbd4774b4f"
+  },
+  "native_final_metrics.json": {
+    "bytes": 32803,
+    "sha256": "89bd4c7b8d00e0efafe082d80fd41290b048ac13c0a6b7047f91801bae106d9b"
+  },
+  "native_final_test_metrics.json": {
+    "bytes": 13081,
+    "sha256": "b52d825692fe1f13a7132155303ce6fccbd12a5f6ade6068db60769ecb95a502"
+  },
+  "sim_v1_metrics.json": {
+    "bytes": 32783,
+    "sha256": "d5d675c368a9944a0d689ff3d770a0648fe082e32259d3efc4e7c4f7c6b995be"
+  },
+  "classes104.json": {
+    "bytes": 2760,
+    "sha256": "ad7767a68060ca1a9655642a21ff8c1c631b8443bc8382a67d9766cba87f92c9"
+  },
+  "new_real_protected_image_check.json": {
+    "bytes": 78,
+    "sha256": "13e4e7284734e40e58024de4cee5da6244a15b51b49217fd7cfd550ebaa6469d"
+  }
+}

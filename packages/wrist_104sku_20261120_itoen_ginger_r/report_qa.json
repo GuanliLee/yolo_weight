@@ -1,0 +1,13 @@
+{
+  "title": "R轮清楚夹持图补采与微调",
+  "caseCount": 8,
+  "allImagesLoaded": true,
+  "mobileNoPageOverflow": true,
+  "interaction": {
+    "P4": "",
+    "R_quarter": "Itoen Oolong 25.8%",
+    "changed": true
+  },
+  "errors": [],
+  "method": "Playwright / installed Chrome; Browser plugin unavailable"
+}

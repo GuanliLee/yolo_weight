@@ -1,0 +1,7 @@
+{
+  "criterion": "ultralytics.utils.loss.E2ELoss",
+  "trainable_parameters": 21882370,
+  "all_geometry_and_backbone_trainable": true,
+  "task": "held object only; background products are negatives; no expected SKU input",
+  "holdout_used_for_training": false
+}

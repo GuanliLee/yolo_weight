@@ -1,0 +1,50 @@
+[
+  {
+    "id": 0,
+    "sku": "sku_883386a3aa6b",
+    "name": "每日C橙汁",
+    "perception_target": "Daily C Orange Juice"
+  },
+  {
+    "id": 1,
+    "sku": "sku_a60b01e57084",
+    "name": "每日C杨梅",
+    "perception_target": "Daily C Bayberry Juice"
+  },
+  {
+    "id": 2,
+    "sku": "sku_edb23ae69a19",
+    "name": "每日C荔枝",
+    "perception_target": "Daily C Lychee Juice"
+  },
+  {
+    "id": 3,
+    "sku": "sku_a5564500c21b",
+    "name": "每日C葡萄",
+    "perception_target": "Daily C Grape Juice"
+  },
+  {
+    "id": 4,
+    "sku": "sku_1f06ce9dc323",
+    "name": "东方树叶",
+    "perception_target": "Jasmine Tea"
+  },
+  {
+    "id": 5,
+    "sku": "sku_6ad18c2bb6ad",
+    "name": "雀巢丝滑拿铁",
+    "perception_target": "NesCafe"
+  },
+  {
+    "id": 6,
+    "sku": "sku_055bb7b78108",
+    "name": "依能果汁",
+    "perception_target": "Yineng Juice"
+  },
+  {
+    "id": 7,
+    "sku": "sku_872f7f065391",
+    "name": "怡宝矿泉水",
+    "perception_target": "Cestbon Water"
+  }
+]

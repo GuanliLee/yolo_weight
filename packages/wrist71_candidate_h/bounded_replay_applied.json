@@ -1,0 +1,21 @@
+{
+  "original_unique_train_images": 4713,
+  "weighted_samples_per_epoch": 4720,
+  "extra_replays_per_epoch": 7,
+  "original_files_copied": false,
+  "hard_image_count": 7,
+  "original_hard_fraction": 0.0014852535539995756,
+  "weighted_hard_fraction": 0.0029661016949152543,
+  "exposures_per_image": {
+    "auto_325d2c5ae1e139911bfbca7d": 2,
+    "auto_491c27b5eee9de7d4e827faf": 2,
+    "auto_6fde4ca459eed3996963288a": 2,
+    "auto_a8253b99a148bb3b30cca028": 2,
+    "third24_22d4d0f99ef1423db5bbf07f2873ca45_right_f239": 2,
+    "third24_43cecfb69b614a2cbafa0b8df1d13e60_left_f117": 2,
+    "third24_cc6e44913632468c9fb7e313d0d1f30e_right_f307": 2
+  },
+  "every_unselected_original_image_exactly_once": true,
+  "maximum_exposures": 2,
+  "test_or_val_sampled": false
+}

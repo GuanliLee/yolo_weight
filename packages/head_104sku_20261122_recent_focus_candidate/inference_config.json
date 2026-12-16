@@ -1,0 +1,33 @@
+{
+  "kind": "recent_guarded_fusion",
+  "selected_tag": "neck_new_best_q35_weak0",
+  "runtime_API_required": false,
+  "GT_required": false,
+  "candidate": {
+    "detector_weight": "yolo26m_head_104sku_20261122_recent_focus_candidate.pt",
+    "classifier_weight": "head104_sku_20261122_recent_focus_candidate.pth",
+    "quality_weight": "head104_box_quality_20261122_best.pth",
+    "policy": {
+      "switch_probability": 0.7,
+      "switch_margin": 0.2,
+      "detector_floor": 0.03,
+      "recovery_probability": 0.95,
+      "nms_iou": 0.7,
+      "containment": 0.9,
+      "reject_background": true
+    },
+    "quality_min": 0.35,
+    "support_is_distinct": true,
+    "support_classifier_weight": "head104_sku_20261122_precision_student_best.pth"
+  },
+  "fusion_config": {
+    "relabel": true,
+    "identity_probability": 0.98,
+    "identity_gain": -0.02,
+    "remove_quality": 0.4,
+    "add": false,
+    "weak_correction": true,
+    "coarse_cross_only": true,
+    "refine_geometry": false
+  }
+}

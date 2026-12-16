@@ -1,0 +1,35 @@
+腕部夹爪夹持物 YOLO v5 现场修复候选（2026-10-30）
+用途：识别实际夹住的42类商品，重点修复农夫山泉、桃汁、瓶装可乐、拿铁、华洋、LOT100及其易混淆商品；原71类ID保持不变。
+权重：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt
+配套目录：/srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5/（目录内也有同名权重）
+按整段录像分组、未加入训练的现场开发帧：v4 正确179/216、错类19；v5 正确202/216、错类9。正确要求SKU一致且框IoU≥0.50；这是开发回归结果，不是新的独立现场验收准确率。
+状态：候选版，正式验收未完成；开发保护条件通过情况见使用说明和评估JSON。
+剩余问题：现场开发图仍有9张错类、5张未识别；额外旧回归集合的空帧误报为v4 26/106 → v5 27/106。不能视作所有错误已解决。
+
+单图推理（先激活已有YOLO环境；closed只用于确实闭合的画面）：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5
+python infer.py /path/to/wrist_image.jpg --weights /srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt --gripper-state closed --device cpu --output /tmp/wrist_held_v5_image
+
+视频推理（必须提供真实同步夹爪状态）：
+cd /srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5
+python replay_confirmed.py --video /path/to/wrist_video.mp4 --states /path/to/gripper_states.jsonl --weights /srv/projects/shared/yolo_weight/wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt --device cpu --output /tmp/wrist_held_v5_video.jsonl
+视频/实时确认接口读取顶层 recognized、sku_id、sku_name；diagnostics中的instantaneous只是单帧候选。单图脚本只提供instantaneous诊断，不输出已确认的业务SKU。
+
+本轮数据与训练
+读取221段完整现场录像、347个腕部视角，按第三阶段去掉首尾10%后均匀抽9帧，共3123帧。738张预定锚点进入盲标注，任务目标和旧模型预测均未提供给标注器。模型辅助标注、上下文连续性与视觉检查结合；不宣称独立人工金标准。空夹爪须逐帧视觉检查，身份不确定、严重不可见或同一抓取身份冲突的帧不进训练。
+最终新增数量以dataset_summary.json为准：{"train": 486, "field_dev": 228}；总数量：{"train": 2851, "val": 188, "observed_v3_test": 70, "observed_v4_final": 276, "field_dev": 228}。重复平衡采样不算新照片；每轮9280条，其中空帧1160条。
+150段分到训练来源、71段分到现场开发来源，左右手绑定同一段；旧训练/验证来源身份保留，检查跨目录镜像。旧v4训练图保留，不把旧验证/旧最终集合加入训练。训练为从v4开始的分类分支10轮KD0.2与部分后端融合层8轮KD1.0对照，冻结BN及框分支参数。配置与实际可训练张量见training_audit.json。选定v5_head_kd02_e10_epoch6，权重插值比例1.0；最终仍保持当前rect=False输入补边。
+
+评估与发布边界
+开发保护条件：{"field_correct_improves": true, "field_wrong_drops": true, "field_empty_not_worse": true, "old_correct_not_worse": true, "old_wrong_not_worse": true, "old_empty_not_worse": true, "keyboard_not_worse": true, "legacy_correct_not_worse": true, "legacy_wrong_not_worse": true, "prior_correct_not_worse": true, "prior_wrong_not_worse": true, "prior_empty_not_worse": true}。
+满足全部开发条件的候选数量：9。
+选型依据：按录像组划分的现场开发帧，以及旧开发、legacy和已观察v3回归；旧v4最终集合仅在这次权重选定后复测，仍明确属于已观察回归。
+完整9帧对照：{"v4": {"episodes": 71, "hands": 116, "hand_task_matches": 99, "hand_missing": 3, "grade_agreement": {"human_success_model_success": 55, "human_success_model_failure": 11, "human_failure_model_failure": 5}}, "v5": {"episodes": 71, "hands": 116, "hand_task_matches": 108, "hand_missing": 2, "grade_agreement": {"human_success_model_success": 63, "human_failure_model_failure": 5, "human_success_model_failure": 3}}}。
+9帧重放使用原服务近似规则：每帧/九帧取最高置信输出。其任务目标匹配不等于实际持物真值，更不等于整段任务成功。训练来源和开发来源分别报告；不能把混合全部录像的改善当作未见数据准确率。原报告展示帧已经用于诊断，本轮没有新的、从未观察过的正式42类现场测试。
+正式版仍需独立现场验收和完整流程失败测试；不要按预期商品强制输出，也不要把提高阈值后增加未知当作已解决错类。
+
+推理接入
+交付脚本：imgsz640、conf0.25、NMS IoU0.45、rect=False、end2end=False、42类过滤和固定夹爪区域选择。整段9帧诊断为复现服务采用conf0.2、FP16、全71类最高置信输出，二者口径明确分开。
+状态JSONL示例：{"timestamp":0.0,"gripper_closed":false}。相对视频起点的秒数、严格递增。实时状态必须和帧同一时钟；状态缺失、过期1秒、来自未来或张开时不输出确认SKU；张开清空历史。连续一致3票、0.8秒窗口、70%确认，当前帧漏检不复用旧SKU。状态闭合并不证明抓取成功；时间规则尚需现场延迟验证。
+10.101系统Python未预装YOLO；请先激活已配置的PyTorch/Ultralytics环境，再执行上述命令。训练与评估环境Ultralytics8.4.90、PyTorch2.7.0+cu128；未分配GPU时用cpu。每次运行请用新的输出文件名。
+训练和评估源脚本依赖10.102原数据路径，用于追溯。报告和权重交付不代表已经替换10.45在线服务。

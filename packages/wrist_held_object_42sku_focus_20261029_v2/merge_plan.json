@@ -1,0 +1,12 @@
+{
+  "created_unix": 1793262388.9943902,
+  "alphas": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "baseline": "/opt/shared_assets/ligl/wrist42_held_20261029/models/wrist71_held42_native_v1.pt",
+  "tuned": "/opt/shared_assets/ligl/wrist42_held_focus_20261029_v2/runs/held_focus_v2_e12/weights/epoch4.pt",
+  "selection": "Validation only, original-val/non-focus/empty-FP guards; maximize correct, focus correct, then prefer lower alpha",
+  "regression_note": "Previously observed holdout is a regression check now; no fresh independent final test."
+}

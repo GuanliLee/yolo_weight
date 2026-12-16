@@ -1,0 +1,391 @@
+{
+  "images": 757,
+  "train_images": 715,
+  "val_images": 42,
+  "directly_annotated_images": 219,
+  "tracked_train_images": 538,
+  "train_classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    19,
+    21,
+    22,
+    23,
+    24,
+    30,
+    35,
+    39,
+    40,
+    41,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    52,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    66
+  ],
+  "class_counts": [
+    {
+      "split": "train",
+      "class_id": 1,
+      "images": 15
+    },
+    {
+      "split": "val",
+      "class_id": 1,
+      "images": 3
+    },
+    {
+      "split": "train",
+      "class_id": 2,
+      "images": 9
+    },
+    {
+      "split": "val",
+      "class_id": 2,
+      "images": 2
+    },
+    {
+      "split": "train",
+      "class_id": 3,
+      "images": 28
+    },
+    {
+      "split": "train",
+      "class_id": 4,
+      "images": 2
+    },
+    {
+      "split": "val",
+      "class_id": 4,
+      "images": 1
+    },
+    {
+      "split": "train",
+      "class_id": 5,
+      "images": 16
+    },
+    {
+      "split": "val",
+      "class_id": 5,
+      "images": 1
+    },
+    {
+      "split": "train",
+      "class_id": 7,
+      "images": 10
+    },
+    {
+      "split": "train",
+      "class_id": 10,
+      "images": 29
+    },
+    {
+      "split": "train",
+      "class_id": 11,
+      "images": 15
+    },
+    {
+      "split": "val",
+      "class_id": 12,
+      "images": 1
+    },
+    {
+      "split": "train",
+      "class_id": 12,
+      "images": 3
+    },
+    {
+      "split": "train",
+      "class_id": 14,
+      "images": 6
+    },
+    {
+      "split": "train",
+      "class_id": 15,
+      "images": 18
+    },
+    {
+      "split": "val",
+      "class_id": 15,
+      "images": 1
+    },
+    {
+      "split": "train",
+      "class_id": 16,
+      "images": 41
+    },
+    {
+      "split": "val",
+      "class_id": 16,
+      "images": 2
+    },
+    {
+      "split": "train",
+      "class_id": 17,
+      "images": 7
+    },
+    {
+      "split": "train",
+      "class_id": 19,
+      "images": 8
+    },
+    {
+      "split": "val",
+      "class_id": 21,
+      "images": 2
+    },
+    {
+      "split": "train",
+      "class_id": 21,
+      "images": 7
+    },
+    {
+      "split": "train",
+      "class_id": 22,
+      "images": 2
+    },
+    {
+      "split": "val",
+      "class_id": 22,
+      "images": 3
+    },
+    {
+      "split": "train",
+      "class_id": 23,
+      "images": 17
+    },
+    {
+      "split": "val",
+      "class_id": 24,
+      "images": 1
+    },
+    {
+      "split": "train",
+      "class_id": 24,
+      "images": 18
+    },
+    {
+      "split": "val",
+      "class_id": 30,
+      "images": 3
+    },
+    {
+      "split": "train",
+      "class_id": 30,
+      "images": 13
+    },
+    {
+      "split": "train",
+      "class_id": 35,
+      "images": 32
+    },
+    {
+      "split": "train",
+      "class_id": 39,
+      "images": 4
+    },
+    {
+      "split": "val",
+      "class_id": 40,
+      "images": 1
+    },
+    {
+      "split": "train",
+      "class_id": 40,
+      "images": 26
+    },
+    {
+      "split": "train",
+      "class_id": 41,
+      "images": 51
+    },
+    {
+      "split": "val",
+      "class_id": 41,
+      "images": 1
+    },
+    {
+      "split": "train",
+      "class_id": 43,
+      "images": 24
+    },
+    {
+      "split": "train",
+      "class_id": 44,
+      "images": 3
+    },
+    {
+      "split": "train",
+      "class_id": 45,
+      "images": 14
+    },
+    {
+      "split": "val",
+      "class_id": 45,
+      "images": 1
+    },
+    {
+      "split": "train",
+      "class_id": 46,
+      "images": 45
+    },
+    {
+      "split": "train",
+      "class_id": 47,
+      "images": 48
+    },
+    {
+      "split": "val",
+      "class_id": 49,
+      "images": 2
+    },
+    {
+      "split": "train",
+      "class_id": 48,
+      "images": 12
+    },
+    {
+      "split": "train",
+      "class_id": 49,
+      "images": 16
+    },
+    {
+      "split": "train",
+      "class_id": 52,
+      "images": 25
+    },
+    {
+      "split": "train",
+      "class_id": 55,
+      "images": 27
+    },
+    {
+      "split": "train",
+      "class_id": 56,
+      "images": 10
+    },
+    {
+      "split": "val",
+      "class_id": 56,
+      "images": 3
+    },
+    {
+      "split": "train",
+      "class_id": null,
+      "images": 1
+    },
+    {
+      "split": "train",
+      "class_id": 57,
+      "images": 19
+    },
+    {
+      "split": "val",
+      "class_id": 57,
+      "images": 3
+    },
+    {
+      "split": "train",
+      "class_id": 58,
+      "images": 18
+    },
+    {
+      "split": "val",
+      "class_id": 58,
+      "images": 1
+    },
+    {
+      "split": "val",
+      "class_id": 59,
+      "images": 2
+    },
+    {
+      "split": "train",
+      "class_id": 59,
+      "images": 20
+    },
+    {
+      "split": "train",
+      "class_id": 60,
+      "images": 8
+    },
+    {
+      "split": "val",
+      "class_id": 60,
+      "images": 1
+    },
+    {
+      "split": "val",
+      "class_id": 61,
+      "images": 1
+    },
+    {
+      "split": "train",
+      "class_id": 61,
+      "images": 7
+    },
+    {
+      "split": "train",
+      "class_id": 62,
+      "images": 6
+    },
+    {
+      "split": "val",
+      "class_id": 62,
+      "images": 1
+    },
+    {
+      "split": "train",
+      "class_id": 63,
+      "images": 10
+    },
+    {
+      "split": "val",
+      "class_id": 63,
+      "images": 3
+    },
+    {
+      "split": "val",
+      "class_id": 64,
+      "images": 2
+    },
+    {
+      "split": "train",
+      "class_id": 64,
+      "images": 12
+    },
+    {
+      "split": "train",
+      "class_id": 66,
+      "images": 13
+    }
+  ],
+  "source_group_leaks": 0,
+  "manifest_sha256": "7919c8fe9760ad9ce2c46530b3d16d81b1ee7c1cf232de4fca8669efe54d3835",
+  "task_semantics": "Only gripper-held products are positives. Background shelf products are intentionally not this task target. No holdout or regression image is used for training; validation boxes are independently annotated, never propagated."
+}

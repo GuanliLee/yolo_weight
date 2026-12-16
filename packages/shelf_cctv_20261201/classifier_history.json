@@ -1,0 +1,26 @@
+[
+  {
+    "epoch": 1,
+    "total": 8000,
+    "train_correct": 7978,
+    "new_camera_crops_sampled": 4422,
+    "new_train_correct": 4409,
+    "seconds": 18.26788446586579
+  },
+  {
+    "epoch": 2,
+    "total": 8000,
+    "train_correct": 7992,
+    "new_camera_crops_sampled": 4358,
+    "new_train_correct": 4354,
+    "seconds": 17.300690450705588
+  },
+  {
+    "epoch": 3,
+    "total": 8000,
+    "train_correct": 7990,
+    "new_camera_crops_sampled": 4425,
+    "new_train_correct": 4423,
+    "seconds": 15.002041560597718
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "created_at": "2026-10-29T14:24:12.482211+08:00",
+  "destination_host": "INTERNAL_HOST",
+  "destination_user": "ligl",
+  "weight_path": "/srv/projects/shared/yolo_weight/yolo_wrist_held42_classes71_20261029_v1.pt",
+  "package_path": "/srv/projects/shared/yolo_weight/yolo_wrist_held42_classes71_20261029_v1",
+  "original_source_weight": "INTERNAL_HOST:/opt/shared_assets/ligl/wrist42_held_20261029/models/wrist71_held42_native_v1.pt",
+  "weight_sha256": "eaddce79e6c47a594dc727c5a5cac50af4c8ac2919d4ab17211a8461df64da15",
+  "model_class_count": 71,
+  "active_class_count": 42,
+  "source_files_verified": 18,
+  "python_syntax_passed": true,
+  "selector_tests_passed": true,
+  "selector_test_output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.000s\n\nOK\n",
+  "inference_executed_on_destination": false,
+  "inference_note": "System Python lacks torch, ultralytics and cv2. Use an existing configured environment. No packages were installed.",
+  "existing_weight_hashes": {
+    "best71_v42.pt": "720cbd8a2b56674b65cb75b3cbc64175be26b55f7690d2620042e9e51ad3a866",
+    "wrist71_candidate_h_20261020_best.pt": "d99997c12ab7779ff9f1dd86988491fb318ab5794967b4a56f83645200993f12",
+    "yolo26l_desk_drinks8_aug_v2_best.pt": "eccd611ba2948c9ec04fa1f20769ba584dd480363211ec286046b39d1cbaf868"
+  },
+  "files": [
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/args.yaml",
+      "bytes": 1813,
+      "sha256": "50afb2f51643bba7793e2499dfc0cdc6044cd8639bd09e4000e8205cae8a2ca9"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/box_filter.py",
+      "bytes": 2207,
+      "sha256": "10356a3a93dfc5cb6411424f25ba5a16779ff6a1af50dcda8da96e13927a9971"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/box_filter_config.json",
+      "bytes": 7650,
+      "sha256": "2dc61328517dbc69b03a939e797d626a825425c9a136cd067b9ad6623e0ce0ba"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/classes.json",
+      "bytes": 1792,
+      "sha256": "f7c78a946b3d1257f4a8d9145a32203780496f555348fffaf2494d2d972effa5"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/held_runtime.py",
+      "bytes": 3192,
+      "sha256": "11e968feeafd0c74eb5fd2c9eab0618269f04312124bfcbd1a41d1b890a7402d"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/held_selector.py",
+      "bytes": 2523,
+      "sha256": "91d12eff8361f17bc8fc64f08e9beaba891e4b7f08f35921da6794ad8cdf2ed8"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/infer.py",
+      "bytes": 3302,
+      "sha256": "d2b47cbe903110ecc01a06b75980efd04796b025fbdd19a311172967cd497c69"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/inference_config.json",
+      "bytes": 130,
+      "sha256": "c7e939c2745f729c928ead6d5c93e3171aaf1c96f6014ce9ae284122c711d64d"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/reports/detection_metrics.json",
+      "bytes": 2712,
+      "sha256": "02fc08d0d34d2ca88eb0a010f9a8323721c2a7008a8715a04940cf7c7637dfa3"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/reports/model_selection.json",
+      "bytes": 11212,
+      "sha256": "b338fc615672276bf945ed02a1dd5897c9a66aa4481596d341ab7634369e5459"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/reports/root_readme_before_delivery.txt",
+      "bytes": 1842,
+      "sha256": "baabcfbf72c39b9472fc66d391a156aea63162c750876d9802195d905dc11e9e"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/reports/source_runtime_smoke_test.json",
+      "bytes": 527,
+      "sha256": "03fa82560799929ec6e0875a2c5b39f3d24a477744569db35abfe66f2dc16f4b"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/requirements.txt",
+      "bytes": 20,
+      "sha256": "7e98bdb60c59151d68d47a8f8ad6811ce52630acbd222d7a3cab430a9e443f6e"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/sku42.json",
+      "bytes": 993,
+      "sha256": "3c15b253e8b7ecd3aba261ceee378d0c38544ed932452c848f37cfa84c53d047"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/source_manifest.json",
+      "bytes": 5511,
+      "sha256": "7200da472586c33b25c5be290cdbd9c3dd93f7519dc9b6dad1ce0dbd03f7b098"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/test_held_selector.py",
+      "bytes": 1667,
+      "sha256": "e88f5626bbbf06068057cd8d9b0e924fc7372e1f2535698a6f2f11f866cb0fe1"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/training/data_balanced_original.yaml",
+      "bytes": 1585,
+      "sha256": "bdaabbdc7252ac30e08fb746a9275564192b652a0bd22ae063da48fd24295b57"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/training/dataset_build_summary.json",
+      "bytes": 6004,
+      "sha256": "f561f1bc426016ef69f2aaa5673a53e2c277dbc3f2f3ec4126b5a0b94b8b27de"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/training/native_training_audit.json",
+      "bytes": 260,
+      "sha256": "c58fbc3fbcc0ce1a7ea9ded3946248f96d6107c30aa8cc9d8e0a2161c1910045"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/training/results.csv",
+      "bytes": 2956,
+      "sha256": "9c24e576d09e014dc67bbd8f4931ffe7a92eb9ffd1a370423e09e65e5ac9ca8b"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/training/train_held_native_original.py",
+      "bytes": 2835,
+      "sha256": "47cd3d710a70dbbeb627a28a73dc597e7126fdaae8eedf7300dff58c01aaaad5"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/使用说明.txt",
+      "bytes": 4017,
+      "sha256": "0f5f8ca2144e70237914d02920cce31fe74662d6bae1156339ad98a228f373ed"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1/原始交付说明.txt",
+      "bytes": 3222,
+      "sha256": "50a6d794c4c947777f93c9aa45a142526392f9230a60ae845b3809e62f96bbe8"
+    },
+    {
+      "path": "yolo_wrist_held42_classes71_20261029_v1.pt",
+      "bytes": 44277089,
+      "sha256": "eaddce79e6c47a594dc727c5a5cac50af4c8ac2919d4ab17211a8461df64da15"
+    }
+  ]
+}

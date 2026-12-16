@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "initial": {
+    "classes": 104,
+    "modelButtons": 3,
+    "overflow": false,
+    "kpis": "较新组识别率\n88.82%\n143 / 161 个商品\n整体识别率\n94.70%\n1107 / 1169 个商品\n整体精确率\n94.70%\n多报 46 → 42\nSKU类别\n104\n逐类退步 0 类"
+  },
+  "mobile": {
+    "overflow": false,
+    "width": 390,
+    "body": 390
+  },
+  "page_errors": [],
+  "tested": [
+    "104SKU",
+    "three_versions",
+    "class_search",
+    "sort",
+    "cohort_filter",
+    "error_filter",
+    "pagination",
+    "GT_toggle",
+    "case_search",
+    "desktop_and_mobile"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "probe_candidate_1280_metrics.json": {
+    "bytes": 9680,
+    "sha256": "b2404f0d29e3cce72a21b6870a1420acb64a897aeeb6f1a2d7c906dd05e9a653"
+  },
+  "candidate_native_metrics.json": {
+    "bytes": 35296,
+    "sha256": "ec43c1cb520dcdbbaca01fbcf480af4ed4cdbd9075953eb67eca4c50b65020fd"
+  },
+  "data_counts.json": {
+    "bytes": 543,
+    "sha256": "13cd700c9a7f3c8fbd77d812e6d3eb40d1d7e1f6968e5f8113cbeafca508db9c"
+  },
+  "yolo26m_isaac_104sku_20261124_finetune_best.pt": {
+    "bytes": 44435935,
+    "sha256": "78c1c1ea7b0cfe655e51f6a9d0893783e3a41eba2e4608d9e919506ee7a38717"
+  },
+  "MODEL_PROVENANCE.json": {
+    "bytes": 3998,
+    "sha256": "b2d3770bf2a9ec1ff0e66668990a6e82b02e5b5d85096cd29caee493628add9c"
+  },
+  "simulation_baseline_metrics.json": {
+    "bytes": 8273,
+    "sha256": "9a8da42e4418ea8044c0883874517ee4455b43371a6ee38df90c826c0309abf0"
+  },
+  "README.txt": {
+    "bytes": 1375,
+    "sha256": "c73f278116e1021b8ef0c66d0fdaacf2fa222ad07dcca8352d7a0693b291e58e"
+  },
+  "inference_config.json": {
+    "bytes": 264,
+    "sha256": "13861fc2747d4f64a82f4dcb990b9a49ef5c7927ea71174a9118c25ca532e9d4"
+  },
+  "baseline_metrics.json": {
+    "bytes": 32018,
+    "sha256": "d09ff30043b9747e672b145c62156aff4d91009dbdb5cdcfe463dec7992f132a"
+  },
+  "simulation_candidate_metrics.json": {
+    "bytes": 9680,
+    "sha256": "b2404f0d29e3cce72a21b6870a1420acb64a897aeeb6f1a2d7c906dd05e9a653"
+  },
+  "candidate_test_metrics.json": {
+    "bytes": 10758,
+    "sha256": "5ff29988266eb6c9a73916240027d9ddb420ded5ab82b3d076b8febd7a043907"
+  },
+  "classes104.json": {
+    "bytes": 2760,
+    "sha256": "ad7767a68060ca1a9655642a21ff8c1c631b8443bc8382a67d9766cba87f92c9"
+  },
+  "baseline_test_metrics.json": {
+    "bytes": 8393,
+    "sha256": "07190a3132b912a07993d0cfecb0cb51127c9335ba4707f3111f082fdf1b998a"
+  }
+}

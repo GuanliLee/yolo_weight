@@ -1,0 +1,326 @@
+{
+  "selected_for_held_task": true,
+  "selection_rule": "Compare saved checkpoints by held-task validation recall, tie-break output precision; fixed threshold and selector. Holdout not used to choose epoch, threshold or acceptance.",
+  "checkpoint_selection": {
+    "frozen_unix": 1793249649.1613736,
+    "selection_inputs": "52 validation frames only, 42 scoreable held targets; fixed end2end=False, conf=.25, same selector",
+    "criterion": "Maximize held recognition recall, tie-break by output precision; no holdout results used",
+    "candidates": [
+      {
+        "weight": "/home/liguanli/wrist42_held_20261029/runs/held_native_v1/weights/best.pt",
+        "sha256": "930e7c5abe7157284ecd604237e4a896ac4bb484c7836a564f7c72fcd80a98ac",
+        "name": "checkpoint_val_best",
+        "validation": {
+          "positive_targets": 42,
+          "correct": 35,
+          "wrong_class": 6,
+          "wrong_target_or_localization": 0,
+          "no_detection": 1,
+          "held_recognition_recall": 0.8333333333333334,
+          "reported_label_precision": 0.8536585365853658,
+          "empty_frames": 0,
+          "empty_false_positives": 0,
+          "excluded": 10,
+          "all_frames": 52,
+          "outcomes": {
+            "correct": 35,
+            "no_detection": 1,
+            "excluded_severe_visibility": 3,
+            "excluded_identity_unresolved": 7,
+            "wrong_class": 6
+          }
+        }
+      },
+      {
+        "weight": "/home/liguanli/wrist42_held_20261029/runs/held_native_v1/weights/last.pt",
+        "sha256": "b0aef1399e09c4b889fef2596c935a04ce68566a2cc50aae87966ad53a716ad0",
+        "name": "checkpoint_val_last",
+        "validation": {
+          "positive_targets": 42,
+          "correct": 35,
+          "wrong_class": 6,
+          "wrong_target_or_localization": 0,
+          "no_detection": 1,
+          "held_recognition_recall": 0.8333333333333334,
+          "reported_label_precision": 0.8536585365853658,
+          "empty_frames": 0,
+          "empty_false_positives": 0,
+          "excluded": 10,
+          "all_frames": 52,
+          "outcomes": {
+            "correct": 35,
+            "no_detection": 1,
+            "excluded_severe_visibility": 3,
+            "excluded_identity_unresolved": 7,
+            "wrong_class": 6
+          }
+        }
+      },
+      {
+        "weight": "/home/liguanli/wrist42_held_20261029/runs/held_native_v1/weights/epoch0.pt",
+        "sha256": "edf74892b594e0b2612f762fa82f7bbe991e523391419247b10996f4ef82238e",
+        "name": "checkpoint_val_epoch0",
+        "validation": {
+          "positive_targets": 42,
+          "correct": 30,
+          "wrong_class": 9,
+          "wrong_target_or_localization": 1,
+          "no_detection": 2,
+          "held_recognition_recall": 0.7142857142857143,
+          "reported_label_precision": 0.75,
+          "empty_frames": 0,
+          "empty_false_positives": 0,
+          "excluded": 10,
+          "all_frames": 52,
+          "outcomes": {
+            "wrong_class": 9,
+            "no_detection": 2,
+            "correct": 30,
+            "excluded_severe_visibility": 3,
+            "excluded_identity_unresolved": 7,
+            "wrong_target_or_localization": 1
+          }
+        }
+      },
+      {
+        "weight": "/home/liguanli/wrist42_held_20261029/runs/held_native_v1/weights/epoch4.pt",
+        "sha256": "5df75c87e9037076ca3f3430195cdd5cf5030badc5a0e531e811e1f5632c854f",
+        "name": "checkpoint_val_epoch4",
+        "validation": {
+          "positive_targets": 42,
+          "correct": 36,
+          "wrong_class": 4,
+          "wrong_target_or_localization": 0,
+          "no_detection": 2,
+          "held_recognition_recall": 0.8571428571428571,
+          "reported_label_precision": 0.9,
+          "empty_frames": 0,
+          "empty_false_positives": 0,
+          "excluded": 10,
+          "all_frames": 52,
+          "outcomes": {
+            "correct": 36,
+            "no_detection": 2,
+            "excluded_severe_visibility": 3,
+            "excluded_identity_unresolved": 7,
+            "wrong_class": 4
+          }
+        }
+      },
+      {
+        "weight": "/home/liguanli/wrist42_held_20261029/runs/held_native_v1/weights/epoch8.pt",
+        "sha256": "fd0795a623a3a1049c9e801131a8cc1f5806ac486cc272a10f4cbea9974d939f",
+        "name": "checkpoint_val_epoch8",
+        "validation": {
+          "positive_targets": 42,
+          "correct": 36,
+          "wrong_class": 4,
+          "wrong_target_or_localization": 0,
+          "no_detection": 2,
+          "held_recognition_recall": 0.8571428571428571,
+          "reported_label_precision": 0.9,
+          "empty_frames": 0,
+          "empty_false_positives": 0,
+          "excluded": 10,
+          "all_frames": 52,
+          "outcomes": {
+            "correct": 36,
+            "no_detection": 2,
+            "excluded_severe_visibility": 3,
+            "excluded_identity_unresolved": 7,
+            "wrong_class": 4
+          }
+        }
+      },
+      {
+        "weight": "/home/liguanli/wrist42_held_20261029/runs/held_native_v1/weights/epoch12.pt",
+        "sha256": "a4e42b2f77c2f5eb273796ef48ef5ae1de6633c2173bddae5e721ee57c27bf2d",
+        "name": "checkpoint_val_epoch12",
+        "validation": {
+          "positive_targets": 42,
+          "correct": 37,
+          "wrong_class": 4,
+          "wrong_target_or_localization": 0,
+          "no_detection": 1,
+          "held_recognition_recall": 0.8809523809523809,
+          "reported_label_precision": 0.9024390243902439,
+          "empty_frames": 0,
+          "empty_false_positives": 0,
+          "excluded": 10,
+          "all_frames": 52,
+          "outcomes": {
+            "correct": 37,
+            "no_detection": 1,
+            "excluded_severe_visibility": 3,
+            "excluded_identity_unresolved": 7,
+            "wrong_class": 4
+          }
+        }
+      },
+      {
+        "weight": "/home/liguanli/wrist42_held_20261029/runs/held_native_v1/weights/epoch16.pt",
+        "sha256": "1177913f9ecb879fbf6c493c459446401901544eabe11f822a9a58f56c6289e9",
+        "name": "checkpoint_val_epoch16",
+        "validation": {
+          "positive_targets": 42,
+          "correct": 35,
+          "wrong_class": 6,
+          "wrong_target_or_localization": 0,
+          "no_detection": 1,
+          "held_recognition_recall": 0.8333333333333334,
+          "reported_label_precision": 0.8536585365853658,
+          "empty_frames": 0,
+          "empty_false_positives": 0,
+          "excluded": 10,
+          "all_frames": 52,
+          "outcomes": {
+            "correct": 35,
+            "no_detection": 1,
+            "excluded_severe_visibility": 3,
+            "excluded_identity_unresolved": 7,
+            "wrong_class": 6
+          }
+        }
+      },
+      {
+        "weight": "/home/liguanli/wrist42_held_20261029/runs/held_native_v1/weights/epoch20.pt",
+        "sha256": "78e7f1ee2411f5eeb7d807e5942096a5ce5d8dea0aecca3f4e17f2629c0ff51f",
+        "name": "checkpoint_val_epoch20",
+        "validation": {
+          "positive_targets": 42,
+          "correct": 36,
+          "wrong_class": 5,
+          "wrong_target_or_localization": 0,
+          "no_detection": 1,
+          "held_recognition_recall": 0.8571428571428571,
+          "reported_label_precision": 0.8780487804878049,
+          "empty_frames": 0,
+          "empty_false_positives": 0,
+          "excluded": 10,
+          "all_frames": 52,
+          "outcomes": {
+            "correct": 36,
+            "no_detection": 1,
+            "excluded_severe_visibility": 3,
+            "excluded_identity_unresolved": 7,
+            "wrong_class": 5
+          }
+        }
+      }
+    ],
+    "winner": {
+      "weight": "/home/liguanli/wrist42_held_20261029/runs/held_native_v1/weights/epoch12.pt",
+      "sha256": "a4e42b2f77c2f5eb273796ef48ef5ae1de6633c2173bddae5e721ee57c27bf2d",
+      "name": "checkpoint_val_epoch12",
+      "validation": {
+        "positive_targets": 42,
+        "correct": 37,
+        "wrong_class": 4,
+        "wrong_target_or_localization": 0,
+        "no_detection": 1,
+        "held_recognition_recall": 0.8809523809523809,
+        "reported_label_precision": 0.9024390243902439,
+        "empty_frames": 0,
+        "empty_false_positives": 0,
+        "excluded": 10,
+        "all_frames": 52,
+        "outcomes": {
+          "correct": 37,
+          "no_detection": 1,
+          "excluded_severe_visibility": 3,
+          "excluded_identity_unresolved": 7,
+          "wrong_class": 4
+        }
+      }
+    },
+    "end2end": false,
+    "published_weights": "/home/liguanli/wrist42_held_20261029/models/wrist71_held42_native_v1.pt",
+    "published_sha256": "eaddce79e6c47a594dc727c5a5cac50af4c8ac2919d4ab17211a8461df64da15"
+  },
+  "model": "wrist71_held42_native_v1.pt",
+  "sha256": "eaddce79e6c47a594dc727c5a5cac50af4c8ac2919d4ab17211a8461df64da15",
+  "baseline_sha256": "156fb2073d1a23df946d07900015e1ed78f325adec7918b96f6dbaae792e52ad",
+  "reference_sha256": "34efc9ff6d037dbc49573b853727ed53227b0c88f2f240b5abb32c4e6a890740",
+  "validation_old": {
+    "positive_targets": 42,
+    "correct": 27,
+    "wrong_class": 11,
+    "wrong_target_or_localization": 1,
+    "no_detection": 3,
+    "held_recognition_recall": 0.6428571428571429,
+    "reported_label_precision": 0.6923076923076923,
+    "empty_frames": 0,
+    "empty_false_positives": 0,
+    "excluded": 10,
+    "all_frames": 52,
+    "outcomes": {
+      "wrong_class": 11,
+      "correct": 27,
+      "excluded_severe_visibility": 3,
+      "excluded_identity_unresolved": 7,
+      "no_detection": 3,
+      "wrong_target_or_localization": 1
+    }
+  },
+  "validation_new": {
+    "positive_targets": 42,
+    "correct": 37,
+    "wrong_class": 4,
+    "wrong_target_or_localization": 0,
+    "no_detection": 1,
+    "held_recognition_recall": 0.8809523809523809,
+    "reported_label_precision": 0.9024390243902439,
+    "empty_frames": 0,
+    "empty_false_positives": 0,
+    "excluded": 10,
+    "all_frames": 52,
+    "outcomes": {
+      "correct": 37,
+      "no_detection": 1,
+      "excluded_severe_visibility": 3,
+      "excluded_identity_unresolved": 7,
+      "wrong_class": 4
+    }
+  },
+  "holdout_old": {
+    "positive_targets": 30,
+    "correct": 23,
+    "wrong_class": 3,
+    "wrong_target_or_localization": 2,
+    "no_detection": 2,
+    "held_recognition_recall": 0.7666666666666667,
+    "reported_label_precision": 0.8214285714285714,
+    "empty_frames": 0,
+    "empty_false_positives": 0,
+    "excluded": 10,
+    "all_frames": 40,
+    "outcomes": {
+      "excluded_severe_visibility": 3,
+      "wrong_class": 3,
+      "correct": 23,
+      "excluded_identity_unresolved": 7,
+      "wrong_target_or_localization": 2,
+      "no_detection": 2
+    }
+  },
+  "holdout_new": {
+    "positive_targets": 30,
+    "correct": 27,
+    "wrong_class": 3,
+    "wrong_target_or_localization": 0,
+    "no_detection": 0,
+    "held_recognition_recall": 0.9,
+    "reported_label_precision": 0.9,
+    "empty_frames": 0,
+    "empty_false_positives": 0,
+    "excluded": 10,
+    "all_frames": 40,
+    "outcomes": {
+      "excluded_severe_visibility": 3,
+      "correct": 27,
+      "excluded_identity_unresolved": 7,
+      "wrong_class": 3
+    }
+  },
+  "original_general_detector_replaced": false
+}

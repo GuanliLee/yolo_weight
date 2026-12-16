@@ -1,0 +1,486 @@
+{
+  "unique_images": 2899,
+  "split_counts": {
+    "train": 2365,
+    "val": 188,
+    "observed_v3_test": 70,
+    "final_offline": 276
+  },
+  "new_split_counts": {
+    "train": 567,
+    "final_offline": 276,
+    "val": 53
+  },
+  "training_entries_per_epoch": 6584,
+  "empty_entries_per_epoch": 658,
+  "training_empty_unique": 327,
+  "source_group_leaks": 0,
+  "final_used_for_training_or_selection": false,
+  "per_class": [
+    {
+      "class_id": 1,
+      "name": "If Coconut",
+      "train": 17,
+      "train_source_groups": 6,
+      "new_train": 2,
+      "val": 3,
+      "final_offline": 4
+    },
+    {
+      "class_id": 2,
+      "name": "Tropicana",
+      "train": 157,
+      "train_source_groups": 32,
+      "new_train": 29,
+      "val": 18,
+      "final_offline": 5
+    },
+    {
+      "class_id": 3,
+      "name": "Daily C Grape Juice",
+      "train": 28,
+      "train_source_groups": 6,
+      "new_train": 0,
+      "val": 0,
+      "final_offline": 5
+    },
+    {
+      "class_id": 4,
+      "name": "AD Calcium Milk",
+      "train": 32,
+      "train_source_groups": 12,
+      "new_train": 30,
+      "val": 3,
+      "final_offline": 5
+    },
+    {
+      "class_id": 5,
+      "name": "Aojiru",
+      "train": 16,
+      "train_source_groups": 3,
+      "new_train": 0,
+      "val": 1,
+      "final_offline": 4
+    },
+    {
+      "class_id": 7,
+      "name": "Wanglaoji",
+      "train": 10,
+      "train_source_groups": 3,
+      "new_train": 0,
+      "val": 0,
+      "final_offline": 5
+    },
+    {
+      "class_id": 10,
+      "name": "Daily C Orange Juice",
+      "train": 216,
+      "train_source_groups": 33,
+      "new_train": 14,
+      "val": 10,
+      "final_offline": 4
+    },
+    {
+      "class_id": 11,
+      "name": "HK Orange Fanta",
+      "train": 15,
+      "train_source_groups": 4,
+      "new_train": 0,
+      "val": 0,
+      "final_offline": 4
+    },
+    {
+      "class_id": 12,
+      "name": "Robuk Velvet Latte",
+      "train": 3,
+      "train_source_groups": 1,
+      "new_train": 0,
+      "val": 1,
+      "final_offline": 0
+    },
+    {
+      "class_id": 14,
+      "name": "Nongfu Spring",
+      "train": 6,
+      "train_source_groups": 2,
+      "new_train": 0,
+      "val": 0,
+      "final_offline": 4
+    },
+    {
+      "class_id": 15,
+      "name": "Sprite",
+      "train": 41,
+      "train_source_groups": 15,
+      "new_train": 23,
+      "val": 3,
+      "final_offline": 4
+    },
+    {
+      "class_id": 16,
+      "name": "Dahongpao Milk Tea",
+      "train": 41,
+      "train_source_groups": 7,
+      "new_train": 0,
+      "val": 2,
+      "final_offline": 4
+    },
+    {
+      "class_id": 17,
+      "name": "Coca-Cola",
+      "train": 7,
+      "train_source_groups": 4,
+      "new_train": 0,
+      "val": 0,
+      "final_offline": 4
+    },
+    {
+      "class_id": 19,
+      "name": "Pepsi",
+      "train": 8,
+      "train_source_groups": 4,
+      "new_train": 0,
+      "val": 0,
+      "final_offline": 5
+    },
+    {
+      "class_id": 21,
+      "name": "Fanta Strawberry",
+      "train": 7,
+      "train_source_groups": 3,
+      "new_train": 0,
+      "val": 2,
+      "final_offline": 4
+    },
+    {
+      "class_id": 22,
+      "name": "Bottled Coca-Cola",
+      "train": 2,
+      "train_source_groups": 2,
+      "new_train": 0,
+      "val": 3,
+      "final_offline": 5
+    },
+    {
+      "class_id": 23,
+      "name": "Schweppes C",
+      "train": 17,
+      "train_source_groups": 3,
+      "new_train": 0,
+      "val": 0,
+      "final_offline": 4
+    },
+    {
+      "class_id": 24,
+      "name": "MM Yellow",
+      "train": 18,
+      "train_source_groups": 5,
+      "new_train": 0,
+      "val": 1,
+      "final_offline": 4
+    },
+    {
+      "class_id": 30,
+      "name": "MM Red",
+      "train": 13,
+      "train_source_groups": 3,
+      "new_train": 0,
+      "val": 3,
+      "final_offline": 3
+    },
+    {
+      "class_id": 35,
+      "name": "WeatherClock",
+      "train": 64,
+      "train_source_groups": 18,
+      "new_train": 32,
+      "val": 2,
+      "final_offline": 4
+    },
+    {
+      "class_id": 39,
+      "name": "PandaTowel",
+      "train": 53,
+      "train_source_groups": 14,
+      "new_train": 8,
+      "val": 4,
+      "final_offline": 2
+    },
+    {
+      "class_id": 40,
+      "name": "KeyCleanTool",
+      "train": 191,
+      "train_source_groups": 34,
+      "new_train": 29,
+      "val": 14,
+      "final_offline": 4
+    },
+    {
+      "class_id": 41,
+      "name": "ClipLight",
+      "train": 298,
+      "train_source_groups": 37,
+      "new_train": 29,
+      "val": 14,
+      "final_offline": 4
+    },
+    {
+      "class_id": 43,
+      "name": "RoseSachet",
+      "train": 42,
+      "train_source_groups": 12,
+      "new_train": 18,
+      "val": 2,
+      "final_offline": 4
+    },
+    {
+      "class_id": 44,
+      "name": "LuckyTowel",
+      "train": 65,
+      "train_source_groups": 12,
+      "new_train": 0,
+      "val": 3,
+      "final_offline": 2
+    },
+    {
+      "class_id": 45,
+      "name": "LeafSpoon",
+      "train": 14,
+      "train_source_groups": 4,
+      "new_train": 0,
+      "val": 1,
+      "final_offline": 4
+    },
+    {
+      "class_id": 46,
+      "name": "HandFan",
+      "train": 63,
+      "train_source_groups": 17,
+      "new_train": 18,
+      "val": 2,
+      "final_offline": 5
+    },
+    {
+      "class_id": 47,
+      "name": "FoldCup",
+      "train": 62,
+      "train_source_groups": 15,
+      "new_train": 14,
+      "val": 2,
+      "final_offline": 4
+    },
+    {
+      "class_id": 48,
+      "name": "Lays Original",
+      "train": 142,
+      "train_source_groups": 26,
+      "new_train": 21,
+      "val": 6,
+      "final_offline": 2
+    },
+    {
+      "class_id": 49,
+      "name": "Lays Cucumber",
+      "train": 136,
+      "train_source_groups": 28,
+      "new_train": 24,
+      "val": 14,
+      "final_offline": 6
+    },
+    {
+      "class_id": 52,
+      "name": "Pocky Chocolate",
+      "train": 39,
+      "train_source_groups": 12,
+      "new_train": 14,
+      "val": 3,
+      "final_offline": 4
+    },
+    {
+      "class_id": 55,
+      "name": "LOT100 Mango",
+      "train": 27,
+      "train_source_groups": 8,
+      "new_train": 0,
+      "val": 0,
+      "final_offline": 5
+    },
+    {
+      "class_id": 56,
+      "name": "LOT100 Mixed Fruit",
+      "train": 33,
+      "train_source_groups": 13,
+      "new_train": 23,
+      "val": 5,
+      "final_offline": 5
+    },
+    {
+      "class_id": 57,
+      "name": "LOT100 Grape",
+      "train": 19,
+      "train_source_groups": 4,
+      "new_train": 0,
+      "val": 3,
+      "final_offline": 5
+    },
+    {
+      "class_id": 58,
+      "name": "Panda Toy",
+      "train": 18,
+      "train_source_groups": 3,
+      "new_train": 0,
+      "val": 1,
+      "final_offline": 4
+    },
+    {
+      "class_id": 59,
+      "name": "Itoen Oolong",
+      "train": 42,
+      "train_source_groups": 14,
+      "new_train": 22,
+      "val": 4,
+      "final_offline": 5
+    },
+    {
+      "class_id": 60,
+      "name": "Cestbon",
+      "train": 8,
+      "train_source_groups": 3,
+      "new_train": 0,
+      "val": 1,
+      "final_offline": 4
+    },
+    {
+      "class_id": 61,
+      "name": "Minute Maid Peach",
+      "train": 7,
+      "train_source_groups": 2,
+      "new_train": 0,
+      "val": 1,
+      "final_offline": 4
+    },
+    {
+      "class_id": 62,
+      "name": "Miranda Peach",
+      "train": 26,
+      "train_source_groups": 13,
+      "new_train": 20,
+      "val": 3,
+      "final_offline": 4
+    },
+    {
+      "class_id": 63,
+      "name": "Ganten",
+      "train": 10,
+      "train_source_groups": 4,
+      "new_train": 0,
+      "val": 3,
+      "final_offline": 4
+    },
+    {
+      "class_id": 64,
+      "name": "Huayang Soda",
+      "train": 12,
+      "train_source_groups": 2,
+      "new_train": 0,
+      "val": 2,
+      "final_offline": 4
+    },
+    {
+      "class_id": 66,
+      "name": "Arizona Green Tea",
+      "train": 13,
+      "train_source_groups": 3,
+      "new_train": 0,
+      "val": 0,
+      "final_offline": 4
+    }
+  ],
+  "new_empty_state_counts": {
+    "False": 323
+  },
+  "annotation_note": "Model-assisted references with recorded-state proxy and sampled visual QA, not complete independent human gold standard.",
+  "final_source_rule": "Source groups absent from known 20261027/round3 manifests and all v2/v3 candidates, selected before annotations and predictions. Not newly recorded live trials; cannot exclude undocumented older pretraining exposure.",
+  "confusion_group_sampling_targets": {
+    "1": 100,
+    "2": 216,
+    "3": 100,
+    "4": 160,
+    "5": 100,
+    "7": 100,
+    "10": 216,
+    "11": 100,
+    "12": 100,
+    "14": 100,
+    "15": 160,
+    "16": 100,
+    "17": 160,
+    "19": 100,
+    "21": 160,
+    "22": 160,
+    "23": 100,
+    "24": 100,
+    "30": 100,
+    "35": 160,
+    "39": 160,
+    "40": 298,
+    "41": 298,
+    "43": 298,
+    "44": 100,
+    "45": 100,
+    "46": 160,
+    "47": 160,
+    "48": 160,
+    "49": 160,
+    "52": 160,
+    "55": 100,
+    "56": 160,
+    "57": 100,
+    "58": 100,
+    "59": 160,
+    "60": 100,
+    "61": 100,
+    "62": 160,
+    "63": 100,
+    "64": 100,
+    "66": 100
+  },
+  "confusion_groups": [
+    [
+      2,
+      10
+    ],
+    [
+      4,
+      15
+    ],
+    [
+      35,
+      39
+    ],
+    [
+      40,
+      41,
+      43
+    ],
+    [
+      46,
+      47
+    ],
+    [
+      52,
+      56
+    ],
+    [
+      17,
+      21,
+      22,
+      59,
+      62
+    ],
+    [
+      48,
+      49
+    ]
+  ]
+}

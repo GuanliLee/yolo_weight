@@ -1,0 +1,9 @@
+{
+  "host": "INTERNAL_HOST",
+  "weight": "/srv/projects/shared/yolo_weight/yolo26m_wrist_held_104sku_20261110_v6_candidate.pt",
+  "bytes": 112761899,
+  "support": "/srv/projects/shared/yolo_weight/wrist_held_104sku_20261110_v6",
+  "files": 21,
+  "time": 1794318996.2218866,
+  "old_weights_untouched": true
+}

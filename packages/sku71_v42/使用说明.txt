@@ -1,0 +1,21 @@
+71类 v42 调用说明
+
+任务：目标检测。权重为上一级 best71_v42.pt，脚本自动定位并核验权重。
+必须一起保留：classes.json、postprocess.json、predict_v42.py。
+后处理在NMS后根据 head/left/right 校准框；不执行时无法复现原交付配置。
+默认参数：imgsz=640，conf=0.20，iou=0.45，max_det=100，end2end=False，rect=False。
+
+在本目录运行，camera根据图片真实来源填写：
+python predict_v42.py --image /path/to/test.jpg --camera left --device 0 --output /tmp/v42_result.json --overlay /tmp/v42_result.jpg
+右腕使用 --camera right，头部使用 --camera head。device也可以填写cpu。
+可加 --target 7 或 --target Wanglaoji；不传target时检测全部71类。
+输出JSON包含类别、分数、校准后原图像素框、中心点。
+
+环境：ultralytics==8.4.90。已验证环境torch 2.11.0+cu128、torchvision 0.26.0+cu128；PyTorch应与目标GPU驱动匹配。
+
+训练参数补充：
+args.yaml：从实际交付best71_v42.pt内的train_args导出，与该文件直接对应。原独立运行args.yaml在当前源机未找到。
+此参数是最后一段微调阶段：计划6轮，交付检查点内epoch=2代表第3轮；不能将其解释为全部历史累计只训练3轮。
+weight_adjustment.json：该权重保存的分类行/偏置调整元数据（class_id=19，bias_offset=-0.08）。
+v42还包含已交付postprocess.json中的后置框校准；单独按args.yaml启动常规训练不能完整复现整个v42构建历史。
+参数中的model/data/save_dir等为源机历史路径，复训前需要原初始化权重、对应数据及训练构建代码，并修改路径。

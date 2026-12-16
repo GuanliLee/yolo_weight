@@ -1,0 +1,36 @@
+{
+  "seed": "focus-v3",
+  "assigned_before_annotations_and_predictions": true,
+  "fresh_test_rule": "Sources absent from known 20261027 and round3 manifests and all V2 candidates; cannot establish absence from undocumented older pretraining",
+  "fresh_test_groups": [
+    "/data/zerith_data/20261016_scene102/episode_000092/episode.hdf5",
+    "/data/zerith_data/20261017_scene102/episode_000083/episode.hdf5",
+    "/data/zerith_data/20261018_scene202/episode_000057/episode.hdf5",
+    "/data/zerith_data/20261016_scene102/episode_000148/episode.hdf5",
+    "/data/zerith_data/20261017_scene102/episode_000147/episode.hdf5",
+    "/data/zerith_data/20261018_scene202/episode_000302/episode.hdf5",
+    "/data/zerith_data/20261015_scene103/episode_000132/episode.hdf5",
+    "/data/zerith_data/20261017_scene103/episode_000308/episode.hdf5",
+    "/data/zerith_data/20261024_scene401/episode_000347/episode.hdf5",
+    "/data/zerith_data/20261015_scene103/episode_000117/episode.hdf5",
+    "/data/zerith_data/20261017_scene103/episode_000298/episode.hdf5",
+    "/data/zerith_data/20261021_scene203/episode_000320/episode.hdf5",
+    "/data/zerith_data/20261015_scene103/episode_000039/episode.hdf5",
+    "/data/zerith_data/20261017_scene103/episode_000081/episode.hdf5",
+    "/data/zerith_data/20261021_scene203/episode_000069/episode.hdf5",
+    "/data/zerith_data/20261015_scene103/episode_000187/episode.hdf5",
+    "/data/zerith_data/20261017_scene103/episode_000437/episode.hdf5",
+    "/data/zerith_data/20261017_scene103/episode_000430/episode.hdf5",
+    "/data/zerith_data/20261017_scene103/episode_000450/episode.hdf5",
+    "/data/zerith_data/20261017_scene9999/episode_000011/episode.hdf5",
+    "/data/zerith_data/20261017_scene103/episode_000460/episode.hdf5",
+    "/data/zerith_data/20261017_scene103/episode_000467/episode.hdf5",
+    "/data/zerith_data/20261017_scene9999/episode_000028/episode.hdf5",
+    "/data/zerith_data/20261021_scene203/episode_000374/episode.hdf5"
+  ],
+  "source_counts": {
+    "fresh_test": 24,
+    "train": 56,
+    "dev": 8
+  }
+}

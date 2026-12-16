@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checkpoint": "/opt/shared_assets/ligl/wrist42_held_focus_20261030_v5/models/wrist_held_object_42sku_fieldfix_20261030_v5_candidate.pt",
+  "frame_id": "v5_03ef26128ec2425a8d393d481e5407ee_left_f001088",
+  "expected_class": 40,
+  "recognized_sequence": [
+    false,
+    false,
+    true
+  ],
+  "confirmed_sku": 40,
+  "open_reset": true,
+  "expired_suppressed": true,
+  "missing_suppressed": true,
+  "future_suppressed": true,
+  "original_names_count": 71,
+  "note": "Repeated still image and synthetic state transitions verify software wiring, not temporal/live robot recognition accuracy."
+}

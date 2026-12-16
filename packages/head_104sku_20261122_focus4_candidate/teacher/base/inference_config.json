@@ -1,0 +1,45 @@
+{
+  "kind": "teacher_supported_recovery",
+  "components": {
+    "teacher": {
+      "policy": {
+        "switch_probability": 0.7,
+        "switch_margin": 0.2,
+        "detector_floor": 0.03,
+        "recovery_probability": 0.95,
+        "nms_iou": 0.7,
+        "containment": 0.9,
+        "reject_background": true
+      },
+      "quality_min": 0.35,
+      "detector_weight": "yolo26m_head_104sku_20261122_precision_teacher_best.pt",
+      "classifier_weight": "head104_sku_20261122_precision_teacher_best.pth"
+    },
+    "student": {
+      "policy": {
+        "switch_probability": 0.7,
+        "switch_margin": 0.2,
+        "detector_floor": 0.03,
+        "recovery_probability": 0.95,
+        "nms_iou": 0.7,
+        "containment": 0.9,
+        "reject_background": true
+      },
+      "quality_min": 0.35,
+      "detector_weight": "yolo26m_head_104sku_20261122_precision_teacher_best.pt",
+      "classifier_weight": "head104_sku_20261122_precision_student_best.pth"
+    }
+  },
+  "quality_weight": "head104_box_quality_20261122_best.pth",
+  "fusion_config": null,
+  "recovery_config": {
+    "minimum_confidence_gain": 0.03,
+    "remove_unconfirmed_quality_below": 0.0
+  },
+  "class_count": 104,
+  "selected_tag": "supported_original_new_best_gain3_q0",
+  "imgsz": 960,
+  "GT_used_for_inference": false,
+  "online_API_required_for_inference": false,
+  "production_activated": false
+}

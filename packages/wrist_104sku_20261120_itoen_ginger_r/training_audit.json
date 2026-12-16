@@ -1,0 +1,80 @@
+{
+  "physical_gpu": 6,
+  "gpu_scheduler_allowed": "H200-6",
+  "base": "/home/liguanli/wrist104_20261109/v7_clear104_20261111/runs/round_l_hard_emptyneg_20261119/weights/best.pt",
+  "trainable_class_ids": [
+    59
+  ],
+  "other102_class_parameters_unchanged": true,
+  "backbone_box_and_bn_unchanged": true,
+  "changed_tensors": [
+    "model.23.cv3.2.2.weight",
+    "model.23.cv3.2.2.bias",
+    "model.23.one2one_cv3.2.2.weight",
+    "model.23.one2one_cv3.2.2.bias"
+  ],
+  "method": "Decision-margin retention with dynamically mined TRAIN guard violations; frozen YOLO features; standard .pt, no inference-time reranker",
+  "steps_per_branch_level": 1000,
+  "optimizer": "Adam",
+  "lr": 0.0005,
+  "seed": 20261120,
+  "label_source": "gpt-6.1-sol API plus assistant visual review; not human gold",
+  "no_validation_or_field_training": true,
+  "log": [
+    {
+      "branch": "one2many",
+      "level": 0,
+      "skipped": "fewer than 20 localized pair anchors",
+      "positive_anchors": 0
+    },
+    {
+      "branch": "one2many",
+      "level": 1,
+      "skipped": "fewer than 20 localized pair anchors",
+      "positive_anchors": 0
+    },
+    {
+      "branch": "one2many",
+      "level": 2,
+      "step": 1000,
+      "loss": 1.3278214931488037,
+      "classification": 0.8964080214500427,
+      "rank": 0.2746337354183197,
+      "retention": 3.152777671813965,
+      "rise": 0.00017623214807827026,
+      "delta_norm": 1.193825602531433,
+      "positive_anchors": 1559,
+      "guard_anchors": 109266
+    },
+    {
+      "branch": "one2one",
+      "level": 0,
+      "skipped": "fewer than 20 localized pair anchors",
+      "positive_anchors": 0
+    },
+    {
+      "branch": "one2one",
+      "level": 1,
+      "skipped": "fewer than 20 localized pair anchors",
+      "positive_anchors": 0
+    },
+    {
+      "branch": "one2one",
+      "level": 2,
+      "step": 1000,
+      "loss": 3.1191108226776123,
+      "classification": 2.3693742752075195,
+      "rank": 0.7484807372093201,
+      "retention": 2.713399887084961,
+      "rise": 0.00013076065806671977,
+      "delta_norm": 1.195731282234192,
+      "positive_anchors": 1643,
+      "guard_anchors": 119205
+    }
+  ],
+  "candidate_strengths_predeclared": [
+    1.0,
+    0.5,
+    0.25
+  ]
+}

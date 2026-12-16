@@ -1,0 +1,5598 @@
+[
+  {
+    "frame_id": "clear5_e1409d22db9249b99ea7c211eb671f3c_right_f000395",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_e1409d22db9249b99ea7c211eb671f3c_right_f000395.jpg",
+    "split": "fresh_test",
+    "source_group": "e1409d22db9249b99ea7c211eb671f3c",
+    "truth": 39,
+    "gt_box": [
+      291,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        255.3763427734375,
+        2.75177001953125,
+        639.1704711914062,
+        479.636474609375
+      ],
+      "confidence": 0.9245723485946655,
+      "class_id": 39
+    },
+    "raw_top": {
+      "box": [
+        255.3763427734375,
+        2.75177001953125,
+        639.1704711914062,
+        479.636474609375
+      ],
+      "confidence": 0.9245723485946655,
+      "class_id": 39
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9008127649295206,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          255.3763427734375,
+          2.75177001953125,
+          639.1704711914062,
+          479.636474609375
+        ],
+        "confidence": 0.9245723485946655,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_e1409d22db9249b99ea7c211eb671f3c_right_f000417",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_e1409d22db9249b99ea7c211eb671f3c_right_f000417.jpg",
+    "split": "fresh_test",
+    "source_group": "e1409d22db9249b99ea7c211eb671f3c",
+    "truth": 39,
+    "gt_box": [
+      292,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        293.1214599609375,
+        0.4424591064453125,
+        639.4188232421875,
+        478.92486572265625
+      ],
+      "confidence": 0.9843376278877258,
+      "class_id": 39
+    },
+    "raw_top": {
+      "box": [
+        293.1214599609375,
+        0.4424591064453125,
+        639.4188232421875,
+        478.92486572265625
+      ],
+      "confidence": 0.9843376278877258,
+      "class_id": 39
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9944920101353595,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          293.1214599609375,
+          0.4424591064453125,
+          639.4188232421875,
+          478.92486572265625
+        ],
+        "confidence": 0.9843376278877258,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_7fcf46fa60454ffba497253075252ca7_left_f000190",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_7fcf46fa60454ffba497253075252ca7_left_f000190.jpg",
+    "split": "fresh_test",
+    "source_group": "7fcf46fa60454ffba497253075252ca7",
+    "truth": 39,
+    "gt_box": [
+      223,
+      0,
+      515,
+      479
+    ],
+    "top": {
+      "box": [
+        217.08587646484375,
+        0.0,
+        516.5355224609375,
+        476.40203857421875
+      ],
+      "confidence": 0.5072683691978455,
+      "class_id": 81
+    },
+    "raw_top": {
+      "box": [
+        217.08587646484375,
+        0.0,
+        516.5355224609375,
+        476.40203857421875
+      ],
+      "confidence": 0.5072683691978455,
+      "class_id": 81
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9699642965729236,
+    "status": "wrong_class",
+    "detections": [
+      {
+        "box": [
+          217.08587646484375,
+          0.0,
+          516.5355224609375,
+          476.40203857421875
+        ],
+        "confidence": 0.5072683691978455,
+        "class_id": 81
+      },
+      {
+        "box": [
+          222.7296600341797,
+          49.73774719238281,
+          517.9285278320312,
+          478.96441650390625
+        ],
+        "confidence": 0.27621743083000183,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_7fcf46fa60454ffba497253075252ca7_left_f000236",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_7fcf46fa60454ffba497253075252ca7_left_f000236.jpg",
+    "split": "fresh_test",
+    "source_group": "7fcf46fa60454ffba497253075252ca7",
+    "truth": 39,
+    "gt_box": [
+      218,
+      0,
+      506,
+      479
+    ],
+    "top": {
+      "box": [
+        222.7394256591797,
+        0.1315765380859375,
+        516.0979614257812,
+        470.415771484375
+      ],
+      "confidence": 0.9189558029174805,
+      "class_id": 81
+    },
+    "raw_top": {
+      "box": [
+        222.7394256591797,
+        0.1315765380859375,
+        516.0979614257812,
+        470.415771484375
+      ],
+      "confidence": 0.9189558029174805,
+      "class_id": 81
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9335117037062,
+    "status": "wrong_class",
+    "detections": [
+      {
+        "box": [
+          222.7394256591797,
+          0.1315765380859375,
+          516.0979614257812,
+          470.415771484375
+        ],
+        "confidence": 0.9189558029174805,
+        "class_id": 81
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_7fcf46fa60454ffba497253075252ca7_left_f000279",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_7fcf46fa60454ffba497253075252ca7_left_f000279.jpg",
+    "split": "fresh_test",
+    "source_group": "7fcf46fa60454ffba497253075252ca7",
+    "truth": 39,
+    "gt_box": [
+      225,
+      0,
+      513,
+      479
+    ],
+    "top": {
+      "box": [
+        216.76275634765625,
+        1.5689239501953125,
+        515.7432250976562,
+        473.64642333984375
+      ],
+      "confidence": 0.7793680429458618,
+      "class_id": 81
+    },
+    "raw_top": {
+      "box": [
+        216.76275634765625,
+        1.5689239501953125,
+        515.7432250976562,
+        473.64642333984375
+      ],
+      "confidence": 0.7793680429458618,
+      "class_id": 81
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9498565640602047,
+    "status": "wrong_class",
+    "detections": [
+      {
+        "box": [
+          216.76275634765625,
+          1.5689239501953125,
+          515.7432250976562,
+          473.64642333984375
+        ],
+        "confidence": 0.7793680429458618,
+        "class_id": 81
+      },
+      {
+        "box": [
+          225.0216064453125,
+          3.99261474609375,
+          514.212890625,
+          480.0
+        ],
+        "confidence": 0.5618870258331299,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_36a4b81e11c6414fb1f7dc9830fe6ef7_right_f000315",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_36a4b81e11c6414fb1f7dc9830fe6ef7_right_f000315.jpg",
+    "split": "fresh_test",
+    "source_group": "36a4b81e11c6414fb1f7dc9830fe6ef7",
+    "truth": 39,
+    "gt_box": [
+      292,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        288.6236572265625,
+        2.1440582275390625,
+        637.7861328125,
+        480.0
+      ],
+      "confidence": 0.6823259592056274,
+      "class_id": 3
+    },
+    "raw_top": {
+      "box": [
+        288.6236572265625,
+        2.1440582275390625,
+        637.7861328125,
+        480.0
+      ],
+      "confidence": 0.6823259592056274,
+      "class_id": 3
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9804841719466395,
+    "status": "wrong_class",
+    "detections": [
+      {
+        "box": [
+          288.6236572265625,
+          2.1440582275390625,
+          637.7861328125,
+          480.0
+        ],
+        "confidence": 0.6823259592056274,
+        "class_id": 3
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_36a4b81e11c6414fb1f7dc9830fe6ef7_right_f000335",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_36a4b81e11c6414fb1f7dc9830fe6ef7_right_f000335.jpg",
+    "split": "fresh_test",
+    "source_group": "36a4b81e11c6414fb1f7dc9830fe6ef7",
+    "truth": 39,
+    "gt_box": [
+      288,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        289.716064453125,
+        3.3243408203125,
+        639.9061279296875,
+        480.0
+      ],
+      "confidence": 0.9738152027130127,
+      "class_id": 39
+    },
+    "raw_top": {
+      "box": [
+        289.716064453125,
+        3.3243408203125,
+        639.9061279296875,
+        480.0
+      ],
+      "confidence": 0.9738152027130127,
+      "class_id": 39
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.983634223582712,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          289.716064453125,
+          3.3243408203125,
+          639.9061279296875,
+          480.0
+        ],
+        "confidence": 0.9738152027130127,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_36a4b81e11c6414fb1f7dc9830fe6ef7_right_f000353",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_36a4b81e11c6414fb1f7dc9830fe6ef7_right_f000353.jpg",
+    "split": "fresh_test",
+    "source_group": "36a4b81e11c6414fb1f7dc9830fe6ef7",
+    "truth": 39,
+    "gt_box": [
+      285,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        288.5030517578125,
+        1.09222412109375,
+        639.6688232421875,
+        480.0
+      ],
+      "confidence": 0.988274335861206,
+      "class_id": 39
+    },
+    "raw_top": {
+      "box": [
+        288.5030517578125,
+        1.09222412109375,
+        639.6688232421875,
+        480.0
+      ],
+      "confidence": 0.988274335861206,
+      "class_id": 39
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9839542062163982,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          288.5030517578125,
+          1.09222412109375,
+          639.6688232421875,
+          480.0
+        ],
+        "confidence": 0.988274335861206,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_689b5c14b4c048de97da6f36ab6e755c_left_f000208",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_689b5c14b4c048de97da6f36ab6e755c_left_f000208.jpg",
+    "split": "fresh_test",
+    "source_group": "689b5c14b4c048de97da6f36ab6e755c",
+    "truth": 39,
+    "gt_box": [
+      171,
+      48,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        174.814697265625,
+        44.917724609375,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9605222940444946,
+      "class_id": 39
+    },
+    "raw_top": {
+      "box": [
+        174.814697265625,
+        44.917724609375,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9605222940444946,
+      "class_id": 39
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9805225068260175,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          174.814697265625,
+          44.917724609375,
+          640.0,
+          480.0
+        ],
+        "confidence": 0.9605222940444946,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_689b5c14b4c048de97da6f36ab6e755c_left_f000267",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_689b5c14b4c048de97da6f36ab6e755c_left_f000267.jpg",
+    "split": "fresh_test",
+    "source_group": "689b5c14b4c048de97da6f36ab6e755c",
+    "truth": 39,
+    "gt_box": [
+      171,
+      49,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        173.3243408203125,
+        44.98504638671875,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.962226390838623,
+      "class_id": 39
+    },
+    "raw_top": {
+      "box": [
+        173.3243408203125,
+        44.98504638671875,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.962226390838623,
+      "class_id": 39
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9815214119743222,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          173.3243408203125,
+          44.98504638671875,
+          640.0,
+          480.0
+        ],
+        "confidence": 0.962226390838623,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_689b5c14b4c048de97da6f36ab6e755c_left_f000321",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_689b5c14b4c048de97da6f36ab6e755c_left_f000321.jpg",
+    "split": "fresh_test",
+    "source_group": "689b5c14b4c048de97da6f36ab6e755c",
+    "truth": 39,
+    "gt_box": [
+      171,
+      46,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        175.46710205078125,
+        34.95011901855469,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9720122814178467,
+      "class_id": 39
+    },
+    "raw_top": {
+      "box": [
+        175.46710205078125,
+        34.95011901855469,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9720122814178467,
+      "class_id": 39
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9618313747196424,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          175.46710205078125,
+          34.95011901855469,
+          640.0,
+          480.0
+        ],
+        "confidence": 0.9720122814178467,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_b950c213b3b44a4b92a82cdef1272403_right_f000333",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_b950c213b3b44a4b92a82cdef1272403_right_f000333.jpg",
+    "split": "fresh_test",
+    "source_group": "b950c213b3b44a4b92a82cdef1272403",
+    "truth": 39,
+    "gt_box": [
+      282,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        277.6793212890625,
+        0.0,
+        639.6563720703125,
+        480.0
+      ],
+      "confidence": 0.9853783845901489,
+      "class_id": 39
+    },
+    "raw_top": {
+      "box": [
+        277.6793212890625,
+        0.0,
+        639.6563720703125,
+        480.0
+      ],
+      "confidence": 0.9853783845901489,
+      "class_id": 39
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9841956809999283,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          277.6793212890625,
+          0.0,
+          639.6563720703125,
+          480.0
+        ],
+        "confidence": 0.9853783845901489,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_b950c213b3b44a4b92a82cdef1272403_right_f000353",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_b950c213b3b44a4b92a82cdef1272403_right_f000353.jpg",
+    "split": "fresh_test",
+    "source_group": "b950c213b3b44a4b92a82cdef1272403",
+    "truth": 39,
+    "gt_box": [
+      281,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        279.3253173828125,
+        1.83026123046875,
+        639.2172241210938,
+        479.4920654296875
+      ],
+      "confidence": 0.9780725240707397,
+      "class_id": 39
+    },
+    "raw_top": {
+      "box": [
+        279.3253173828125,
+        1.83026123046875,
+        639.2172241210938,
+        479.4920654296875
+      ],
+      "confidence": 0.9780725240707397,
+      "class_id": 39
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9899451441893589,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          279.3253173828125,
+          1.83026123046875,
+          639.2172241210938,
+          479.4920654296875
+        ],
+        "confidence": 0.9780725240707397,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_b950c213b3b44a4b92a82cdef1272403_right_f000371",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_b950c213b3b44a4b92a82cdef1272403_right_f000371.jpg",
+    "split": "fresh_test",
+    "source_group": "b950c213b3b44a4b92a82cdef1272403",
+    "truth": 39,
+    "gt_box": [
+      282,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        278.6265869140625,
+        2.41339111328125,
+        639.5947265625,
+        479.8607177734375
+      ],
+      "confidence": 0.9811355471611023,
+      "class_id": 39
+    },
+    "raw_top": {
+      "box": [
+        278.6265869140625,
+        2.41339111328125,
+        639.5947265625,
+        479.8607177734375
+      ],
+      "confidence": 0.9811355471611023,
+      "class_id": 39
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9823132292754608,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          278.6265869140625,
+          2.41339111328125,
+          639.5947265625,
+          479.8607177734375
+        ],
+        "confidence": 0.9811355471611023,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_e3cdc35f75e544e5a4df6942e7cdabfe_left_f000208",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_e3cdc35f75e544e5a4df6942e7cdabfe_left_f000208.jpg",
+    "split": "fresh_test",
+    "source_group": "e3cdc35f75e544e5a4df6942e7cdabfe",
+    "truth": 42,
+    "gt_box": [
+      281,
+      116,
+      521,
+      479
+    ],
+    "top": {
+      "box": [
+        273.95758056640625,
+        115.97064208984375,
+        525.2200927734375,
+        479.90411376953125
+      ],
+      "confidence": 0.986791729927063,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        273.95758056640625,
+        115.97064208984375,
+        525.2200927734375,
+        479.90411376953125
+      ],
+      "confidence": 0.986791729927063,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9527263321272632,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          273.95758056640625,
+          115.97064208984375,
+          525.2200927734375,
+          479.90411376953125
+        ],
+        "confidence": 0.986791729927063,
+        "class_id": 42
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_e3cdc35f75e544e5a4df6942e7cdabfe_left_f000258",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_e3cdc35f75e544e5a4df6942e7cdabfe_left_f000258.jpg",
+    "split": "fresh_test",
+    "source_group": "e3cdc35f75e544e5a4df6942e7cdabfe",
+    "truth": 42,
+    "gt_box": [
+      282,
+      117,
+      521,
+      479
+    ],
+    "top": {
+      "box": [
+        274.43328857421875,
+        115.0816650390625,
+        526.7976684570312,
+        479.91094970703125
+      ],
+      "confidence": 0.9845969080924988,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        274.43328857421875,
+        115.0816650390625,
+        526.7976684570312,
+        479.91094970703125
+      ],
+      "confidence": 0.9845969080924988,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9396989112386404,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          274.43328857421875,
+          115.0816650390625,
+          526.7976684570312,
+          479.91094970703125
+        ],
+        "confidence": 0.9845969080924988,
+        "class_id": 42
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_e3cdc35f75e544e5a4df6942e7cdabfe_left_f000305",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_e3cdc35f75e544e5a4df6942e7cdabfe_left_f000305.jpg",
+    "split": "fresh_test",
+    "source_group": "e3cdc35f75e544e5a4df6942e7cdabfe",
+    "truth": 42,
+    "gt_box": [
+      282,
+      116,
+      522,
+      479
+    ],
+    "top": {
+      "box": [
+        273.72943115234375,
+        116.404541015625,
+        525.9332885742188,
+        480.0
+      ],
+      "confidence": 0.9866439700126648,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        273.72943115234375,
+        116.404541015625,
+        525.9332885742188,
+        480.0
+      ],
+      "confidence": 0.9866439700126648,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9479902056657048,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          273.72943115234375,
+          116.404541015625,
+          525.9332885742188,
+          480.0
+        ],
+        "confidence": 0.9866439700126648,
+        "class_id": 42
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_5d5f18bb91334158b0d303af625024f3_left_f000204",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5d5f18bb91334158b0d303af625024f3_left_f000204.jpg",
+    "split": "fresh_test",
+    "source_group": "5d5f18bb91334158b0d303af625024f3",
+    "truth": 42,
+    "gt_box": [
+      289,
+      53,
+      615,
+      479
+    ],
+    "top": {
+      "box": [
+        284.50067138671875,
+        59.419677734375,
+        617.3688354492188,
+        479.0040283203125
+      ],
+      "confidence": 0.9976633787155151,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        284.50067138671875,
+        59.419677734375,
+        617.3688354492188,
+        479.0040283203125
+      ],
+      "confidence": 0.9976633787155151,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9648988828630737,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          284.50067138671875,
+          59.419677734375,
+          617.3688354492188,
+          479.0040283203125
+        ],
+        "confidence": 0.9976633787155151,
+        "class_id": 42
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_5d5f18bb91334158b0d303af625024f3_left_f000258",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5d5f18bb91334158b0d303af625024f3_left_f000258.jpg",
+    "split": "fresh_test",
+    "source_group": "5d5f18bb91334158b0d303af625024f3",
+    "truth": 42,
+    "gt_box": [
+      289,
+      53,
+      615,
+      479
+    ],
+    "top": {
+      "box": [
+        284.78839111328125,
+        54.1485595703125,
+        617.72802734375,
+        479.1500244140625
+      ],
+      "confidence": 0.9978029131889343,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        284.78839111328125,
+        54.1485595703125,
+        617.72802734375,
+        479.1500244140625
+      ],
+      "confidence": 0.9978029131889343,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9762275844920506,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          284.78839111328125,
+          54.1485595703125,
+          617.72802734375,
+          479.1500244140625
+        ],
+        "confidence": 0.9978029131889343,
+        "class_id": 42
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_5d5f18bb91334158b0d303af625024f3_left_f000308",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5d5f18bb91334158b0d303af625024f3_left_f000308.jpg",
+    "split": "fresh_test",
+    "source_group": "5d5f18bb91334158b0d303af625024f3",
+    "truth": 42,
+    "gt_box": [
+      289,
+      53,
+      615,
+      479
+    ],
+    "top": {
+      "box": [
+        284.80316162109375,
+        63.75457763671875,
+        617.0528564453125,
+        479.3907470703125
+      ],
+      "confidence": 0.9968157410621643,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        284.80316162109375,
+        63.75457763671875,
+        617.0528564453125,
+        479.3907470703125
+      ],
+      "confidence": 0.9968157410621643,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9559962441656034,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          284.80316162109375,
+          63.75457763671875,
+          617.0528564453125,
+          479.3907470703125
+        ],
+        "confidence": 0.9968157410621643,
+        "class_id": 42
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_f1adeda724204239abffa935e9497511_right_f000362",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_f1adeda724204239abffa935e9497511_right_f000362.jpg",
+    "split": "fresh_test",
+    "source_group": "f1adeda724204239abffa935e9497511",
+    "truth": 42,
+    "gt_box": [
+      246,
+      115,
+      560,
+      479
+    ],
+    "top": {
+      "box": [
+        246.6170654296875,
+        115.4991455078125,
+        566.9647216796875,
+        479.6337890625
+      ],
+      "confidence": 0.9930245876312256,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        246.6170654296875,
+        115.4991455078125,
+        566.9647216796875,
+        479.6337890625
+      ],
+      "confidence": 0.9930245876312256,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9733766420229542,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          246.6170654296875,
+          115.4991455078125,
+          566.9647216796875,
+          479.6337890625
+        ],
+        "confidence": 0.9930245876312256,
+        "class_id": 42
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_f1adeda724204239abffa935e9497511_right_f000385",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_f1adeda724204239abffa935e9497511_right_f000385.jpg",
+    "split": "fresh_test",
+    "source_group": "f1adeda724204239abffa935e9497511",
+    "truth": 42,
+    "gt_box": [
+      250,
+      118,
+      560,
+      479
+    ],
+    "top": {
+      "box": [
+        248.80035400390625,
+        116.64019775390625,
+        563.45166015625,
+        479.45361328125
+      ],
+      "confidence": 0.9947406649589539,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        248.80035400390625,
+        116.64019775390625,
+        563.45166015625,
+        479.45361328125
+      ],
+      "confidence": 0.9947406649589539,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9802932664680154,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          248.80035400390625,
+          116.64019775390625,
+          563.45166015625,
+          479.45361328125
+        ],
+        "confidence": 0.9947406649589539,
+        "class_id": 42
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_19fd432d0f1b49a6bc2e6bb476852d3b_right_f000328",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_19fd432d0f1b49a6bc2e6bb476852d3b_right_f000328.jpg",
+    "split": "fresh_test",
+    "source_group": "19fd432d0f1b49a6bc2e6bb476852d3b",
+    "truth": 42,
+    "gt_box": [
+      273,
+      147,
+      504,
+      479
+    ],
+    "top": {
+      "box": [
+        277.03228759765625,
+        147.87803649902344,
+        510.96783447265625,
+        479.7000732421875
+      ],
+      "confidence": 0.5826287865638733,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        277.03228759765625,
+        147.87803649902344,
+        510.96783447265625,
+        479.7000732421875
+      ],
+      "confidence": 0.5826287865638733,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9493578852456579,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          277.03228759765625,
+          147.87803649902344,
+          510.96783447265625,
+          479.7000732421875
+        ],
+        "confidence": 0.5826287865638733,
+        "class_id": 42
+      },
+      {
+        "box": [
+          279.0389099121094,
+          148.302001953125,
+          511.2586975097656,
+          479.4608154296875
+        ],
+        "confidence": 0.49997949600219727,
+        "class_id": 39
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_19fd432d0f1b49a6bc2e6bb476852d3b_right_f000349",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_19fd432d0f1b49a6bc2e6bb476852d3b_right_f000349.jpg",
+    "split": "fresh_test",
+    "source_group": "19fd432d0f1b49a6bc2e6bb476852d3b",
+    "truth": 42,
+    "gt_box": [
+      272,
+      147,
+      504,
+      479
+    ],
+    "top": {
+      "box": [
+        277.52215576171875,
+        145.84197998046875,
+        509.67510986328125,
+        479.201416015625
+      ],
+      "confidence": 0.4529092609882355,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        277.52215576171875,
+        145.84197998046875,
+        509.67510986328125,
+        479.201416015625
+      ],
+      "confidence": 0.4529092609882355,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9490924108542491,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          277.52215576171875,
+          145.84197998046875,
+          509.67510986328125,
+          479.201416015625
+        ],
+        "confidence": 0.4529092609882355,
+        "class_id": 42
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_19fd432d0f1b49a6bc2e6bb476852d3b_right_f000368",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_19fd432d0f1b49a6bc2e6bb476852d3b_right_f000368.jpg",
+    "split": "fresh_test",
+    "source_group": "19fd432d0f1b49a6bc2e6bb476852d3b",
+    "truth": 42,
+    "gt_box": [
+      272,
+      148,
+      504,
+      479
+    ],
+    "top": {
+      "box": [
+        274.55950927734375,
+        146.90472412109375,
+        506.96685791015625,
+        479.4884033203125
+      ],
+      "confidence": 0.9694027900695801,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        274.55950927734375,
+        146.90472412109375,
+        506.96685791015625,
+        479.4884033203125
+      ],
+      "confidence": 0.9694027900695801,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9718808869747103,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          274.55950927734375,
+          146.90472412109375,
+          506.96685791015625,
+          479.4884033203125
+        ],
+        "confidence": 0.9694027900695801,
+        "class_id": 42
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_eff3ff8959f646d7923d0e8adc32290d_right_f000317",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_eff3ff8959f646d7923d0e8adc32290d_right_f000317.jpg",
+    "split": "fresh_test",
+    "source_group": "eff3ff8959f646d7923d0e8adc32290d",
+    "truth": 42,
+    "gt_box": [
+      251,
+      103,
+      560,
+      479
+    ],
+    "top": {
+      "box": [
+        249.08837890625,
+        31.753173828125,
+        606.4959106445312,
+        479.62615966796875
+      ],
+      "confidence": 0.40882864594459534,
+      "class_id": 3
+    },
+    "raw_top": {
+      "box": [
+        249.08837890625,
+        31.753173828125,
+        606.4959106445312,
+        479.62615966796875
+      ],
+      "confidence": 0.40882864594459534,
+      "class_id": 3
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.7258180362280824,
+    "status": "wrong_class",
+    "detections": [
+      {
+        "box": [
+          249.08837890625,
+          31.753173828125,
+          606.4959106445312,
+          479.62615966796875
+        ],
+        "confidence": 0.40882864594459534,
+        "class_id": 3
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_eff3ff8959f646d7923d0e8adc32290d_right_f000336",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_eff3ff8959f646d7923d0e8adc32290d_right_f000336.jpg",
+    "split": "fresh_test",
+    "source_group": "eff3ff8959f646d7923d0e8adc32290d",
+    "truth": 42,
+    "gt_box": [
+      250,
+      104,
+      560,
+      479
+    ],
+    "top": {
+      "box": [
+        249.20599365234375,
+        98.54217529296875,
+        562.9567260742188,
+        479.57989501953125
+      ],
+      "confidence": 0.9954989552497864,
+      "class_id": 42
+    },
+    "raw_top": {
+      "box": [
+        249.20599365234375,
+        98.54217529296875,
+        562.9567260742188,
+        479.57989501953125
+      ],
+      "confidence": 0.9954989552497864,
+      "class_id": 42
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9723894621590966,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          249.20599365234375,
+          98.54217529296875,
+          562.9567260742188,
+          479.57989501953125
+        ],
+        "confidence": 0.9954989552497864,
+        "class_id": 42
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": false
+  },
+  {
+    "frame_id": "clear5_83feaf17310a486ca7b5ec16ef069ef2_left_f000263",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_83feaf17310a486ca7b5ec16ef069ef2_left_f000263.jpg",
+    "split": "fresh_test",
+    "source_group": "83feaf17310a486ca7b5ec16ef069ef2",
+    "truth": 43,
+    "gt_box": [
+      231,
+      107,
+      610,
+      479
+    ],
+    "top": {
+      "box": [
+        238.86878967285156,
+        104.59611511230469,
+        610.963134765625,
+        480.0
+      ],
+      "confidence": 0.8026726245880127,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        238.86878967285156,
+        104.59611511230469,
+        610.963134765625,
+        480.0
+      ],
+      "confidence": 0.8026726245880127,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9680811222064255,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          238.86878967285156,
+          104.59611511230469,
+          610.963134765625,
+          480.0
+        ],
+        "confidence": 0.8026726245880127,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_83feaf17310a486ca7b5ec16ef069ef2_left_f000331",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_83feaf17310a486ca7b5ec16ef069ef2_left_f000331.jpg",
+    "split": "fresh_test",
+    "source_group": "83feaf17310a486ca7b5ec16ef069ef2",
+    "truth": 43,
+    "gt_box": [
+      231,
+      107,
+      610,
+      479
+    ],
+    "top": {
+      "box": [
+        230.70314025878906,
+        103.47296142578125,
+        613.7432861328125,
+        480.0
+      ],
+      "confidence": 0.6491056680679321,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        230.70314025878906,
+        103.47296142578125,
+        613.7432861328125,
+        480.0
+      ],
+      "confidence": 0.6491056680679321,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9775560935043942,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          230.70314025878906,
+          103.47296142578125,
+          613.7432861328125,
+          480.0
+        ],
+        "confidence": 0.6491056680679321,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_83feaf17310a486ca7b5ec16ef069ef2_left_f000394",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_83feaf17310a486ca7b5ec16ef069ef2_left_f000394.jpg",
+    "split": "fresh_test",
+    "source_group": "83feaf17310a486ca7b5ec16ef069ef2",
+    "truth": 43,
+    "gt_box": [
+      231,
+      107,
+      610,
+      479
+    ],
+    "top": {
+      "box": [
+        234.363037109375,
+        104.15769958496094,
+        610.7152709960938,
+        480.0
+      ],
+      "confidence": 0.7865630984306335,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        234.363037109375,
+        104.15769958496094,
+        610.7152709960938,
+        480.0
+      ],
+      "confidence": 0.7865630984306335,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9792348558505585,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          234.363037109375,
+          104.15769958496094,
+          610.7152709960938,
+          480.0
+        ],
+        "confidence": 0.7865630984306335,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_31644848ceb040e89afb9bf160bd6f53_left_f000187",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_31644848ceb040e89afb9bf160bd6f53_left_f000187.jpg",
+    "split": "fresh_test",
+    "source_group": "31644848ceb040e89afb9bf160bd6f53",
+    "truth": 43,
+    "gt_box": [
+      280,
+      54,
+      599,
+      479
+    ],
+    "top": {
+      "box": [
+        279.7615966796875,
+        55.35955810546875,
+        598.22265625,
+        480.0
+      ],
+      "confidence": 0.9191462993621826,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        279.7615966796875,
+        55.35955810546875,
+        598.22265625,
+        480.0
+      ],
+      "confidence": 0.9191462993621826,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9913050013411998,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          279.7615966796875,
+          55.35955810546875,
+          598.22265625,
+          480.0
+        ],
+        "confidence": 0.9191462993621826,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_31644848ceb040e89afb9bf160bd6f53_left_f000238",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_31644848ceb040e89afb9bf160bd6f53_left_f000238.jpg",
+    "split": "fresh_test",
+    "source_group": "31644848ceb040e89afb9bf160bd6f53",
+    "truth": 43,
+    "gt_box": [
+      280,
+      55,
+      599,
+      479
+    ],
+    "top": {
+      "box": [
+        280.441162109375,
+        56.6182861328125,
+        599.1474609375,
+        479.78851318359375
+      ],
+      "confidence": 0.9293352365493774,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        280.441162109375,
+        56.6182861328125,
+        599.1474609375,
+        479.78851318359375
+      ],
+      "confidence": 0.9293352365493774,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9925045062529826,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          280.441162109375,
+          56.6182861328125,
+          599.1474609375,
+          479.78851318359375
+        ],
+        "confidence": 0.9293352365493774,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_31644848ceb040e89afb9bf160bd6f53_left_f000285",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_31644848ceb040e89afb9bf160bd6f53_left_f000285.jpg",
+    "split": "fresh_test",
+    "source_group": "31644848ceb040e89afb9bf160bd6f53",
+    "truth": 43,
+    "gt_box": [
+      280,
+      55,
+      599,
+      479
+    ],
+    "top": {
+      "box": [
+        280.11932373046875,
+        59.315673828125,
+        597.83056640625,
+        480.0
+      ],
+      "confidence": 0.9226446747779846,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        280.11932373046875,
+        59.315673828125,
+        597.83056640625,
+        480.0
+      ],
+      "confidence": 0.9226446747779846,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.983512419756207,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          280.11932373046875,
+          59.315673828125,
+          597.83056640625,
+          480.0
+        ],
+        "confidence": 0.9226446747779846,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_6920fd6851fb4e5d9b5520d0e904ef17_right_f000276",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_6920fd6851fb4e5d9b5520d0e904ef17_right_f000276.jpg",
+    "split": "fresh_test",
+    "source_group": "6920fd6851fb4e5d9b5520d0e904ef17",
+    "truth": 43,
+    "gt_box": [
+      302,
+      0,
+      619,
+      480
+    ],
+    "top": {
+      "box": [
+        293.823974609375,
+        0.40093994140625,
+        639.1669311523438,
+        480.0
+      ],
+      "confidence": 0.974043071269989,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        293.823974609375,
+        0.40093994140625,
+        639.1669311523438,
+        480.0
+      ],
+      "confidence": 0.974043071269989,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9172242303630647,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          293.823974609375,
+          0.40093994140625,
+          639.1669311523438,
+          480.0
+        ],
+        "confidence": 0.974043071269989,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_6920fd6851fb4e5d9b5520d0e904ef17_right_f000292",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_6920fd6851fb4e5d9b5520d0e904ef17_right_f000292.jpg",
+    "split": "fresh_test",
+    "source_group": "6920fd6851fb4e5d9b5520d0e904ef17",
+    "truth": 43,
+    "gt_box": [
+      303,
+      0,
+      619,
+      480
+    ],
+    "top": {
+      "box": [
+        291.35101318359375,
+        0.0,
+        638.5330200195312,
+        480.0
+      ],
+      "confidence": 0.8884245753288269,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        291.35101318359375,
+        0.0,
+        638.5330200195312,
+        480.0
+      ],
+      "confidence": 0.8884245753288269,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9101854179595356,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          291.35101318359375,
+          0.0,
+          638.5330200195312,
+          480.0
+        ],
+        "confidence": 0.8884245753288269,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_6920fd6851fb4e5d9b5520d0e904ef17_right_f000307",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_6920fd6851fb4e5d9b5520d0e904ef17_right_f000307.jpg",
+    "split": "fresh_test",
+    "source_group": "6920fd6851fb4e5d9b5520d0e904ef17",
+    "truth": 43,
+    "gt_box": [
+      303,
+      0,
+      620,
+      480
+    ],
+    "top": {
+      "box": [
+        294.96795654296875,
+        0.0,
+        631.1399536132812,
+        480.0
+      ],
+      "confidence": 0.9031234383583069,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        294.96795654296875,
+        0.0,
+        631.1399536132812,
+        480.0
+      ],
+      "confidence": 0.9031234383583069,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9429696785056594,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          294.96795654296875,
+          0.0,
+          631.1399536132812,
+          480.0
+        ],
+        "confidence": 0.9031234383583069,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_84efacc8fba44a54a5a3c35e24c1e774_left_f000231",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_84efacc8fba44a54a5a3c35e24c1e774_left_f000231.jpg",
+    "split": "fresh_test",
+    "source_group": "84efacc8fba44a54a5a3c35e24c1e774",
+    "truth": 43,
+    "gt_box": [
+      282,
+      106,
+      515,
+      480
+    ],
+    "top": {
+      "box": [
+        280.931640625,
+        106.17626953125,
+        516.834228515625,
+        480.0
+      ],
+      "confidence": 0.9368810653686523,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        280.931640625,
+        106.17626953125,
+        516.834228515625,
+        480.0
+      ],
+      "confidence": 0.9368810653686523,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.987236035269142,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          280.931640625,
+          106.17626953125,
+          516.834228515625,
+          480.0
+        ],
+        "confidence": 0.9368810653686523,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_84efacc8fba44a54a5a3c35e24c1e774_left_f000292",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_84efacc8fba44a54a5a3c35e24c1e774_left_f000292.jpg",
+    "split": "fresh_test",
+    "source_group": "84efacc8fba44a54a5a3c35e24c1e774",
+    "truth": 43,
+    "gt_box": [
+      282,
+      107,
+      515,
+      480
+    ],
+    "top": {
+      "box": [
+        279.98394775390625,
+        106.2138671875,
+        516.2883911132812,
+        480.0
+      ],
+      "confidence": 0.8943318128585815,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        279.98394775390625,
+        106.2138671875,
+        516.2883911132812,
+        480.0
+      ],
+      "confidence": 0.8943318128585815,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9839424089320993,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          279.98394775390625,
+          106.2138671875,
+          516.2883911132812,
+          480.0
+        ],
+        "confidence": 0.8943318128585815,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_84efacc8fba44a54a5a3c35e24c1e774_left_f000348",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_84efacc8fba44a54a5a3c35e24c1e774_left_f000348.jpg",
+    "split": "fresh_test",
+    "source_group": "84efacc8fba44a54a5a3c35e24c1e774",
+    "truth": 43,
+    "gt_box": [
+      282,
+      108,
+      515,
+      480
+    ],
+    "top": {
+      "box": [
+        279.938720703125,
+        106.63201904296875,
+        517.19189453125,
+        480.0
+      ],
+      "confidence": 0.9512987732887268,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        279.938720703125,
+        106.63201904296875,
+        517.19189453125,
+        480.0
+      ],
+      "confidence": 0.9512987732887268,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9784750559713503,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          279.938720703125,
+          106.63201904296875,
+          517.19189453125,
+          480.0
+        ],
+        "confidence": 0.9512987732887268,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_5e09e57d23b448f8a70cb378bee9c1a2_right_f000340",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5e09e57d23b448f8a70cb378bee9c1a2_right_f000340.jpg",
+    "split": "fresh_test",
+    "source_group": "5e09e57d23b448f8a70cb378bee9c1a2",
+    "truth": 43,
+    "gt_box": [
+      294,
+      18,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        296.55438232421875,
+        0.0,
+        639.8294677734375,
+        480.0
+      ],
+      "confidence": 0.5167633295059204,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        296.55438232421875,
+        0.0,
+        639.8294677734375,
+        480.0
+      ],
+      "confidence": 0.5167633295059204,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9512973760116398,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          296.55438232421875,
+          0.0,
+          639.8294677734375,
+          480.0
+        ],
+        "confidence": 0.5167633295059204,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_5e09e57d23b448f8a70cb378bee9c1a2_right_f000364",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5e09e57d23b448f8a70cb378bee9c1a2_right_f000364.jpg",
+    "split": "fresh_test",
+    "source_group": "5e09e57d23b448f8a70cb378bee9c1a2",
+    "truth": 43,
+    "gt_box": [
+      294,
+      19,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        261.74249267578125,
+        0.6060791015625,
+        639.2940673828125,
+        480.0
+      ],
+      "confidence": 0.5618553161621094,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        261.74249267578125,
+        0.6060791015625,
+        639.2940673828125,
+        480.0
+      ],
+      "confidence": 0.5618553161621094,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.8768152976026069,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          261.74249267578125,
+          0.6060791015625,
+          639.2940673828125,
+          480.0
+        ],
+        "confidence": 0.5618553161621094,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_5e09e57d23b448f8a70cb378bee9c1a2_right_f000386",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5e09e57d23b448f8a70cb378bee9c1a2_right_f000386.jpg",
+    "split": "fresh_test",
+    "source_group": "5e09e57d23b448f8a70cb378bee9c1a2",
+    "truth": 43,
+    "gt_box": [
+      294,
+      19,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        298.67449951171875,
+        0.7801971435546875,
+        639.3084106445312,
+        480.0
+      ],
+      "confidence": 0.9777399897575378,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        298.67449951171875,
+        0.7801971435546875,
+        639.3084106445312,
+        480.0
+      ],
+      "confidence": 0.9777399897575378,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9465558969880451,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          298.67449951171875,
+          0.7801971435546875,
+          639.3084106445312,
+          480.0
+        ],
+        "confidence": 0.9777399897575378,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_d238dd14292f4f2b896487a395a9f29b_left_f000254",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_d238dd14292f4f2b896487a395a9f29b_left_f000254.jpg",
+    "split": "fresh_test",
+    "source_group": "d238dd14292f4f2b896487a395a9f29b",
+    "truth": 43,
+    "gt_box": [
+      242,
+      134,
+      608,
+      479
+    ],
+    "top": {
+      "box": [
+        236.48455810546875,
+        128.5819091796875,
+        607.4133911132812,
+        480.0
+      ],
+      "confidence": 0.7559816241264343,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        236.48455810546875,
+        128.5819091796875,
+        607.4133911132812,
+        480.0
+      ],
+      "confidence": 0.7559816241264343,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9656396568251706,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          236.48455810546875,
+          128.5819091796875,
+          607.4133911132812,
+          480.0
+        ],
+        "confidence": 0.7559816241264343,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_d238dd14292f4f2b896487a395a9f29b_left_f000315",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_d238dd14292f4f2b896487a395a9f29b_left_f000315.jpg",
+    "split": "fresh_test",
+    "source_group": "d238dd14292f4f2b896487a395a9f29b",
+    "truth": 43,
+    "gt_box": [
+      243,
+      134,
+      608,
+      479
+    ],
+    "top": {
+      "box": [
+        239.93487548828125,
+        126.46397399902344,
+        609.8456420898438,
+        480.0
+      ],
+      "confidence": 0.8551491498947144,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        239.93487548828125,
+        126.46397399902344,
+        609.8456420898438,
+        480.0
+      ],
+      "confidence": 0.8551491498947144,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9629002770195206,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          239.93487548828125,
+          126.46397399902344,
+          609.8456420898438,
+          480.0
+        ],
+        "confidence": 0.8551491498947144,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_d238dd14292f4f2b896487a395a9f29b_left_f000372",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_d238dd14292f4f2b896487a395a9f29b_left_f000372.jpg",
+    "split": "fresh_test",
+    "source_group": "d238dd14292f4f2b896487a395a9f29b",
+    "truth": 43,
+    "gt_box": [
+      242,
+      134,
+      608,
+      479
+    ],
+    "top": {
+      "box": [
+        234.1710205078125,
+        127.02899169921875,
+        605.6465454101562,
+        480.0
+      ],
+      "confidence": 0.6765334606170654,
+      "class_id": 43
+    },
+    "raw_top": {
+      "box": [
+        234.1710205078125,
+        127.02899169921875,
+        605.6465454101562,
+        480.0
+      ],
+      "confidence": 0.6765334606170654,
+      "class_id": 43
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9509294738190922,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          234.1710205078125,
+          127.02899169921875,
+          605.6465454101562,
+          480.0
+        ],
+        "confidence": 0.6765334606170654,
+        "class_id": 43
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_f52b7ed622a74343b272b464b836be18_right_f000301",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_f52b7ed622a74343b272b464b836be18_right_f000301.jpg",
+    "split": "fresh_test",
+    "source_group": "f52b7ed622a74343b272b464b836be18",
+    "truth": 44,
+    "gt_box": [
+      242,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        233.85565185546875,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9776244163513184,
+      "class_id": 44
+    },
+    "raw_top": {
+      "box": [
+        233.85565185546875,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9776244163513184,
+      "class_id": 44
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9754485529013981,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          233.85565185546875,
+          0.0,
+          640.0,
+          480.0
+        ],
+        "confidence": 0.9776244163513184,
+        "class_id": 44
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_f52b7ed622a74343b272b464b836be18_right_f000319",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_f52b7ed622a74343b272b464b836be18_right_f000319.jpg",
+    "split": "fresh_test",
+    "source_group": "f52b7ed622a74343b272b464b836be18",
+    "truth": 44,
+    "gt_box": [
+      242,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        233.9671630859375,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9765784740447998,
+      "class_id": 44
+    },
+    "raw_top": {
+      "box": [
+        233.9671630859375,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9765784740447998,
+      "class_id": 44
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9757164461812119,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          233.9671630859375,
+          0.0,
+          640.0,
+          480.0
+        ],
+        "confidence": 0.9765784740447998,
+        "class_id": 44
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_f52b7ed622a74343b272b464b836be18_right_f000335",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_f52b7ed622a74343b272b464b836be18_right_f000335.jpg",
+    "split": "fresh_test",
+    "source_group": "f52b7ed622a74343b272b464b836be18",
+    "truth": 44,
+    "gt_box": [
+      242,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        238.7530059814453,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9768889546394348,
+      "class_id": 44
+    },
+    "raw_top": {
+      "box": [
+        238.7530059814453,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.9768889546394348,
+      "class_id": 44
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9873542296203335,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          238.7530059814453,
+          0.0,
+          640.0,
+          480.0
+        ],
+        "confidence": 0.9768889546394348,
+        "class_id": 44
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_6e5dbae23699489e83d4e37c707db027_right_f000304",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_6e5dbae23699489e83d4e37c707db027_right_f000304.jpg",
+    "split": "fresh_test",
+    "source_group": "6e5dbae23699489e83d4e37c707db027",
+    "truth": 44,
+    "gt_box": [
+      89,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        259.71075439453125,
+        0.0,
+        638.97607421875,
+        480.0
+      ],
+      "confidence": 0.9706993103027344,
+      "class_id": 44
+    },
+    "raw_top": {
+      "box": [
+        259.71075439453125,
+        0.0,
+        638.97607421875,
+        480.0
+      ],
+      "confidence": 0.9706993103027344,
+      "class_id": 44
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.6885820190401353,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          259.71075439453125,
+          0.0,
+          638.97607421875,
+          480.0
+        ],
+        "confidence": 0.9706993103027344,
+        "class_id": 44
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_6e5dbae23699489e83d4e37c707db027_right_f000321",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_6e5dbae23699489e83d4e37c707db027_right_f000321.jpg",
+    "split": "fresh_test",
+    "source_group": "6e5dbae23699489e83d4e37c707db027",
+    "truth": 44,
+    "gt_box": [
+      137,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        207.412353515625,
+        0.0,
+        639.8439331054688,
+        479.9466552734375
+      ],
+      "confidence": 0.8893799781799316,
+      "class_id": 44
+    },
+    "raw_top": {
+      "box": [
+        207.412353515625,
+        0.0,
+        639.8439331054688,
+        479.9466552734375
+      ],
+      "confidence": 0.8893799781799316,
+      "class_id": 44
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.8568371750354107,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          207.412353515625,
+          0.0,
+          639.8439331054688,
+          479.9466552734375
+        ],
+        "confidence": 0.8893799781799316,
+        "class_id": 44
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_6e5dbae23699489e83d4e37c707db027_right_f000338",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_6e5dbae23699489e83d4e37c707db027_right_f000338.jpg",
+    "split": "fresh_test",
+    "source_group": "6e5dbae23699489e83d4e37c707db027",
+    "truth": 44,
+    "gt_box": [
+      198,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        210.90521240234375,
+        0.0,
+        639.1904296875,
+        480.0
+      ],
+      "confidence": 0.9529407620429993,
+      "class_id": 44
+    },
+    "raw_top": {
+      "box": [
+        210.90521240234375,
+        0.0,
+        639.1904296875,
+        480.0
+      ],
+      "confidence": 0.9529407620429993,
+      "class_id": 44
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9683549999386731,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          210.90521240234375,
+          0.0,
+          639.1904296875,
+          480.0
+        ],
+        "confidence": 0.9529407620429993,
+        "class_id": 44
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_b6c62d24a449494cbe5b4449cc650182_right_f000312",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_b6c62d24a449494cbe5b4449cc650182_right_f000312.jpg",
+    "split": "fresh_test",
+    "source_group": "b6c62d24a449494cbe5b4449cc650182",
+    "truth": 44,
+    "gt_box": [
+      211,
+      0,
+      521,
+      479
+    ],
+    "top": null,
+    "raw_top": null,
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": null,
+    "status": "miss",
+    "detections": [],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_b6c62d24a449494cbe5b4449cc650182_right_f000326",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_b6c62d24a449494cbe5b4449cc650182_right_f000326.jpg",
+    "split": "fresh_test",
+    "source_group": "b6c62d24a449494cbe5b4449cc650182",
+    "truth": 44,
+    "gt_box": [
+      216,
+      0,
+      530,
+      479
+    ],
+    "top": null,
+    "raw_top": null,
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": null,
+    "status": "miss",
+    "detections": [],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_b6c62d24a449494cbe5b4449cc650182_right_f000339",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_b6c62d24a449494cbe5b4449cc650182_right_f000339.jpg",
+    "split": "fresh_test",
+    "source_group": "b6c62d24a449494cbe5b4449cc650182",
+    "truth": 44,
+    "gt_box": [
+      203,
+      0,
+      523,
+      479
+    ],
+    "top": null,
+    "raw_top": null,
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": null,
+    "status": "miss",
+    "detections": [],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_b6262243e006498abf2c151abf6912b1_right_f000330",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_b6262243e006498abf2c151abf6912b1_right_f000330.jpg",
+    "split": "fresh_test",
+    "source_group": "b6262243e006498abf2c151abf6912b1",
+    "truth": 44,
+    "gt_box": [
+      78,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        194.80982971191406,
+        0.0,
+        639.792236328125,
+        479.91259765625
+      ],
+      "confidence": 0.6051226854324341,
+      "class_id": 44
+    },
+    "raw_top": {
+      "box": [
+        194.80982971191406,
+        0.0,
+        639.792236328125,
+        479.91259765625
+      ],
+      "confidence": 0.6051226854324341,
+      "class_id": 44
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.78947488978602,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          194.80982971191406,
+          0.0,
+          639.792236328125,
+          479.91259765625
+        ],
+        "confidence": 0.6051226854324341,
+        "class_id": 44
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_b27e4f7ac8c04c569d144b4c16037759_left_f000227",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_b27e4f7ac8c04c569d144b4c16037759_left_f000227.jpg",
+    "split": "fresh_test",
+    "source_group": "b27e4f7ac8c04c569d144b4c16037759",
+    "truth": 45,
+    "gt_box": [
+      287,
+      0,
+      598,
+      479
+    ],
+    "top": {
+      "box": [
+        285.93682861328125,
+        0.5885009765625,
+        599.220458984375,
+        480.0
+      ],
+      "confidence": 0.9362177848815918,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        285.93682861328125,
+        0.5885009765625,
+        599.220458984375,
+        480.0
+      ],
+      "confidence": 0.9362177848815918,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.989434250437589,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          285.93682861328125,
+          0.5885009765625,
+          599.220458984375,
+          480.0
+        ],
+        "confidence": 0.9362177848815918,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_b27e4f7ac8c04c569d144b4c16037759_left_f000286",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_b27e4f7ac8c04c569d144b4c16037759_left_f000286.jpg",
+    "split": "fresh_test",
+    "source_group": "b27e4f7ac8c04c569d144b4c16037759",
+    "truth": 45,
+    "gt_box": [
+      287,
+      0,
+      598,
+      479
+    ],
+    "top": {
+      "box": [
+        286.17034912109375,
+        0.5526123046875,
+        599.2633056640625,
+        480.0
+      ],
+      "confidence": 0.9347371459007263,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        286.17034912109375,
+        0.5526123046875,
+        599.2633056640625,
+        480.0
+      ],
+      "confidence": 0.9347371459007263,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9901098567423593,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          286.17034912109375,
+          0.5526123046875,
+          599.2633056640625,
+          480.0
+        ],
+        "confidence": 0.9347371459007263,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_b27e4f7ac8c04c569d144b4c16037759_left_f000341",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_b27e4f7ac8c04c569d144b4c16037759_left_f000341.jpg",
+    "split": "fresh_test",
+    "source_group": "b27e4f7ac8c04c569d144b4c16037759",
+    "truth": 45,
+    "gt_box": [
+      288,
+      0,
+      598,
+      479
+    ],
+    "top": {
+      "box": [
+        285.99072265625,
+        0.5303955078125,
+        596.171142578125,
+        480.0
+      ],
+      "confidence": 0.946993887424469,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        285.99072265625,
+        0.5303955078125,
+        596.171142578125,
+        480.0
+      ],
+      "confidence": 0.946993887424469,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9845685777249814,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          285.99072265625,
+          0.5303955078125,
+          596.171142578125,
+          480.0
+        ],
+        "confidence": 0.946993887424469,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_562f2fafba5343e589cc9a73ed2d4690_right_f000334",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_562f2fafba5343e589cc9a73ed2d4690_right_f000334.jpg",
+    "split": "fresh_test",
+    "source_group": "562f2fafba5343e589cc9a73ed2d4690",
+    "truth": 45,
+    "gt_box": [
+      307,
+      0,
+      494,
+      479
+    ],
+    "top": {
+      "box": [
+        303.1640625,
+        0.470703125,
+        498.314453125,
+        477.7801513671875
+      ],
+      "confidence": 0.9223875999450684,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        303.1640625,
+        0.470703125,
+        498.314453125,
+        477.7801513671875
+      ],
+      "confidence": 0.9223875999450684,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9549941688258038,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          303.1640625,
+          0.470703125,
+          498.314453125,
+          477.7801513671875
+        ],
+        "confidence": 0.9223875999450684,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_562f2fafba5343e589cc9a73ed2d4690_right_f000351",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_562f2fafba5343e589cc9a73ed2d4690_right_f000351.jpg",
+    "split": "fresh_test",
+    "source_group": "562f2fafba5343e589cc9a73ed2d4690",
+    "truth": 45,
+    "gt_box": [
+      307,
+      0,
+      494,
+      479
+    ],
+    "top": {
+      "box": [
+        304.06298828125,
+        0.3593902587890625,
+        498.3687744140625,
+        480.0
+      ],
+      "confidence": 0.9509263038635254,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        304.06298828125,
+        0.3593902587890625,
+        498.3687744140625,
+        480.0
+      ],
+      "confidence": 0.9509263038635254,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.959702011709224,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          304.06298828125,
+          0.3593902587890625,
+          498.3687744140625,
+          480.0
+        ],
+        "confidence": 0.9509263038635254,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_5970913c58a44856b85d9a54455a12a2_right_f000266",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5970913c58a44856b85d9a54455a12a2_right_f000266.jpg",
+    "split": "fresh_test",
+    "source_group": "5970913c58a44856b85d9a54455a12a2",
+    "truth": 45,
+    "gt_box": [
+      307,
+      0,
+      490,
+      479
+    ],
+    "top": {
+      "box": [
+        302.7940673828125,
+        0.0,
+        640.0,
+        479.71429443359375
+      ],
+      "confidence": 0.900341808795929,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        302.7940673828125,
+        0.0,
+        640.0,
+        479.71429443359375
+      ],
+      "confidence": 0.900341808795929,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.54188700548449,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          302.7940673828125,
+          0.0,
+          640.0,
+          479.71429443359375
+        ],
+        "confidence": 0.900341808795929,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_5970913c58a44856b85d9a54455a12a2_right_f000282",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5970913c58a44856b85d9a54455a12a2_right_f000282.jpg",
+    "split": "fresh_test",
+    "source_group": "5970913c58a44856b85d9a54455a12a2",
+    "truth": 45,
+    "gt_box": [
+      306,
+      0,
+      491,
+      479
+    ],
+    "top": {
+      "box": [
+        300.9664306640625,
+        0.0,
+        640.0,
+        479.9656982421875
+      ],
+      "confidence": 0.7998185157775879,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        300.9664306640625,
+        0.0,
+        640.0,
+        479.9656982421875
+      ],
+      "confidence": 0.7998185157775879,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.54457078561375,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          300.9664306640625,
+          0.0,
+          640.0,
+          479.9656982421875
+        ],
+        "confidence": 0.7998185157775879,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_5970913c58a44856b85d9a54455a12a2_right_f000297",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5970913c58a44856b85d9a54455a12a2_right_f000297.jpg",
+    "split": "fresh_test",
+    "source_group": "5970913c58a44856b85d9a54455a12a2",
+    "truth": 45,
+    "gt_box": [
+      306,
+      0,
+      492,
+      479
+    ],
+    "top": {
+      "box": [
+        304.0802001953125,
+        0.0,
+        494.60369873046875,
+        480.0
+      ],
+      "confidence": 0.9258718490600586,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        304.0802001953125,
+        0.0,
+        494.60369873046875,
+        480.0
+      ],
+      "confidence": 0.9258718490600586,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9742236596907122,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          304.0802001953125,
+          0.0,
+          494.60369873046875,
+          480.0
+        ],
+        "confidence": 0.9258718490600586,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_ca564f8fd70c4f309625cddcf829a995_right_f000261",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_ca564f8fd70c4f309625cddcf829a995_right_f000261.jpg",
+    "split": "fresh_test",
+    "source_group": "ca564f8fd70c4f309625cddcf829a995",
+    "truth": 45,
+    "gt_box": [
+      305,
+      0,
+      552,
+      479
+    ],
+    "top": {
+      "box": [
+        300.452880859375,
+        0.0,
+        637.8380126953125,
+        480.0
+      ],
+      "confidence": 0.8679140210151672,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        300.452880859375,
+        0.0,
+        637.8380126953125,
+        480.0
+      ],
+      "confidence": 0.8679140210151672,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.7305758120560133,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          300.452880859375,
+          0.0,
+          637.8380126953125,
+          480.0
+        ],
+        "confidence": 0.8679140210151672,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_ca564f8fd70c4f309625cddcf829a995_right_f000276",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_ca564f8fd70c4f309625cddcf829a995_right_f000276.jpg",
+    "split": "fresh_test",
+    "source_group": "ca564f8fd70c4f309625cddcf829a995",
+    "truth": 45,
+    "gt_box": [
+      305,
+      0,
+      552,
+      479
+    ],
+    "top": {
+      "box": [
+        301.10223388671875,
+        0.0,
+        615.81005859375,
+        480.0
+      ],
+      "confidence": 0.7668998837471008,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        301.10223388671875,
+        0.0,
+        615.81005859375,
+        480.0
+      ],
+      "confidence": 0.7668998837471008,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.7832198544669933,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          301.10223388671875,
+          0.0,
+          615.81005859375,
+          480.0
+        ],
+        "confidence": 0.7668998837471008,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_ca564f8fd70c4f309625cddcf829a995_right_f000291",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_ca564f8fd70c4f309625cddcf829a995_right_f000291.jpg",
+    "split": "fresh_test",
+    "source_group": "ca564f8fd70c4f309625cddcf829a995",
+    "truth": 45,
+    "gt_box": [
+      305,
+      0,
+      552,
+      479
+    ],
+    "top": {
+      "box": [
+        303.013427734375,
+        0.818603515625,
+        556.0787353515625,
+        480.0
+      ],
+      "confidence": 0.9472628235816956,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        303.013427734375,
+        0.818603515625,
+        556.0787353515625,
+        480.0
+      ],
+      "confidence": 0.9472628235816956,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.97237443339169,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          303.013427734375,
+          0.818603515625,
+          556.0787353515625,
+          480.0
+        ],
+        "confidence": 0.9472628235816956,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_ccab4a150b654d7bb8cda2bcfd0858bb_right_f000369",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_ccab4a150b654d7bb8cda2bcfd0858bb_right_f000369.jpg",
+    "split": "fresh_test",
+    "source_group": "ccab4a150b654d7bb8cda2bcfd0858bb",
+    "truth": 45,
+    "gt_box": [
+      303,
+      0,
+      550,
+      479
+    ],
+    "top": {
+      "box": [
+        294.31121826171875,
+        0.0,
+        639.2113647460938,
+        479.930419921875
+      ],
+      "confidence": 0.9016215801239014,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        294.31121826171875,
+        0.0,
+        639.2113647460938,
+        479.930419921875
+      ],
+      "confidence": 0.9016215801239014,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.7147609373754872,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          294.31121826171875,
+          0.0,
+          639.2113647460938,
+          479.930419921875
+        ],
+        "confidence": 0.9016215801239014,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_ccab4a150b654d7bb8cda2bcfd0858bb_right_f000387",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_ccab4a150b654d7bb8cda2bcfd0858bb_right_f000387.jpg",
+    "split": "fresh_test",
+    "source_group": "ccab4a150b654d7bb8cda2bcfd0858bb",
+    "truth": 45,
+    "gt_box": [
+      299,
+      0,
+      553,
+      479
+    ],
+    "top": {
+      "box": [
+        296.43731689453125,
+        0.0,
+        560.28125,
+        480.0
+      ],
+      "confidence": 0.9388473033905029,
+      "class_id": 45
+    },
+    "raw_top": {
+      "box": [
+        296.43731689453125,
+        0.0,
+        560.28125,
+        480.0
+      ],
+      "confidence": 0.9388473033905029,
+      "class_id": 45
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9606847136864395,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          296.43731689453125,
+          0.0,
+          560.28125,
+          480.0
+        ],
+        "confidence": 0.9388473033905029,
+        "class_id": 45
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_4fc65a7307ed44c8bd2c67d09afa024d_left_f000108",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_4fc65a7307ed44c8bd2c67d09afa024d_left_f000108.jpg",
+    "split": "fresh_test",
+    "source_group": "4fc65a7307ed44c8bd2c67d09afa024d",
+    "truth": 49,
+    "gt_box": [
+      219,
+      0,
+      622,
+      480
+    ],
+    "top": {
+      "box": [
+        215.60931396484375,
+        0.0,
+        611.1036987304688,
+        479.9638671875
+      ],
+      "confidence": 0.9673908948898315,
+      "class_id": 49
+    },
+    "raw_top": {
+      "box": [
+        215.60931396484375,
+        0.0,
+        611.1036987304688,
+        479.9638671875
+      ],
+      "confidence": 0.9673908948898315,
+      "class_id": 49
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9647721815037001,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          215.60931396484375,
+          0.0,
+          611.1036987304688,
+          479.9638671875
+        ],
+        "confidence": 0.9673908948898315,
+        "class_id": 49
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_4fc65a7307ed44c8bd2c67d09afa024d_left_f000121",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_4fc65a7307ed44c8bd2c67d09afa024d_left_f000121.jpg",
+    "split": "fresh_test",
+    "source_group": "4fc65a7307ed44c8bd2c67d09afa024d",
+    "truth": 49,
+    "gt_box": [
+      219,
+      0,
+      614,
+      480
+    ],
+    "top": {
+      "box": [
+        215.626220703125,
+        0.0,
+        615.2640380859375,
+        480.0
+      ],
+      "confidence": 0.9536052346229553,
+      "class_id": 49
+    },
+    "raw_top": {
+      "box": [
+        215.626220703125,
+        0.0,
+        615.2640380859375,
+        480.0
+      ],
+      "confidence": 0.9536052346229553,
+      "class_id": 49
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9883949486733085,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          215.626220703125,
+          0.0,
+          615.2640380859375,
+          480.0
+        ],
+        "confidence": 0.9536052346229553,
+        "class_id": 49
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_4fc65a7307ed44c8bd2c67d09afa024d_left_f000133",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_4fc65a7307ed44c8bd2c67d09afa024d_left_f000133.jpg",
+    "split": "fresh_test",
+    "source_group": "4fc65a7307ed44c8bd2c67d09afa024d",
+    "truth": 49,
+    "gt_box": [
+      220,
+      0,
+      615,
+      480
+    ],
+    "top": {
+      "box": [
+        214.9098358154297,
+        0.0,
+        612.9495239257812,
+        480.0
+      ],
+      "confidence": 0.9290304780006409,
+      "class_id": 49
+    },
+    "raw_top": {
+      "box": [
+        214.9098358154297,
+        0.0,
+        612.9495239257812,
+        480.0
+      ],
+      "confidence": 0.9290304780006409,
+      "class_id": 49
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9821524223837281,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          214.9098358154297,
+          0.0,
+          612.9495239257812,
+          480.0
+        ],
+        "confidence": 0.9290304780006409,
+        "class_id": 49
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_3c88029ac40048aa8782ff4b7464d961_right_f000360",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_3c88029ac40048aa8782ff4b7464d961_right_f000360.jpg",
+    "split": "fresh_test",
+    "source_group": "3c88029ac40048aa8782ff4b7464d961",
+    "truth": 49,
+    "gt_box": [
+      49,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        29.56591796875,
+        0.0,
+        638.2301635742188,
+        480.0
+      ],
+      "confidence": 0.41625314950942993,
+      "class_id": 49
+    },
+    "raw_top": {
+      "box": [
+        29.56591796875,
+        0.0,
+        638.2301635742188,
+        480.0
+      ],
+      "confidence": 0.41625314950942993,
+      "class_id": 49
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9648363383339336,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          29.56591796875,
+          0.0,
+          638.2301635742188,
+          480.0
+        ],
+        "confidence": 0.41625314950942993,
+        "class_id": 49
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_3c88029ac40048aa8782ff4b7464d961_right_f000375",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_3c88029ac40048aa8782ff4b7464d961_right_f000375.jpg",
+    "split": "fresh_test",
+    "source_group": "3c88029ac40048aa8782ff4b7464d961",
+    "truth": 49,
+    "gt_box": [
+      48,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        50.22705078125,
+        0.0,
+        639.3943481445312,
+        480.0
+      ],
+      "confidence": 0.3269663453102112,
+      "class_id": 49
+    },
+    "raw_top": {
+      "box": [
+        50.22705078125,
+        0.0,
+        639.3943481445312,
+        480.0
+      ],
+      "confidence": 0.3269663453102112,
+      "class_id": 49
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9935011220307397,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          50.22705078125,
+          0.0,
+          639.3943481445312,
+          480.0
+        ],
+        "confidence": 0.3269663453102112,
+        "class_id": 49
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_3c88029ac40048aa8782ff4b7464d961_right_f000389",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_3c88029ac40048aa8782ff4b7464d961_right_f000389.jpg",
+    "split": "fresh_test",
+    "source_group": "3c88029ac40048aa8782ff4b7464d961",
+    "truth": 49,
+    "gt_box": [
+      51,
+      0,
+      639,
+      479
+    ],
+    "top": null,
+    "raw_top": null,
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": null,
+    "status": "miss",
+    "detections": [],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_5d7512f18ef6461db4bb246ae6482c8a_right_f000313",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5d7512f18ef6461db4bb246ae6482c8a_right_f000313.jpg",
+    "split": "fresh_test",
+    "source_group": "5d7512f18ef6461db4bb246ae6482c8a",
+    "truth": 49,
+    "gt_box": [
+      231,
+      0,
+      640,
+      480
+    ],
+    "top": {
+      "box": [
+        217.23828125,
+        0.0,
+        636.2464599609375,
+        477.78778076171875
+      ],
+      "confidence": 0.8349167108535767,
+      "class_id": 49
+    },
+    "raw_top": {
+      "box": [
+        217.23828125,
+        0.0,
+        636.2464599609375,
+        477.78778076171875
+      ],
+      "confidence": 0.8349167108535767,
+      "class_id": 49
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9542947533487157,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          217.23828125,
+          0.0,
+          636.2464599609375,
+          477.78778076171875
+        ],
+        "confidence": 0.8349167108535767,
+        "class_id": 49
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_5e2b7ef10a1048c3bcbfce4b9520054a_right_f000332",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5e2b7ef10a1048c3bcbfce4b9520054a_right_f000332.jpg",
+    "split": "fresh_test",
+    "source_group": "5e2b7ef10a1048c3bcbfce4b9520054a",
+    "truth": 60,
+    "gt_box": [
+      142,
+      0,
+      628,
+      480
+    ],
+    "top": {
+      "box": [
+        144.46112060546875,
+        1.49853515625,
+        637.3153076171875,
+        480.0
+      ],
+      "confidence": 0.9502490758895874,
+      "class_id": 60
+    },
+    "raw_top": {
+      "box": [
+        144.46112060546875,
+        1.49853515625,
+        637.3153076171875,
+        480.0
+      ],
+      "confidence": 0.9502490758895874,
+      "class_id": 60
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9732338010208206,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          144.46112060546875,
+          1.49853515625,
+          637.3153076171875,
+          480.0
+        ],
+        "confidence": 0.9502490758895874,
+        "class_id": 60
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_5e2b7ef10a1048c3bcbfce4b9520054a_right_f000349",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5e2b7ef10a1048c3bcbfce4b9520054a_right_f000349.jpg",
+    "split": "fresh_test",
+    "source_group": "5e2b7ef10a1048c3bcbfce4b9520054a",
+    "truth": 60,
+    "gt_box": [
+      142,
+      0,
+      630,
+      480
+    ],
+    "top": {
+      "box": [
+        142.09869384765625,
+        0.81829833984375,
+        637.3633422851562,
+        478.5166015625
+      ],
+      "confidence": 0.9305086731910706,
+      "class_id": 60
+    },
+    "raw_top": {
+      "box": [
+        142.09869384765625,
+        0.81829833984375,
+        637.3633422851562,
+        478.5166015625
+      ],
+      "confidence": 0.9305086731910706,
+      "class_id": 60
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9802831418910588,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          142.09869384765625,
+          0.81829833984375,
+          637.3633422851562,
+          478.5166015625
+        ],
+        "confidence": 0.9305086731910706,
+        "class_id": 60
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_5e2b7ef10a1048c3bcbfce4b9520054a_right_f000366",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_5e2b7ef10a1048c3bcbfce4b9520054a_right_f000366.jpg",
+    "split": "fresh_test",
+    "source_group": "5e2b7ef10a1048c3bcbfce4b9520054a",
+    "truth": 60,
+    "gt_box": [
+      143,
+      0,
+      630,
+      480
+    ],
+    "top": {
+      "box": [
+        145.778564453125,
+        0.87811279296875,
+        637.2442626953125,
+        480.0
+      ],
+      "confidence": 0.9253610372543335,
+      "class_id": 60
+    },
+    "raw_top": {
+      "box": [
+        145.778564453125,
+        0.87811279296875,
+        637.2442626953125,
+        480.0
+      ],
+      "confidence": 0.9253610372543335,
+      "class_id": 60
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.977954823239873,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          145.778564453125,
+          0.87811279296875,
+          637.2442626953125,
+          480.0
+        ],
+        "confidence": 0.9253610372543335,
+        "class_id": 60
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_3f31071cd6374d50a8c9c2ce89ed78ea_right_f000331",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_3f31071cd6374d50a8c9c2ce89ed78ea_right_f000331.jpg",
+    "split": "fresh_test",
+    "source_group": "3f31071cd6374d50a8c9c2ce89ed78ea",
+    "truth": 60,
+    "gt_box": [
+      78,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        85.66424560546875,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.8391963839530945,
+      "class_id": 33
+    },
+    "raw_top": {
+      "box": [
+        85.66424560546875,
+        0.0,
+        640.0,
+        480.0
+      ],
+      "confidence": 0.8391963839530945,
+      "class_id": 33
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9825598937400919,
+    "status": "wrong_class",
+    "detections": [
+      {
+        "box": [
+          85.66424560546875,
+          0.0,
+          640.0,
+          480.0
+        ],
+        "confidence": 0.8391963839530945,
+        "class_id": 33
+      },
+      {
+        "box": [
+          84.268310546875,
+          0.0,
+          640.0,
+          479.50244140625
+        ],
+        "confidence": 0.837412416934967,
+        "class_id": 60
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_3f31071cd6374d50a8c9c2ce89ed78ea_right_f000345",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_3f31071cd6374d50a8c9c2ce89ed78ea_right_f000345.jpg",
+    "split": "fresh_test",
+    "source_group": "3f31071cd6374d50a8c9c2ce89ed78ea",
+    "truth": 60,
+    "gt_box": [
+      82,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        88.2764892578125,
+        0.0,
+        640.0,
+        477.3206787109375
+      ],
+      "confidence": 0.8664262294769287,
+      "class_id": 60
+    },
+    "raw_top": {
+      "box": [
+        88.2764892578125,
+        0.0,
+        640.0,
+        477.3206787109375
+      ],
+      "confidence": 0.8664262294769287,
+      "class_id": 60
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.983505703906723,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          88.2764892578125,
+          0.0,
+          640.0,
+          477.3206787109375
+        ],
+        "confidence": 0.8664262294769287,
+        "class_id": 60
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_3f31071cd6374d50a8c9c2ce89ed78ea_right_f000359",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_3f31071cd6374d50a8c9c2ce89ed78ea_right_f000359.jpg",
+    "split": "fresh_test",
+    "source_group": "3f31071cd6374d50a8c9c2ce89ed78ea",
+    "truth": 60,
+    "gt_box": [
+      76,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        81.241943359375,
+        0.0,
+        637.1917724609375,
+        479.26019287109375
+      ],
+      "confidence": 0.5327327847480774,
+      "class_id": 60
+    },
+    "raw_top": {
+      "box": [
+        81.241943359375,
+        0.0,
+        637.1917724609375,
+        479.26019287109375
+      ],
+      "confidence": 0.5327327847480774,
+      "class_id": 60
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9869480970560196,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          81.241943359375,
+          0.0,
+          637.1917724609375,
+          479.26019287109375
+        ],
+        "confidence": 0.5327327847480774,
+        "class_id": 60
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_c6a95c2fee02491194e73f21c6ea6d3c_right_f000380",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_c6a95c2fee02491194e73f21c6ea6d3c_right_f000380.jpg",
+    "split": "fresh_test",
+    "source_group": "c6a95c2fee02491194e73f21c6ea6d3c",
+    "truth": 60,
+    "gt_box": [
+      145,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        148.8628387451172,
+        0.0,
+        639.0845336914062,
+        480.0
+      ],
+      "confidence": 0.9026932120323181,
+      "class_id": 60
+    },
+    "raw_top": {
+      "box": [
+        148.8628387451172,
+        0.0,
+        639.0845336914062,
+        480.0
+      ],
+      "confidence": 0.9026932120323181,
+      "class_id": 60
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9899601699712484,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          148.8628387451172,
+          0.0,
+          639.0845336914062,
+          480.0
+        ],
+        "confidence": 0.9026932120323181,
+        "class_id": 60
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_c6a95c2fee02491194e73f21c6ea6d3c_right_f000400",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_c6a95c2fee02491194e73f21c6ea6d3c_right_f000400.jpg",
+    "split": "fresh_test",
+    "source_group": "c6a95c2fee02491194e73f21c6ea6d3c",
+    "truth": 60,
+    "gt_box": [
+      151,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        150.5353240966797,
+        0.0,
+        637.8045043945312,
+        480.0
+      ],
+      "confidence": 0.959643542766571,
+      "class_id": 60
+    },
+    "raw_top": {
+      "box": [
+        150.5353240966797,
+        0.0,
+        637.8045043945312,
+        480.0
+      ],
+      "confidence": 0.959643542766571,
+      "class_id": 60
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9945300638939003,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          150.5353240966797,
+          0.0,
+          637.8045043945312,
+          480.0
+        ],
+        "confidence": 0.959643542766571,
+        "class_id": 60
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_c6a95c2fee02491194e73f21c6ea6d3c_right_f000419",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_c6a95c2fee02491194e73f21c6ea6d3c_right_f000419.jpg",
+    "split": "fresh_test",
+    "source_group": "c6a95c2fee02491194e73f21c6ea6d3c",
+    "truth": 60,
+    "gt_box": [
+      154,
+      0,
+      639,
+      479
+    ],
+    "top": null,
+    "raw_top": null,
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": null,
+    "status": "miss",
+    "detections": [],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_f9f1552318e74213bfc8ffc6a27cfcf2_left_f000105",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_f9f1552318e74213bfc8ffc6a27cfcf2_left_f000105.jpg",
+    "split": "fresh_test",
+    "source_group": "f9f1552318e74213bfc8ffc6a27cfcf2",
+    "truth": 60,
+    "gt_box": [
+      210,
+      0,
+      599,
+      479
+    ],
+    "top": {
+      "box": [
+        198.40550231933594,
+        0.0,
+        621.172119140625,
+        480.0
+      ],
+      "confidence": 0.45250073075294495,
+      "class_id": 14
+    },
+    "raw_top": {
+      "box": [
+        198.40550231933594,
+        0.0,
+        621.172119140625,
+        480.0
+      ],
+      "confidence": 0.45250073075294495,
+      "class_id": 14
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9182124791499942,
+    "status": "wrong_class",
+    "detections": [
+      {
+        "box": [
+          198.40550231933594,
+          0.0,
+          621.172119140625,
+          480.0
+        ],
+        "confidence": 0.45250073075294495,
+        "class_id": 14
+      },
+      {
+        "box": [
+          200.76629638671875,
+          0.0,
+          623.5840454101562,
+          480.0
+        ],
+        "confidence": 0.3274216949939728,
+        "class_id": 60
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_f9f1552318e74213bfc8ffc6a27cfcf2_left_f000117",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_f9f1552318e74213bfc8ffc6a27cfcf2_left_f000117.jpg",
+    "split": "fresh_test",
+    "source_group": "f9f1552318e74213bfc8ffc6a27cfcf2",
+    "truth": 60,
+    "gt_box": [
+      207,
+      0,
+      599,
+      479
+    ],
+    "top": {
+      "box": [
+        207.21942138671875,
+        1.1944580078125,
+        615.1605834960938,
+        480.0
+      ],
+      "confidence": 0.7482475638389587,
+      "class_id": 60
+    },
+    "raw_top": {
+      "box": [
+        207.21942138671875,
+        1.1944580078125,
+        615.1605834960938,
+        480.0
+      ],
+      "confidence": 0.7482475638389587,
+      "class_id": 60
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9555756288016831,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          207.21942138671875,
+          1.1944580078125,
+          615.1605834960938,
+          480.0
+        ],
+        "confidence": 0.7482475638389587,
+        "class_id": 60
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_f9f1552318e74213bfc8ffc6a27cfcf2_left_f000127",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_f9f1552318e74213bfc8ffc6a27cfcf2_left_f000127.jpg",
+    "split": "fresh_test",
+    "source_group": "f9f1552318e74213bfc8ffc6a27cfcf2",
+    "truth": 60,
+    "gt_box": [
+      208,
+      0,
+      597,
+      479
+    ],
+    "top": null,
+    "raw_top": null,
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": null,
+    "status": "miss",
+    "detections": [],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_12c7d7785f7c476182cfb5853f919261_left_f000272",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_12c7d7785f7c476182cfb5853f919261_left_f000272.jpg",
+    "split": "fresh_test",
+    "source_group": "12c7d7785f7c476182cfb5853f919261",
+    "truth": 64,
+    "gt_box": [
+      181,
+      51,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        173.6256103515625,
+        54.71153259277344,
+        638.0697021484375,
+        480.0
+      ],
+      "confidence": 0.894038736820221,
+      "class_id": 64
+    },
+    "raw_top": {
+      "box": [
+        173.6256103515625,
+        54.71153259277344,
+        638.0697021484375,
+        480.0
+      ],
+      "confidence": 0.894038736820221,
+      "class_id": 64
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.971505932638702,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          173.6256103515625,
+          54.71153259277344,
+          638.0697021484375,
+          480.0
+        ],
+        "confidence": 0.894038736820221,
+        "class_id": 64
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_12c7d7785f7c476182cfb5853f919261_left_f000331",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_12c7d7785f7c476182cfb5853f919261_left_f000331.jpg",
+    "split": "fresh_test",
+    "source_group": "12c7d7785f7c476182cfb5853f919261",
+    "truth": 64,
+    "gt_box": [
+      180,
+      50,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        174.60047912597656,
+        0.0,
+        639.174560546875,
+        480.0
+      ],
+      "confidence": 0.9067314863204956,
+      "class_id": 64
+    },
+    "raw_top": {
+      "box": [
+        174.60047912597656,
+        0.0,
+        639.174560546875,
+        480.0
+      ],
+      "confidence": 0.9067314863204956,
+      "class_id": 64
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.8830265535806628,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          174.60047912597656,
+          0.0,
+          639.174560546875,
+          480.0
+        ],
+        "confidence": 0.9067314863204956,
+        "class_id": 64
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_12c7d7785f7c476182cfb5853f919261_left_f000386",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_12c7d7785f7c476182cfb5853f919261_left_f000386.jpg",
+    "split": "fresh_test",
+    "source_group": "12c7d7785f7c476182cfb5853f919261",
+    "truth": 64,
+    "gt_box": [
+      180,
+      51,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        179.5948486328125,
+        1.4717864990234375,
+        639.0172119140625,
+        480.0
+      ],
+      "confidence": 0.891558051109314,
+      "class_id": 64
+    },
+    "raw_top": {
+      "box": [
+        179.5948486328125,
+        1.4717864990234375,
+        639.0172119140625,
+        480.0
+      ],
+      "confidence": 0.891558051109314,
+      "class_id": 64
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.893586861438982,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          179.5948486328125,
+          1.4717864990234375,
+          639.0172119140625,
+          480.0
+        ],
+        "confidence": 0.891558051109314,
+        "class_id": 64
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_f00d0c81c9f9422ab21724daffdb7a1a_right_f000294",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_f00d0c81c9f9422ab21724daffdb7a1a_right_f000294.jpg",
+    "split": "fresh_test",
+    "source_group": "f00d0c81c9f9422ab21724daffdb7a1a",
+    "truth": 64,
+    "gt_box": [
+      146,
+      85,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        145.62261962890625,
+        84.96905517578125,
+        638.3296508789062,
+        480.0
+      ],
+      "confidence": 0.9595072269439697,
+      "class_id": 64
+    },
+    "raw_top": {
+      "box": [
+        145.62261962890625,
+        84.96905517578125,
+        638.3296508789062,
+        480.0
+      ],
+      "confidence": 0.9595072269439697,
+      "class_id": 64
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9952757024064102,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          145.62261962890625,
+          84.96905517578125,
+          638.3296508789062,
+          480.0
+        ],
+        "confidence": 0.9595072269439697,
+        "class_id": 64
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_f00d0c81c9f9422ab21724daffdb7a1a_right_f000308",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_f00d0c81c9f9422ab21724daffdb7a1a_right_f000308.jpg",
+    "split": "fresh_test",
+    "source_group": "f00d0c81c9f9422ab21724daffdb7a1a",
+    "truth": 64,
+    "gt_box": [
+      147,
+      86,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        150.2840576171875,
+        85.9761962890625,
+        637.972412109375,
+        480.0
+      ],
+      "confidence": 0.9855867624282837,
+      "class_id": 64
+    },
+    "raw_top": {
+      "box": [
+        150.2840576171875,
+        85.9761962890625,
+        637.972412109375,
+        480.0
+      ],
+      "confidence": 0.9855867624282837,
+      "class_id": 64
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9886834465502554,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          150.2840576171875,
+          85.9761962890625,
+          637.972412109375,
+          480.0
+        ],
+        "confidence": 0.9855867624282837,
+        "class_id": 64
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_f00d0c81c9f9422ab21724daffdb7a1a_right_f000322",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_f00d0c81c9f9422ab21724daffdb7a1a_right_f000322.jpg",
+    "split": "fresh_test",
+    "source_group": "f00d0c81c9f9422ab21724daffdb7a1a",
+    "truth": 64,
+    "gt_box": [
+      148,
+      86,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        150.7291259765625,
+        86.2713623046875,
+        637.5928344726562,
+        480.0
+      ],
+      "confidence": 0.986066997051239,
+      "class_id": 64
+    },
+    "raw_top": {
+      "box": [
+        150.7291259765625,
+        86.2713623046875,
+        637.5928344726562,
+        480.0
+      ],
+      "confidence": 0.986066997051239,
+      "class_id": 64
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9883972896929993,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          150.7291259765625,
+          86.2713623046875,
+          637.5928344726562,
+          480.0
+        ],
+        "confidence": 0.986066997051239,
+        "class_id": 64
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_2453bbec3376467bb37acc56f6306a4c_right_f000325",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_2453bbec3376467bb37acc56f6306a4c_right_f000325.jpg",
+    "split": "fresh_test",
+    "source_group": "2453bbec3376467bb37acc56f6306a4c",
+    "truth": 64,
+    "gt_box": [
+      194,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        191.42071533203125,
+        1.4879913330078125,
+        638.327880859375,
+        480.0
+      ],
+      "confidence": 0.8177416324615479,
+      "class_id": 64
+    },
+    "raw_top": {
+      "box": [
+        191.42071533203125,
+        1.4879913330078125,
+        638.327880859375,
+        480.0
+      ],
+      "confidence": 0.8177416324615479,
+      "class_id": 64
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9876106515259697,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          191.42071533203125,
+          1.4879913330078125,
+          638.327880859375,
+          480.0
+        ],
+        "confidence": 0.8177416324615479,
+        "class_id": 64
+      },
+      {
+        "box": [
+          193.068603515625,
+          0.0,
+          639.9215087890625,
+          478.48779296875
+        ],
+        "confidence": 0.4017208218574524,
+        "class_id": 93
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_2453bbec3376467bb37acc56f6306a4c_right_f000339",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_2453bbec3376467bb37acc56f6306a4c_right_f000339.jpg",
+    "split": "fresh_test",
+    "source_group": "2453bbec3376467bb37acc56f6306a4c",
+    "truth": 64,
+    "gt_box": [
+      190,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        189.0616455078125,
+        0.0,
+        639.6636962890625,
+        480.0
+      ],
+      "confidence": 0.9372598528862,
+      "class_id": 64
+    },
+    "raw_top": {
+      "box": [
+        189.0616455078125,
+        0.0,
+        639.6636962890625,
+        480.0
+      ],
+      "confidence": 0.9372598528862,
+      "class_id": 64
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9943687174891476,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          189.0616455078125,
+          0.0,
+          639.6636962890625,
+          480.0
+        ],
+        "confidence": 0.9372598528862,
+        "class_id": 64
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_2453bbec3376467bb37acc56f6306a4c_right_f000352",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_2453bbec3376467bb37acc56f6306a4c_right_f000352.jpg",
+    "split": "fresh_test",
+    "source_group": "2453bbec3376467bb37acc56f6306a4c",
+    "truth": 64,
+    "gt_box": [
+      190,
+      0,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        188.68389892578125,
+        0.0,
+        639.139892578125,
+        480.0
+      ],
+      "confidence": 0.9617379307746887,
+      "class_id": 64
+    },
+    "raw_top": {
+      "box": [
+        188.68389892578125,
+        0.0,
+        639.139892578125,
+        480.0
+      ],
+      "confidence": 0.9617379307746887,
+      "class_id": 64
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9946911344222048,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          188.68389892578125,
+          0.0,
+          639.139892578125,
+          480.0
+        ],
+        "confidence": 0.9617379307746887,
+        "class_id": 64
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_4c84afd37e664cbb9a97e6a5336f8471_left_f000137",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_4c84afd37e664cbb9a97e6a5336f8471_left_f000137.jpg",
+    "split": "fresh_test",
+    "source_group": "4c84afd37e664cbb9a97e6a5336f8471",
+    "truth": 64,
+    "gt_box": [
+      188,
+      155,
+      554,
+      480
+    ],
+    "top": {
+      "box": [
+        191.03399658203125,
+        155.40843200683594,
+        552.94482421875,
+        479.775390625
+      ],
+      "confidence": 0.9738981127738953,
+      "class_id": 64
+    },
+    "raw_top": {
+      "box": [
+        191.03399658203125,
+        155.40843200683594,
+        552.94482421875,
+        479.775390625
+      ],
+      "confidence": 0.9738981127738953,
+      "class_id": 64
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9869013404918374,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          191.03399658203125,
+          155.40843200683594,
+          552.94482421875,
+          479.775390625
+        ],
+        "confidence": 0.9738981127738953,
+        "class_id": 64
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_4c84afd37e664cbb9a97e6a5336f8471_left_f000151",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_4c84afd37e664cbb9a97e6a5336f8471_left_f000151.jpg",
+    "split": "fresh_test",
+    "source_group": "4c84afd37e664cbb9a97e6a5336f8471",
+    "truth": 64,
+    "gt_box": [
+      188,
+      155,
+      554,
+      480
+    ],
+    "top": {
+      "box": [
+        190.24647521972656,
+        152.88311767578125,
+        552.521240234375,
+        480.0
+      ],
+      "confidence": 0.9371790289878845,
+      "class_id": 64
+    },
+    "raw_top": {
+      "box": [
+        190.24647521972656,
+        152.88311767578125,
+        552.521240234375,
+        480.0
+      ],
+      "confidence": 0.9371790289878845,
+      "class_id": 64
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9834810746713836,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          190.24647521972656,
+          152.88311767578125,
+          552.521240234375,
+          480.0
+        ],
+        "confidence": 0.9371790289878845,
+        "class_id": 64
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_42039e4d185c4c1ab3f1126cd1a96557_right_f000311",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_42039e4d185c4c1ab3f1126cd1a96557_right_f000311.jpg",
+    "split": "fresh_test",
+    "source_group": "42039e4d185c4c1ab3f1126cd1a96557",
+    "truth": 78,
+    "gt_box": [
+      194,
+      72,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        188.8096923828125,
+        20.58282470703125,
+        639.916748046875,
+        480.0
+      ],
+      "confidence": 0.9115119576454163,
+      "class_id": 71
+    },
+    "raw_top": {
+      "box": [
+        188.8096923828125,
+        20.58282470703125,
+        639.916748046875,
+        480.0
+      ],
+      "confidence": 0.9115119576454163,
+      "class_id": 71
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.8739117389426379,
+    "status": "wrong_class",
+    "detections": [
+      {
+        "box": [
+          188.8096923828125,
+          20.58282470703125,
+          639.916748046875,
+          480.0
+        ],
+        "confidence": 0.9115119576454163,
+        "class_id": 71
+      },
+      {
+        "box": [
+          189.82237243652344,
+          51.1507568359375,
+          639.8009033203125,
+          480.0
+        ],
+        "confidence": 0.6784725785255432,
+        "class_id": 62
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_42039e4d185c4c1ab3f1126cd1a96557_right_f000332",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_42039e4d185c4c1ab3f1126cd1a96557_right_f000332.jpg",
+    "split": "fresh_test",
+    "source_group": "42039e4d185c4c1ab3f1126cd1a96557",
+    "truth": 78,
+    "gt_box": [
+      194,
+      81,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        191.99951171875,
+        78.62921142578125,
+        636.1642456054688,
+        480.0
+      ],
+      "confidence": 0.5041753649711609,
+      "class_id": 78
+    },
+    "raw_top": {
+      "box": [
+        191.99951171875,
+        78.62921142578125,
+        636.1642456054688,
+        480.0
+      ],
+      "confidence": 0.5041753649711609,
+      "class_id": 78
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9809256102094442,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          191.99951171875,
+          78.62921142578125,
+          636.1642456054688,
+          480.0
+        ],
+        "confidence": 0.5041753649711609,
+        "class_id": 78
+      },
+      {
+        "box": [
+          193.0916748046875,
+          79.28166198730469,
+          635.3050537109375,
+          477.92340087890625
+        ],
+        "confidence": 0.4464890658855438,
+        "class_id": 71
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_1773f5a1f45d4d489adf112294f935b8_right_f000284",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_1773f5a1f45d4d489adf112294f935b8_right_f000284.jpg",
+    "split": "fresh_test",
+    "source_group": "1773f5a1f45d4d489adf112294f935b8",
+    "truth": 78,
+    "gt_box": [
+      211,
+      50,
+      615,
+      479
+    ],
+    "top": {
+      "box": [
+        206.4666748046875,
+        44.33184814453125,
+        636.8399047851562,
+        480.0
+      ],
+      "confidence": 0.6209657788276672,
+      "class_id": 62
+    },
+    "raw_top": {
+      "box": [
+        206.4666748046875,
+        44.33184814453125,
+        636.8399047851562,
+        480.0
+      ],
+      "confidence": 0.6209657788276672,
+      "class_id": 62
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9243524451007933,
+    "status": "wrong_class",
+    "detections": [
+      {
+        "box": [
+          206.4666748046875,
+          44.33184814453125,
+          636.8399047851562,
+          480.0
+        ],
+        "confidence": 0.6209657788276672,
+        "class_id": 62
+      },
+      {
+        "box": [
+          206.17095947265625,
+          47.826416015625,
+          640.0,
+          479.89910888671875
+        ],
+        "confidence": 0.5052202343940735,
+        "class_id": 78
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_1773f5a1f45d4d489adf112294f935b8_right_f000302",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_1773f5a1f45d4d489adf112294f935b8_right_f000302.jpg",
+    "split": "fresh_test",
+    "source_group": "1773f5a1f45d4d489adf112294f935b8",
+    "truth": 78,
+    "gt_box": [
+      210,
+      50,
+      615,
+      479
+    ],
+    "top": {
+      "box": [
+        205.25376892089844,
+        50.03790283203125,
+        633.7225341796875,
+        480.0
+      ],
+      "confidence": 0.8975724577903748,
+      "class_id": 78
+    },
+    "raw_top": {
+      "box": [
+        205.25376892089844,
+        50.03790283203125,
+        633.7225341796875,
+        480.0
+      ],
+      "confidence": 0.8975724577903748,
+      "class_id": 78
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9429494604422961,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          205.25376892089844,
+          50.03790283203125,
+          633.7225341796875,
+          480.0
+        ],
+        "confidence": 0.8975724577903748,
+        "class_id": 78
+      },
+      {
+        "box": [
+          205.59808349609375,
+          48.1236572265625,
+          639.0594482421875,
+          480.0
+        ],
+        "confidence": 0.7332620024681091,
+        "class_id": 62
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_1773f5a1f45d4d489adf112294f935b8_right_f000318",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_1773f5a1f45d4d489adf112294f935b8_right_f000318.jpg",
+    "split": "fresh_test",
+    "source_group": "1773f5a1f45d4d489adf112294f935b8",
+    "truth": 78,
+    "gt_box": [
+      210,
+      51,
+      613,
+      479
+    ],
+    "top": {
+      "box": [
+        205.59519958496094,
+        51.7452392578125,
+        632.1982421875,
+        479.66290283203125
+      ],
+      "confidence": 0.9618056416511536,
+      "class_id": 78
+    },
+    "raw_top": {
+      "box": [
+        205.59519958496094,
+        51.7452392578125,
+        632.1982421875,
+        479.66290283203125
+      ],
+      "confidence": 0.9618056416511536,
+      "class_id": 78
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9416594817797845,
+    "status": "correct",
+    "detections": [
+      {
+        "box": [
+          205.59519958496094,
+          51.7452392578125,
+          632.1982421875,
+          479.66290283203125
+        ],
+        "confidence": 0.9618056416511536,
+        "class_id": 78
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_19892db8b47f4b50b75e0566c3614087_right_f000348",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_19892db8b47f4b50b75e0566c3614087_right_f000348.jpg",
+    "split": "fresh_test",
+    "source_group": "19892db8b47f4b50b75e0566c3614087",
+    "truth": 78,
+    "gt_box": [
+      166,
+      154,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        166.47682189941406,
+        153.06903076171875,
+        639.148193359375,
+        480.0
+      ],
+      "confidence": 0.38299304246902466,
+      "class_id": 3
+    },
+    "raw_top": {
+      "box": [
+        166.47682189941406,
+        153.06903076171875,
+        639.148193359375,
+        480.0
+      ],
+      "confidence": 0.38299304246902466,
+      "class_id": 3
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.9927863883835152,
+    "status": "wrong_class",
+    "detections": [
+      {
+        "box": [
+          166.47682189941406,
+          153.06903076171875,
+          639.148193359375,
+          480.0
+        ],
+        "confidence": 0.38299304246902466,
+        "class_id": 3
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  },
+  {
+    "frame_id": "clear5_19892db8b47f4b50b75e0566c3614087_right_f000372",
+    "image": "/home/liguanli/wrist104_20261109/v6_test_completion_20261111/dataset_coverage01/images/fresh_test/clear5_19892db8b47f4b50b75e0566c3614087_right_f000372.jpg",
+    "split": "fresh_test",
+    "source_group": "19892db8b47f4b50b75e0566c3614087",
+    "truth": 78,
+    "gt_box": [
+      165,
+      154,
+      639,
+      479
+    ],
+    "top": {
+      "box": [
+        164.20428466796875,
+        153.10040283203125,
+        633.629150390625,
+        480.0
+      ],
+      "confidence": 0.7330666780471802,
+      "class_id": 72
+    },
+    "raw_top": {
+      "box": [
+        164.20428466796875,
+        153.10040283203125,
+        633.629150390625,
+        480.0
+      ],
+      "confidence": 0.7330666780471802,
+      "class_id": 72
+    },
+    "pair_coke_probability": null,
+    "pair_changed": false,
+    "held_probability": null,
+    "presence_threshold": null,
+    "iou": 0.981341200543662,
+    "status": "wrong_class",
+    "detections": [
+      {
+        "box": [
+          164.20428466796875,
+          153.10040283203125,
+          633.629150390625,
+          480.0
+        ],
+        "confidence": 0.7330666780471802,
+        "class_id": 72
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "baseline_has_target_class": true
+  }
+]

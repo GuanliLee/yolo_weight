@@ -1,0 +1,50 @@
+{
+  "stage": "deep",
+  "initial": "/home/liguanli/wrist104_20261109/head104_focus_20261122/runs/focus_neck/weights/epoch10.pt",
+  "physical_gpu": 6,
+  "allowed_gpus": "H200-6,H200-7",
+  "frozen_layers": 10,
+  "frozen_BN_statistics": true,
+  "all_feature_BN_statistics_frozen": true,
+  "epochs_completed": 10,
+  "train_unique_files": 2444,
+  "native_sampled_train_entries": 2562,
+  "guard_replay": {
+    "class_ids": [
+      11,
+      60,
+      89
+    ],
+    "classes": [
+      "HK Orange Fanta",
+      "Cestbon",
+      "Monster Black"
+    ],
+    "extra_sampled_entries": 118,
+    "source_policy": "One extra API-keyframe per TRAIN episode containing a regressed non-focus SKU; no validation images used"
+  },
+  "dataset": "/home/liguanli/wrist104_20261109/head104_focus_20261122/dataset_focus104",
+  "new_independent_episodes": 197,
+  "class_count": 104,
+  "all104_replay": true,
+  "hyperparameters": {
+    "epochs": 10,
+    "batch": 16,
+    "imgsz": 960,
+    "optimizer": "AdamW",
+    "lr0": 1.5e-05,
+    "lrf": 0.1,
+    "freeze": 10,
+    "amp": false,
+    "hsv_h": 0.0,
+    "hsv_s": 0.1,
+    "hsv_v": 0.15,
+    "degrees": 3.0,
+    "translate": 0.05,
+    "scale": 0.15,
+    "fliplr": 0.0,
+    "mosaic": 0.0,
+    "seed": 20261122
+  },
+  "production_activated": false
+}

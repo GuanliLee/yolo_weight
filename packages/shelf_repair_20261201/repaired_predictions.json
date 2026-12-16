@@ -1,0 +1,4353 @@
+{
+  "source": "/opt/shared_assets/ligl/yolo_two_shelves_20261201/input.png",
+  "input_SHA256": "f3b5b644b75ab5c988c232c438c8f34c3b3ad1d3fc1db675f20c43d0e7093755",
+  "rotation": 180,
+  "model_dir": "/opt/shared_assets/ligl/yolo_joint_supplement_20261124/main_shelf_refined_20261124_v2",
+  "manual_shelf_regions": true,
+  "GT_or_API_or_expected_counts_used_in_prediction": false,
+  "mode": "guarded_recovery_candidate",
+  "weight_SHA256": {
+    "yolo26m_real_proposals_01.pt": "3ddf7b44598d9c4a2f82331e6dae003056ae854968c620b914ffef847aa53306",
+    "sku104_real_appearance_20261124.pth": "674ea607ada6ecaf9bd735a47fd5a4e74a987394c3196a44c9d1663043142fb2",
+    "epoch01.pth": "7aabc52bec33cf1adcceddd46f8007731369cd834b44d1d1bc65655bfe3a70c3"
+  },
+  "shelves": [
+    {
+      "shelf": "left_shelf",
+      "crop_xyxy_upright": [
+        51,
+        56,
+        422,
+        541
+      ],
+      "baseline": [
+        {
+          "class_id": 2,
+          "confidence": 0.797085702419281,
+          "bbox": [
+            63.634925842285156,
+            133.04103088378906,
+            91.82343292236328,
+            187.07957458496094
+          ],
+          "classifier_id": 2,
+          "classifier_probability": 0.8087872862815857,
+          "classifier_margin": 0.7666747570037842,
+          "classifier_YOLO_probability": 0.8087872862815857,
+          "background_probability": 0.0003515926073305309,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 4,
+          "confidence": 0.8762552738189697,
+          "bbox": [
+            209.2878875732422,
+            324.89373779296875,
+            225.95730590820312,
+            362.0879821777344
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.8762552738189697,
+          "classifier_margin": 0.8580155372619629,
+          "classifier_YOLO_probability": 0.004169957246631384,
+          "background_probability": 0.00011803970846813172,
+          "YOLO_class_id": 60,
+          "YOLO_confidence": 0.20180970430374146,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 5,
+          "confidence": 0.8709853291511536,
+          "bbox": [
+            127.05121612548828,
+            119.8010482788086,
+            149.72389221191406,
+            160.8749542236328
+          ],
+          "classifier_id": 5,
+          "classifier_probability": 0.8709853291511536,
+          "classifier_margin": 0.8501937985420227,
+          "classifier_YOLO_probability": 0.8709853291511536,
+          "background_probability": 0.00011339937918819487,
+          "YOLO_class_id": 5,
+          "YOLO_confidence": 0.3128042221069336,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 5,
+          "confidence": 0.29142531752586365,
+          "bbox": [
+            109.04669189453125,
+            125.96809387207031,
+            131.38250732421875,
+            173.02439880371094
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.7789913415908813,
+          "classifier_margin": 0.7109271883964539,
+          "classifier_YOLO_probability": 0.03019145131111145,
+          "background_probability": 0.00014217941497918218,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 7,
+          "confidence": 0.8714727759361267,
+          "bbox": [
+            161.64898681640625,
+            353.0685729980469,
+            184.03567504882812,
+            389.5576171875
+          ],
+          "classifier_id": 7,
+          "classifier_probability": 0.8714727759361267,
+          "classifier_margin": 0.8320267200469971,
+          "classifier_YOLO_probability": 0.8714727759361267,
+          "background_probability": 8.348400115210097e-06,
+          "YOLO_class_id": 7,
+          "YOLO_confidence": 0.541050374507904,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 11,
+          "confidence": 0.4930274188518524,
+          "bbox": [
+            108.34249114990234,
+            233.7425537109375,
+            125.28475952148438,
+            265.5204162597656
+          ],
+          "classifier_id": 11,
+          "classifier_probability": 0.8046079277992249,
+          "classifier_margin": 0.7247848510742188,
+          "classifier_YOLO_probability": 0.8046079277992249,
+          "background_probability": 7.923314842628315e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 14,
+          "confidence": 0.33671391010284424,
+          "bbox": [
+            149.57113647460938,
+            183.6155548095703,
+            173.6044464111328,
+            237.17620849609375
+          ],
+          "classifier_id": 14,
+          "classifier_probability": 0.7764042019844055,
+          "classifier_margin": 0.7559337019920349,
+          "classifier_YOLO_probability": 0.7764042019844055,
+          "background_probability": 0.00016256437811534852,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.3747960925102234,
+          "bbox": [
+            165.94664001464844,
+            169.7354278564453,
+            189.2079315185547,
+            233.41314697265625
+          ],
+          "classifier_id": 60,
+          "classifier_probability": 0.6679261922836304,
+          "classifier_margin": 0.4867238700389862,
+          "classifier_YOLO_probability": 0.18120232224464417,
+          "background_probability": 8.893150516087189e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 16,
+          "confidence": 0.2672811448574066,
+          "bbox": [
+            63.13865280151367,
+            332.2754821777344,
+            85.89513397216797,
+            381.2082214355469
+          ],
+          "classifier_id": 16,
+          "classifier_probability": 0.31612133979797363,
+          "classifier_margin": 0.27279993891716003,
+          "classifier_YOLO_probability": 0.31612133979797363,
+          "background_probability": 0.0017582195578143,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.8694046139717102,
+          "bbox": [
+            149.23129272460938,
+            261.0576171875,
+            174.084716796875,
+            319.73046875
+          ],
+          "classifier_id": 22,
+          "classifier_probability": 0.8694046139717102,
+          "classifier_margin": 0.8457286357879639,
+          "classifier_YOLO_probability": 0.8694046139717102,
+          "background_probability": 6.06825269642286e-05,
+          "YOLO_class_id": 22,
+          "YOLO_confidence": 0.5382691621780396,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.45849430561065674,
+          "bbox": [
+            167.39955139160156,
+            260.60540771484375,
+            190.97341918945312,
+            322.43048095703125
+          ],
+          "classifier_id": 22,
+          "classifier_probability": 0.7968540191650391,
+          "classifier_margin": 0.7615357637405396,
+          "classifier_YOLO_probability": 0.7968540191650391,
+          "background_probability": 0.00012300658272579312,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.38520053029060364,
+          "bbox": [
+            220.9175567626953,
+            247.32440185546875,
+            239.36468505859375,
+            298.30316162109375
+          ],
+          "classifier_id": 55,
+          "classifier_probability": 0.35472235083580017,
+          "classifier_margin": 0.1418289989233017,
+          "classifier_YOLO_probability": 0.00515204481780529,
+          "background_probability": 6.215485336724669e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.29475510120391846,
+          "bbox": [
+            306.76580810546875,
+            251.816650390625,
+            344.697509765625,
+            317.33612060546875
+          ],
+          "classifier_id": 22,
+          "classifier_probability": 0.6860716938972473,
+          "classifier_margin": 0.6087255477905273,
+          "classifier_YOLO_probability": 0.6860716938972473,
+          "background_probability": 0.0001316986745223403,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.38390153646469116,
+          "bbox": [
+            314.1160888671875,
+            132.2726593017578,
+            330.4712219238281,
+            166.69332885742188
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.793958842754364,
+          "classifier_margin": 0.7542329430580139,
+          "classifier_YOLO_probability": 0.793958842754364,
+          "background_probability": 0.00015099169104360044,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 37,
+          "confidence": 0.6222317814826965,
+          "bbox": [
+            177.94143676757812,
+            259.96002197265625,
+            210.1793670654297,
+            316.2515563964844
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.5579925775527954,
+          "classifier_margin": 0.4898442327976227,
+          "classifier_YOLO_probability": 0.0008568248013034463,
+          "background_probability": 6.378762191161513e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.4514617919921875,
+          "bbox": [
+            103.59188079833984,
+            318.31585693359375,
+            122.56725311279297,
+            362.96185302734375
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.25665798783302307,
+          "classifier_margin": 0.16142117977142334,
+          "classifier_YOLO_probability": 0.02091008983552456,
+          "background_probability": 0.00024081749143078923,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.34571075439453125,
+          "bbox": [
+            68.96156311035156,
+            235.1610565185547,
+            86.73736572265625,
+            287.05706787109375
+          ],
+          "classifier_id": 96,
+          "classifier_probability": 0.15133003890514374,
+          "classifier_margin": 0.08616212755441666,
+          "classifier_YOLO_probability": 0.013014541938900948,
+          "background_probability": 0.0007052303990349174,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.28332841396331787,
+          "bbox": [
+            136.82713317871094,
+            182.66046142578125,
+            155.81170654296875,
+            244.78138732910156
+          ],
+          "classifier_id": 14,
+          "classifier_probability": 0.2059497833251953,
+          "classifier_margin": 0.08941276371479034,
+          "classifier_YOLO_probability": 0.11653701961040497,
+          "background_probability": 0.00048688927199691534,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.2589702308177948,
+          "bbox": [
+            148.01918029785156,
+            117.22770690917969,
+            163.67593383789062,
+            152.60594177246094
+          ],
+          "classifier_id": 6,
+          "classifier_probability": 0.18381793797016144,
+          "classifier_margin": 0.011863663792610168,
+          "classifier_YOLO_probability": 0.0006465711630880833,
+          "background_probability": 0.0008502950076945126,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 60,
+          "confidence": 0.8895213603973389,
+          "bbox": [
+            185.99925231933594,
+            167.2384490966797,
+            207.72373962402344,
+            221.62680053710938
+          ],
+          "classifier_id": 60,
+          "classifier_probability": 0.8895213603973389,
+          "classifier_margin": 0.8348486423492432,
+          "classifier_YOLO_probability": 0.8895213603973389,
+          "background_probability": 6.88247091602534e-05,
+          "YOLO_class_id": 60,
+          "YOLO_confidence": 0.10871436446905136,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.8795151710510254,
+          "bbox": [
+            266.9813537597656,
+            53.8628044128418,
+            290.3113708496094,
+            100.23985290527344
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.984998881816864,
+          "classifier_margin": 0.9829692244529724,
+          "classifier_YOLO_probability": 0.984998881816864,
+          "background_probability": 1.6178013538592495e-05,
+          "decision": "protected_YOLO"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.5904926061630249,
+          "bbox": [
+            233.66392517089844,
+            68.48900604248047,
+            253.75877380371094,
+            114.3612060546875
+          ],
+          "classifier_id": 68,
+          "classifier_probability": 0.41307970881462097,
+          "classifier_margin": 0.3626657724380493,
+          "classifier_YOLO_probability": 0.010641402564942837,
+          "background_probability": 0.0003674579784274101,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.5485965013504028,
+          "bbox": [
+            166.3557586669922,
+            105.09629821777344,
+            183.36778259277344,
+            142.943115234375
+          ],
+          "classifier_id": 7,
+          "classifier_probability": 0.3506600558757782,
+          "classifier_margin": 0.24240300059318542,
+          "classifier_YOLO_probability": 0.006001320667564869,
+          "background_probability": 0.00023777640308253467,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.44914060831069946,
+          "bbox": [
+            259.4720458984375,
+            132.0652313232422,
+            280.06781005859375,
+            190.02493286132812
+          ],
+          "classifier_id": 25,
+          "classifier_probability": 0.1259273737668991,
+          "classifier_margin": 0.03848279267549515,
+          "classifier_YOLO_probability": 0.009587443433701992,
+          "background_probability": 0.001020084135234356,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 62,
+          "confidence": 0.9601735472679138,
+          "bbox": [
+            203.62344360351562,
+            178.9539794921875,
+            223.76499938964844,
+            214.6551513671875
+          ],
+          "classifier_id": 62,
+          "classifier_probability": 0.9601735472679138,
+          "classifier_margin": 0.9500574469566345,
+          "classifier_YOLO_probability": 0.9601735472679138,
+          "background_probability": 4.763122706208378e-05,
+          "YOLO_class_id": 62,
+          "YOLO_confidence": 0.25643283128738403,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 62,
+          "confidence": 0.6405166387557983,
+          "bbox": [
+            135.87197875976562,
+            305.063232421875,
+            153.1504669189453,
+            346.013427734375
+          ],
+          "classifier_id": 63,
+          "classifier_probability": 0.37920257449150085,
+          "classifier_margin": 0.14269490540027618,
+          "classifier_YOLO_probability": 0.0017519580433145165,
+          "background_probability": 7.157370419008657e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 62,
+          "confidence": 0.4207797050476074,
+          "bbox": [
+            247.2661590576172,
+            299.3705749511719,
+            265.06170654296875,
+            348.0011901855469
+          ],
+          "classifier_id": 27,
+          "classifier_probability": 0.3139999210834503,
+          "classifier_margin": 0.20109203457832336,
+          "classifier_YOLO_probability": 0.0231870636343956,
+          "background_probability": 0.00012125531065976247,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 63,
+          "confidence": 0.606500506401062,
+          "bbox": [
+            248.0777587890625,
+            56.314964294433594,
+            272.88714599609375,
+            110.08415222167969
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.6443723440170288,
+          "classifier_margin": 0.5770766735076904,
+          "classifier_YOLO_probability": 0.006840728223323822,
+          "background_probability": 0.0003275472263339907,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 63,
+          "confidence": 0.4335888922214508,
+          "bbox": [
+            253.3378143310547,
+            291.1073913574219,
+            277.9789733886719,
+            344.0096740722656
+          ],
+          "classifier_id": 14,
+          "classifier_probability": 0.31856945157051086,
+          "classifier_margin": 0.17619867622852325,
+          "classifier_YOLO_probability": 0.04341316968202591,
+          "background_probability": 0.00040372679359279573,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 63,
+          "confidence": 0.2768060266971588,
+          "bbox": [
+            198.10792541503906,
+            89.81094360351562,
+            214.95455932617188,
+            128.53160095214844
+          ],
+          "classifier_id": 27,
+          "classifier_probability": 0.44575124979019165,
+          "classifier_margin": 0.28421592712402344,
+          "classifier_YOLO_probability": 0.0787205845117569,
+          "background_probability": 6.747210136381909e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 67,
+          "confidence": 0.5711504817008972,
+          "bbox": [
+            203.59471130371094,
+            70.2820816040039,
+            238.7596893310547,
+            123.78191375732422
+          ],
+          "classifier_id": 59,
+          "classifier_probability": 0.8109233379364014,
+          "classifier_margin": 0.7939817905426025,
+          "classifier_YOLO_probability": 0.008053211495280266,
+          "background_probability": 0.00020298862364143133,
+          "decision": "retained_YOLO_classifier_uncertain"
+        }
+      ],
+      "detections": [
+        {
+          "class_id": 2,
+          "confidence": 0.797085702419281,
+          "bbox": [
+            63.634925842285156,
+            133.04103088378906,
+            91.82343292236328,
+            187.07957458496094
+          ],
+          "classifier_id": 2,
+          "classifier_probability": 0.8087872862815857,
+          "classifier_margin": 0.7666747570037842,
+          "classifier_YOLO_probability": 0.8087872862815857,
+          "background_probability": 0.0003515926073305309,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Tropicana"
+        },
+        {
+          "class_id": 4,
+          "confidence": 0.8762552738189697,
+          "bbox": [
+            209.2878875732422,
+            324.89373779296875,
+            225.95730590820312,
+            362.0879821777344
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.8762552738189697,
+          "classifier_margin": 0.8580155372619629,
+          "classifier_YOLO_probability": 0.004169957246631384,
+          "background_probability": 0.00011803970846813172,
+          "YOLO_class_id": 60,
+          "YOLO_confidence": 0.20180970430374146,
+          "decision": "real_appearance_review",
+          "SKU": "AD Calcium Milk"
+        },
+        {
+          "class_id": 5,
+          "confidence": 0.8709853291511536,
+          "bbox": [
+            127.05121612548828,
+            119.8010482788086,
+            149.72389221191406,
+            160.8749542236328
+          ],
+          "classifier_id": 5,
+          "classifier_probability": 0.8709853291511536,
+          "classifier_margin": 0.8501937985420227,
+          "classifier_YOLO_probability": 0.8709853291511536,
+          "background_probability": 0.00011339937918819487,
+          "YOLO_class_id": 5,
+          "YOLO_confidence": 0.3128042221069336,
+          "decision": "real_appearance_review",
+          "SKU": "Aojiru"
+        },
+        {
+          "class_id": 5,
+          "confidence": 0.29142531752586365,
+          "bbox": [
+            109.04669189453125,
+            125.96809387207031,
+            131.38250732421875,
+            173.02439880371094
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.7789913415908813,
+          "classifier_margin": 0.7109271883964539,
+          "classifier_YOLO_probability": 0.03019145131111145,
+          "background_probability": 0.00014217941497918218,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Aojiru"
+        },
+        {
+          "class_id": 7,
+          "confidence": 0.8714727759361267,
+          "bbox": [
+            161.64898681640625,
+            353.0685729980469,
+            184.03567504882812,
+            389.5576171875
+          ],
+          "classifier_id": 7,
+          "classifier_probability": 0.8714727759361267,
+          "classifier_margin": 0.8320267200469971,
+          "classifier_YOLO_probability": 0.8714727759361267,
+          "background_probability": 8.348400115210097e-06,
+          "YOLO_class_id": 7,
+          "YOLO_confidence": 0.541050374507904,
+          "decision": "real_appearance_review",
+          "SKU": "Wanglaoji"
+        },
+        {
+          "class_id": 11,
+          "confidence": 0.4930274188518524,
+          "bbox": [
+            108.34249114990234,
+            233.7425537109375,
+            125.28475952148438,
+            265.5204162597656
+          ],
+          "classifier_id": 11,
+          "classifier_probability": 0.8046079277992249,
+          "classifier_margin": 0.7247848510742188,
+          "classifier_YOLO_probability": 0.8046079277992249,
+          "background_probability": 7.923314842628315e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "HK Orange Fanta"
+        },
+        {
+          "class_id": 14,
+          "confidence": 0.33671391010284424,
+          "bbox": [
+            149.57113647460938,
+            183.6155548095703,
+            173.6044464111328,
+            237.17620849609375
+          ],
+          "classifier_id": 14,
+          "classifier_probability": 0.7764042019844055,
+          "classifier_margin": 0.7559337019920349,
+          "classifier_YOLO_probability": 0.7764042019844055,
+          "background_probability": 0.00016256437811534852,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Nongfu Spring"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.3747960925102234,
+          "bbox": [
+            165.94664001464844,
+            169.7354278564453,
+            189.2079315185547,
+            233.41314697265625
+          ],
+          "classifier_id": 60,
+          "classifier_probability": 0.6679261922836304,
+          "classifier_margin": 0.4867238700389862,
+          "classifier_YOLO_probability": 0.18120232224464417,
+          "background_probability": 8.893150516087189e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Sprite"
+        },
+        {
+          "class_id": 16,
+          "confidence": 0.2672811448574066,
+          "bbox": [
+            63.13865280151367,
+            332.2754821777344,
+            85.89513397216797,
+            381.2082214355469
+          ],
+          "classifier_id": 16,
+          "classifier_probability": 0.31612133979797363,
+          "classifier_margin": 0.27279993891716003,
+          "classifier_YOLO_probability": 0.31612133979797363,
+          "background_probability": 0.0017582195578143,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Dahongpao Milk Tea"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.8694046139717102,
+          "bbox": [
+            149.23129272460938,
+            261.0576171875,
+            174.084716796875,
+            319.73046875
+          ],
+          "classifier_id": 22,
+          "classifier_probability": 0.8694046139717102,
+          "classifier_margin": 0.8457286357879639,
+          "classifier_YOLO_probability": 0.8694046139717102,
+          "background_probability": 6.06825269642286e-05,
+          "YOLO_class_id": 22,
+          "YOLO_confidence": 0.5382691621780396,
+          "decision": "real_appearance_review",
+          "SKU": "Bottled Coca-Cola"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.45849430561065674,
+          "bbox": [
+            167.39955139160156,
+            260.60540771484375,
+            190.97341918945312,
+            322.43048095703125
+          ],
+          "classifier_id": 22,
+          "classifier_probability": 0.7968540191650391,
+          "classifier_margin": 0.7615357637405396,
+          "classifier_YOLO_probability": 0.7968540191650391,
+          "background_probability": 0.00012300658272579312,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Bottled Coca-Cola"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.38520053029060364,
+          "bbox": [
+            220.9175567626953,
+            247.32440185546875,
+            239.36468505859375,
+            298.30316162109375
+          ],
+          "classifier_id": 55,
+          "classifier_probability": 0.35472235083580017,
+          "classifier_margin": 0.1418289989233017,
+          "classifier_YOLO_probability": 0.00515204481780529,
+          "background_probability": 6.215485336724669e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Bottled Coca-Cola"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.29475510120391846,
+          "bbox": [
+            306.76580810546875,
+            251.816650390625,
+            344.697509765625,
+            317.33612060546875
+          ],
+          "classifier_id": 22,
+          "classifier_probability": 0.6860716938972473,
+          "classifier_margin": 0.6087255477905273,
+          "classifier_YOLO_probability": 0.6860716938972473,
+          "background_probability": 0.0001316986745223403,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Bottled Coca-Cola"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.38390153646469116,
+          "bbox": [
+            314.1160888671875,
+            132.2726593017578,
+            330.4712219238281,
+            166.69332885742188
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.793958842754364,
+          "classifier_margin": 0.7542329430580139,
+          "classifier_YOLO_probability": 0.793958842754364,
+          "background_probability": 0.00015099169104360044,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Schweppes C"
+        },
+        {
+          "class_id": 37,
+          "confidence": 0.6222317814826965,
+          "bbox": [
+            177.94143676757812,
+            259.96002197265625,
+            210.1793670654297,
+            316.2515563964844
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.5579925775527954,
+          "classifier_margin": 0.4898442327976227,
+          "classifier_YOLO_probability": 0.0008568248013034463,
+          "background_probability": 6.378762191161513e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Arizona Fruit Punch"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.4514617919921875,
+          "bbox": [
+            103.59188079833984,
+            318.31585693359375,
+            122.56725311279297,
+            362.96185302734375
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.25665798783302307,
+          "classifier_margin": 0.16142117977142334,
+          "classifier_YOLO_probability": 0.02091008983552456,
+          "background_probability": 0.00024081749143078923,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.34571075439453125,
+          "bbox": [
+            68.96156311035156,
+            235.1610565185547,
+            86.73736572265625,
+            287.05706787109375
+          ],
+          "classifier_id": 96,
+          "classifier_probability": 0.15133003890514374,
+          "classifier_margin": 0.08616212755441666,
+          "classifier_YOLO_probability": 0.013014541938900948,
+          "background_probability": 0.0007052303990349174,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.28332841396331787,
+          "bbox": [
+            136.82713317871094,
+            182.66046142578125,
+            155.81170654296875,
+            244.78138732910156
+          ],
+          "classifier_id": 14,
+          "classifier_probability": 0.2059497833251953,
+          "classifier_margin": 0.08941276371479034,
+          "classifier_YOLO_probability": 0.11653701961040497,
+          "background_probability": 0.00048688927199691534,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.2589702308177948,
+          "bbox": [
+            148.01918029785156,
+            117.22770690917969,
+            163.67593383789062,
+            152.60594177246094
+          ],
+          "classifier_id": 6,
+          "classifier_probability": 0.18381793797016144,
+          "classifier_margin": 0.011863663792610168,
+          "classifier_YOLO_probability": 0.0006465711630880833,
+          "background_probability": 0.0008502950076945126,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 60,
+          "confidence": 0.8895213603973389,
+          "bbox": [
+            185.99925231933594,
+            167.2384490966797,
+            207.72373962402344,
+            221.62680053710938
+          ],
+          "classifier_id": 60,
+          "classifier_probability": 0.8895213603973389,
+          "classifier_margin": 0.8348486423492432,
+          "classifier_YOLO_probability": 0.8895213603973389,
+          "background_probability": 6.88247091602534e-05,
+          "YOLO_class_id": 60,
+          "YOLO_confidence": 0.10871436446905136,
+          "decision": "real_appearance_review",
+          "SKU": "Cestbon"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.8795151710510254,
+          "bbox": [
+            266.9813537597656,
+            53.8628044128418,
+            290.3113708496094,
+            100.23985290527344
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.984998881816864,
+          "classifier_margin": 0.9829692244529724,
+          "classifier_YOLO_probability": 0.984998881816864,
+          "background_probability": 1.6178013538592495e-05,
+          "decision": "protected_YOLO",
+          "SKU": "Minute Maid Peach"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.5904926061630249,
+          "bbox": [
+            233.66392517089844,
+            68.48900604248047,
+            253.75877380371094,
+            114.3612060546875
+          ],
+          "classifier_id": 68,
+          "classifier_probability": 0.41307970881462097,
+          "classifier_margin": 0.3626657724380493,
+          "classifier_YOLO_probability": 0.010641402564942837,
+          "background_probability": 0.0003674579784274101,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Minute Maid Peach"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.5485965013504028,
+          "bbox": [
+            166.3557586669922,
+            105.09629821777344,
+            183.36778259277344,
+            142.943115234375
+          ],
+          "classifier_id": 7,
+          "classifier_probability": 0.3506600558757782,
+          "classifier_margin": 0.24240300059318542,
+          "classifier_YOLO_probability": 0.006001320667564869,
+          "background_probability": 0.00023777640308253467,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Minute Maid Peach"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.44914060831069946,
+          "bbox": [
+            259.4720458984375,
+            132.0652313232422,
+            280.06781005859375,
+            190.02493286132812
+          ],
+          "classifier_id": 25,
+          "classifier_probability": 0.1259273737668991,
+          "classifier_margin": 0.03848279267549515,
+          "classifier_YOLO_probability": 0.009587443433701992,
+          "background_probability": 0.001020084135234356,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Minute Maid Peach"
+        },
+        {
+          "class_id": 62,
+          "confidence": 0.9601735472679138,
+          "bbox": [
+            203.62344360351562,
+            178.9539794921875,
+            223.76499938964844,
+            214.6551513671875
+          ],
+          "classifier_id": 62,
+          "classifier_probability": 0.9601735472679138,
+          "classifier_margin": 0.9500574469566345,
+          "classifier_YOLO_probability": 0.9601735472679138,
+          "background_probability": 4.763122706208378e-05,
+          "YOLO_class_id": 62,
+          "YOLO_confidence": 0.25643283128738403,
+          "decision": "real_appearance_review",
+          "SKU": "Miranda Peach"
+        },
+        {
+          "class_id": 62,
+          "confidence": 0.6405166387557983,
+          "bbox": [
+            135.87197875976562,
+            305.063232421875,
+            153.1504669189453,
+            346.013427734375
+          ],
+          "classifier_id": 63,
+          "classifier_probability": 0.37920257449150085,
+          "classifier_margin": 0.14269490540027618,
+          "classifier_YOLO_probability": 0.0017519580433145165,
+          "background_probability": 7.157370419008657e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Miranda Peach"
+        },
+        {
+          "class_id": 62,
+          "confidence": 0.4207797050476074,
+          "bbox": [
+            247.2661590576172,
+            299.3705749511719,
+            265.06170654296875,
+            348.0011901855469
+          ],
+          "classifier_id": 27,
+          "classifier_probability": 0.3139999210834503,
+          "classifier_margin": 0.20109203457832336,
+          "classifier_YOLO_probability": 0.0231870636343956,
+          "background_probability": 0.00012125531065976247,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Miranda Peach"
+        },
+        {
+          "class_id": 63,
+          "confidence": 0.606500506401062,
+          "bbox": [
+            248.0777587890625,
+            56.314964294433594,
+            272.88714599609375,
+            110.08415222167969
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.6443723440170288,
+          "classifier_margin": 0.5770766735076904,
+          "classifier_YOLO_probability": 0.006840728223323822,
+          "background_probability": 0.0003275472263339907,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Ganten"
+        },
+        {
+          "class_id": 63,
+          "confidence": 0.4335888922214508,
+          "bbox": [
+            253.3378143310547,
+            291.1073913574219,
+            277.9789733886719,
+            344.0096740722656
+          ],
+          "classifier_id": 14,
+          "classifier_probability": 0.31856945157051086,
+          "classifier_margin": 0.17619867622852325,
+          "classifier_YOLO_probability": 0.04341316968202591,
+          "background_probability": 0.00040372679359279573,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Ganten"
+        },
+        {
+          "class_id": 63,
+          "confidence": 0.2768060266971588,
+          "bbox": [
+            198.10792541503906,
+            89.81094360351562,
+            214.95455932617188,
+            128.53160095214844
+          ],
+          "classifier_id": 27,
+          "classifier_probability": 0.44575124979019165,
+          "classifier_margin": 0.28421592712402344,
+          "classifier_YOLO_probability": 0.0787205845117569,
+          "background_probability": 6.747210136381909e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Ganten"
+        },
+        {
+          "class_id": 67,
+          "confidence": 0.5711504817008972,
+          "bbox": [
+            203.59471130371094,
+            70.2820816040039,
+            238.7596893310547,
+            123.78191375732422
+          ],
+          "classifier_id": 59,
+          "classifier_probability": 0.8109233379364014,
+          "classifier_margin": 0.7939817905426025,
+          "classifier_YOLO_probability": 0.008053211495280266,
+          "background_probability": 0.00020298862364143133,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Arizona Arnold"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.9488270878791809,
+          "bbox": [
+            121.73703002929688,
+            317.3628845214844,
+            138.79973602294922,
+            353.39532470703125
+          ],
+          "view": "61_175",
+          "proposed_id": 19,
+          "old_probability": 0.9685242176055908,
+          "new_probability": 0.9636563062667847,
+          "YOLO_class_id": 91,
+          "YOLO_confidence": 0.057833485305309296,
+          "decision": "guarded_overlap_recovery",
+          "crop_consensus_votes": 9,
+          "SKU": "Pepsi"
+        },
+        {
+          "class_id": 1,
+          "confidence": 0.9554999470710754,
+          "bbox": [
+            48.33160400390625,
+            158.40048217773438,
+            63.05697250366211,
+            195.28543090820312
+          ],
+          "view": "0_0",
+          "proposed_id": 1,
+          "old_probability": 0.9598644971847534,
+          "new_probability": 0.9487751722335815,
+          "YOLO_class_id": 1,
+          "YOLO_confidence": 0.0527394562959671,
+          "decision": "guarded_overlap_recovery",
+          "crop_consensus_votes": 9,
+          "SKU": "If Coconut"
+        }
+      ],
+      "changes": [],
+      "added": [
+        {
+          "class_id": 19,
+          "confidence": 0.9488270878791809,
+          "bbox": [
+            121.73703002929688,
+            317.3628845214844,
+            138.79973602294922,
+            353.39532470703125
+          ],
+          "view": "61_175",
+          "proposed_id": 19,
+          "old_probability": 0.9685242176055908,
+          "new_probability": 0.9636563062667847,
+          "YOLO_class_id": 91,
+          "YOLO_confidence": 0.057833485305309296,
+          "decision": "guarded_overlap_recovery",
+          "crop_consensus_votes": 9,
+          "SKU": "Pepsi"
+        },
+        {
+          "class_id": 1,
+          "confidence": 0.9554999470710754,
+          "bbox": [
+            48.33160400390625,
+            158.40048217773438,
+            63.05697250366211,
+            195.28543090820312
+          ],
+          "view": "0_0",
+          "proposed_id": 1,
+          "old_probability": 0.9598644971847534,
+          "new_probability": 0.9487751722335815,
+          "YOLO_class_id": 1,
+          "YOLO_confidence": 0.0527394562959671,
+          "decision": "guarded_overlap_recovery",
+          "crop_consensus_votes": 9,
+          "SKU": "If Coconut"
+        }
+      ],
+      "seconds": 2.6305907601490617
+    },
+    {
+      "shelf": "right_shelf",
+      "crop_xyxy_upright": [
+        462,
+        28,
+        1095,
+        525
+      ],
+      "baseline": [
+        {
+          "class_id": 1,
+          "confidence": 0.8977243900299072,
+          "bbox": [
+            219.1299285888672,
+            311.5848693847656,
+            240.410400390625,
+            360.069580078125
+          ],
+          "classifier_id": 1,
+          "classifier_probability": 0.8977243900299072,
+          "classifier_margin": 0.850332498550415,
+          "classifier_YOLO_probability": 0.8977243900299072,
+          "background_probability": 6.978041346883401e-05,
+          "YOLO_class_id": 1,
+          "YOLO_confidence": 0.04084814339876175,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 2,
+          "confidence": 0.9063059091567993,
+          "bbox": [
+            31.217409133911133,
+            273.71466064453125,
+            51.00876235961914,
+            324.7218933105469
+          ],
+          "classifier_id": 2,
+          "classifier_probability": 0.9063059091567993,
+          "classifier_margin": 0.8925072550773621,
+          "classifier_YOLO_probability": 0.9063059091567993,
+          "background_probability": 0.00027407059678807855,
+          "YOLO_class_id": 2,
+          "YOLO_confidence": 0.7656792402267456,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 2,
+          "confidence": 0.7719917893409729,
+          "bbox": [
+            61.16453170776367,
+            272.1551208496094,
+            80.10932159423828,
+            324.0790710449219
+          ],
+          "classifier_id": 2,
+          "classifier_probability": 0.6532725095748901,
+          "classifier_margin": 0.6158146262168884,
+          "classifier_YOLO_probability": 0.6532725095748901,
+          "background_probability": 0.0008207453065551817,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 2,
+          "confidence": 0.7164486646652222,
+          "bbox": [
+            47.28239822387695,
+            272.637451171875,
+            64.90843200683594,
+            324.44830322265625
+          ],
+          "classifier_id": 2,
+          "classifier_probability": 0.8368101119995117,
+          "classifier_margin": 0.8211308121681213,
+          "classifier_YOLO_probability": 0.8368101119995117,
+          "background_probability": 0.0007980074733495712,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.8102249503135681,
+          "bbox": [
+            34.38833236694336,
+            226.55917358398438,
+            52.98788833618164,
+            260.3255310058594
+          ],
+          "classifier_id": 92,
+          "classifier_probability": 0.30755969882011414,
+          "classifier_margin": 0.07220703363418579,
+          "classifier_YOLO_probability": 0.016031665727496147,
+          "background_probability": 0.0011082992423325777,
+          "decision": "protected_YOLO"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.5861837267875671,
+          "bbox": [
+            171.0905303955078,
+            72.74897766113281,
+            189.69808959960938,
+            104.861328125
+          ],
+          "classifier_id": 27,
+          "classifier_probability": 0.16154876351356506,
+          "classifier_margin": 0.05429399758577347,
+          "classifier_YOLO_probability": 0.026197174564003944,
+          "background_probability": 0.0004978503566235304,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.43746015429496765,
+          "bbox": [
+            189.4607391357422,
+            70.07559967041016,
+            212.2244415283203,
+            107.70524597167969
+          ],
+          "classifier_id": 27,
+          "classifier_probability": 0.35722634196281433,
+          "classifier_margin": 0.2673206031322479,
+          "classifier_YOLO_probability": 0.06097855418920517,
+          "background_probability": 0.0001603259879630059,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.43590548634529114,
+          "bbox": [
+            330.66265869140625,
+            190.32630920410156,
+            350.3668212890625,
+            227.583251953125
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.30057114362716675,
+          "classifier_margin": 0.04186496138572693,
+          "classifier_YOLO_probability": 0.0025616849306970835,
+          "background_probability": 0.0012417706893756986,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.4216148257255554,
+          "bbox": [
+            55.59052276611328,
+            146.9727325439453,
+            72.10173797607422,
+            182.4097137451172
+          ],
+          "classifier_id": 57,
+          "classifier_probability": 0.3165273070335388,
+          "classifier_margin": 0.1889762580394745,
+          "classifier_YOLO_probability": 0.022494550794363022,
+          "background_probability": 0.0005549184861592948,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.29899004101753235,
+          "bbox": [
+            560.3626708984375,
+            126.28968048095703,
+            575.4164428710938,
+            152.6552276611328
+          ],
+          "classifier_id": 101,
+          "classifier_probability": 0.40931400656700134,
+          "classifier_margin": 0.02172553539276123,
+          "classifier_YOLO_probability": 0.001278155716136098,
+          "background_probability": 7.725268369540572e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 4,
+          "confidence": 0.974299967288971,
+          "bbox": [
+            424.7641906738281,
+            294.58746337890625,
+            440.6804504394531,
+            335.89337158203125
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.974299967288971,
+          "classifier_margin": 0.9597657918930054,
+          "classifier_YOLO_probability": 0.974299967288971,
+          "background_probability": 5.370470171328634e-05,
+          "YOLO_class_id": 4,
+          "YOLO_confidence": 0.5914538502693176,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 4,
+          "confidence": 0.969148576259613,
+          "bbox": [
+            412.7612609863281,
+            301.9515686035156,
+            431.0028991699219,
+            344.0975036621094
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.969148576259613,
+          "classifier_margin": 0.9655267000198364,
+          "classifier_YOLO_probability": 0.969148576259613,
+          "background_probability": 4.918290505884215e-05,
+          "YOLO_class_id": 4,
+          "YOLO_confidence": 0.31210437417030334,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 4,
+          "confidence": 0.9246916174888611,
+          "bbox": [
+            436.6888427734375,
+            285.6168212890625,
+            454.7599182128906,
+            340.1651916503906
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.9246916174888611,
+          "classifier_margin": 0.9135375618934631,
+          "classifier_YOLO_probability": 0.9246916174888611,
+          "background_probability": 0.0008249998209066689,
+          "YOLO_class_id": 4,
+          "YOLO_confidence": 0.040351733565330505,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 4,
+          "confidence": 0.30315205454826355,
+          "bbox": [
+            542.5199584960938,
+            236.22523498535156,
+            564.17529296875,
+            272.95867919921875
+          ],
+          "classifier_id": 47,
+          "classifier_probability": 0.8153759241104126,
+          "classifier_margin": 0.7701603770256042,
+          "classifier_YOLO_probability": 0.014290258288383484,
+          "background_probability": 0.00035176583332940936,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 7,
+          "confidence": 0.36731061339378357,
+          "bbox": [
+            143.9528045654297,
+            253.8548583984375,
+            161.6304931640625,
+            284.95751953125
+          ],
+          "classifier_id": 7,
+          "classifier_probability": 0.35449743270874023,
+          "classifier_margin": 0.17282404005527496,
+          "classifier_YOLO_probability": 0.35449743270874023,
+          "background_probability": 0.00011982625437667593,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.9856897592544556,
+          "bbox": [
+            305.88153076171875,
+            288.7726745605469,
+            325.3771057128906,
+            322.527099609375
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.9856897592544556,
+          "classifier_margin": 0.9745345711708069,
+          "classifier_YOLO_probability": 0.9856897592544556,
+          "background_probability": 1.6374376627936726e-06,
+          "YOLO_class_id": 15,
+          "YOLO_confidence": 0.6827070116996765,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.9751713275909424,
+          "bbox": [
+            337.09417724609375,
+            272.5505065917969,
+            352.0821228027344,
+            297.8126220703125
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.9751713275909424,
+          "classifier_margin": 0.9682565331459045,
+          "classifier_YOLO_probability": 0.9751713275909424,
+          "background_probability": 3.862176981783705e-06,
+          "YOLO_class_id": 15,
+          "YOLO_confidence": 0.17553585767745972,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.9698681831359863,
+          "bbox": [
+            282.0919189453125,
+            283.34991455078125,
+            301.7170715332031,
+            316.0865478515625
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.9698681831359863,
+          "classifier_margin": 0.9472373127937317,
+          "classifier_YOLO_probability": 0.9698681831359863,
+          "background_probability": 2.2333176730171544e-06,
+          "YOLO_class_id": 15,
+          "YOLO_confidence": 0.3956792652606964,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.9435710310935974,
+          "bbox": [
+            300.04803466796875,
+            275.7132568359375,
+            316.7690734863281,
+            308.0085754394531
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.9435710310935974,
+          "classifier_margin": 0.9115344285964966,
+          "classifier_YOLO_probability": 0.9435710310935974,
+          "background_probability": 3.415653918636963e-05,
+          "YOLO_class_id": 15,
+          "YOLO_confidence": 0.47951245307922363,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.9374094605445862,
+          "bbox": [
+            314.3916015625,
+            267.3077697753906,
+            337.4139709472656,
+            320.0528564453125
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.9374094605445862,
+          "classifier_margin": 0.9136531352996826,
+          "classifier_YOLO_probability": 0.9374094605445862,
+          "background_probability": 1.5464989701285958e-05,
+          "YOLO_class_id": 15,
+          "YOLO_confidence": 0.388532817363739,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.6721617579460144,
+          "bbox": [
+            88.66119384765625,
+            289.1898193359375,
+            108.70162963867188,
+            324.7208557128906
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.5654222965240479,
+          "classifier_margin": 0.30835726857185364,
+          "classifier_YOLO_probability": 0.5654222965240479,
+          "background_probability": 6.204868986969814e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.5929734706878662,
+          "bbox": [
+            71.92534637451172,
+            233.2779083251953,
+            88.93663024902344,
+            269.0317077636719
+          ],
+          "classifier_id": 94,
+          "classifier_probability": 0.8369172215461731,
+          "classifier_margin": 0.8041921257972717,
+          "classifier_YOLO_probability": 0.017493870109319687,
+          "background_probability": 7.355697016464546e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.5231508016586304,
+          "bbox": [
+            77.15715026855469,
+            292.8086242675781,
+            90.62902069091797,
+            322.1535949707031
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.6045565605163574,
+          "classifier_margin": 0.5311897397041321,
+          "classifier_YOLO_probability": 0.6045565605163574,
+          "background_probability": 0.00016474095173180103,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.41835156083106995,
+          "bbox": [
+            323.6061096191406,
+            276.455810546875,
+            339.9538879394531,
+            321.32904052734375
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.8472275137901306,
+          "classifier_margin": 0.7712298035621643,
+          "classifier_YOLO_probability": 0.8472275137901306,
+          "background_probability": 6.435636896640062e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.2772829830646515,
+          "bbox": [
+            113.58243560791016,
+            157.79859924316406,
+            130.5198516845703,
+            189.62535095214844
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.504155695438385,
+          "classifier_margin": 0.3114301860332489,
+          "classifier_YOLO_probability": 0.504155695438385,
+          "background_probability": 0.000187039389857091,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 16,
+          "confidence": 0.8816748261451721,
+          "bbox": [
+            158.06442260742188,
+            306.4957275390625,
+            174.51193237304688,
+            350.4391174316406
+          ],
+          "classifier_id": 16,
+          "classifier_probability": 0.8816748261451721,
+          "classifier_margin": 0.8098727464675903,
+          "classifier_YOLO_probability": 0.0006926554488018155,
+          "background_probability": 3.9329119317699224e-05,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.22985364496707916,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 16,
+          "confidence": 0.6311532855033875,
+          "bbox": [
+            170.67308044433594,
+            303.7745056152344,
+            184.70938110351562,
+            353.0482177734375
+          ],
+          "classifier_id": 16,
+          "classifier_probability": 0.46707504987716675,
+          "classifier_margin": 0.19074022769927979,
+          "classifier_YOLO_probability": 0.46707504987716675,
+          "background_probability": 0.0006289345328696072,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 16,
+          "confidence": 0.5446786880493164,
+          "bbox": [
+            181.670654296875,
+            299.16448974609375,
+            202.88479614257812,
+            357.42633056640625
+          ],
+          "classifier_id": 16,
+          "classifier_probability": 0.7318617701530457,
+          "classifier_margin": 0.6878828406333923,
+          "classifier_YOLO_probability": 0.7318617701530457,
+          "background_probability": 0.00035177168319933116,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 17,
+          "confidence": 0.9541647434234619,
+          "bbox": [
+            284.04864501953125,
+            260.223876953125,
+            300.6657409667969,
+            284.86181640625
+          ],
+          "classifier_id": 17,
+          "classifier_probability": 0.9541647434234619,
+          "classifier_margin": 0.9360788464546204,
+          "classifier_YOLO_probability": 0.9541647434234619,
+          "background_probability": 1.5660338021916687e-06,
+          "YOLO_class_id": 17,
+          "YOLO_confidence": 0.06581391394138336,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 17,
+          "confidence": 0.8599646091461182,
+          "bbox": [
+            257.7063293457031,
+            276.048095703125,
+            278.15789794921875,
+            309.72125244140625
+          ],
+          "classifier_id": 17,
+          "classifier_probability": 0.8599646091461182,
+          "classifier_margin": 0.8422538638114929,
+          "classifier_YOLO_probability": 0.8599646091461182,
+          "background_probability": 2.7156929718330503e-05,
+          "YOLO_class_id": 17,
+          "YOLO_confidence": 0.13406886160373688,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 17,
+          "confidence": 0.3184089958667755,
+          "bbox": [
+            273.7994079589844,
+            264.5442810058594,
+            290.6338806152344,
+            299.7774658203125
+          ],
+          "classifier_id": 17,
+          "classifier_probability": 0.4736781120300293,
+          "classifier_margin": 0.34871992468833923,
+          "classifier_YOLO_probability": 0.4736781120300293,
+          "background_probability": 8.327735122293234e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 17,
+          "confidence": 0.27813097834587097,
+          "bbox": [
+            247.392333984375,
+            263.99554443359375,
+            262.7774963378906,
+            294.4519348144531
+          ],
+          "classifier_id": 17,
+          "classifier_probability": 0.7042934894561768,
+          "classifier_margin": 0.6519162654876709,
+          "classifier_YOLO_probability": 0.7042934894561768,
+          "background_probability": 3.397318869247101e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.9863104820251465,
+          "bbox": [
+            205.55545043945312,
+            267.80908203125,
+            226.52987670898438,
+            299.31915283203125
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.9863104820251465,
+          "classifier_margin": 0.983198881149292,
+          "classifier_YOLO_probability": 0.9863104820251465,
+          "background_probability": 5.6000180848059244e-06,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.35039642453193665,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.9856292605400085,
+          "bbox": [
+            216.18115234375,
+            246.61968994140625,
+            233.3138885498047,
+            264.397705078125
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.9856292605400085,
+          "classifier_margin": 0.975870668888092,
+          "classifier_YOLO_probability": 0.9856292605400085,
+          "background_probability": 9.905313902436319e-08,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.10155098140239716,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.9836079478263855,
+          "bbox": [
+            199.57688903808594,
+            255.4016571044922,
+            217.60862731933594,
+            289.4565734863281
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.9836079478263855,
+          "classifier_margin": 0.9799461960792542,
+          "classifier_YOLO_probability": 0.9836079478263855,
+          "background_probability": 5.491132924362319e-06,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.11683179438114166,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.9674477577209473,
+          "bbox": [
+            183.34764099121094,
+            259.9336242675781,
+            205.4191436767578,
+            294.1201171875
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.9674477577209473,
+          "classifier_margin": 0.9549373388290405,
+          "classifier_YOLO_probability": 0.9674477577209473,
+          "background_probability": 8.06147545517888e-06,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.19996383786201477,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.959649384021759,
+          "bbox": [
+            235.41754150390625,
+            251.7677764892578,
+            250.36619567871094,
+            279.173828125
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.959649384021759,
+          "classifier_margin": 0.939278244972229,
+          "classifier_YOLO_probability": 0.959649384021759,
+          "background_probability": 5.760042768088169e-06,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.05454038083553314,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.8624354004859924,
+          "bbox": [
+            219.18304443359375,
+            259.9876403808594,
+            238.17848205566406,
+            292.61602783203125
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.8624354004859924,
+          "classifier_margin": 0.8228845000267029,
+          "classifier_YOLO_probability": 0.8624354004859924,
+          "background_probability": 2.3579425032949075e-05,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.6499154567718506,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.4093582332134247,
+          "bbox": [
+            54.92399215698242,
+            221.68829345703125,
+            72.31831359863281,
+            265.4418640136719
+          ],
+          "classifier_id": 76,
+          "classifier_probability": 0.31315919756889343,
+          "classifier_margin": 0.14648674428462982,
+          "classifier_YOLO_probability": 0.0026764385402202606,
+          "background_probability": 0.0010685313027352095,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.3168281614780426,
+          "bbox": [
+            66.27853393554688,
+            214.08889770507812,
+            86.2447509765625,
+            267.5863342285156
+          ],
+          "classifier_id": 94,
+          "classifier_probability": 0.3854905366897583,
+          "classifier_margin": 0.3180975317955017,
+          "classifier_YOLO_probability": 0.006469112820923328,
+          "background_probability": 0.000649418099783361,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.9665936231613159,
+          "bbox": [
+            327.444580078125,
+            334.7611999511719,
+            347.5486145019531,
+            391.0076599121094
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.9665936231613159,
+          "classifier_margin": 0.9581488370895386,
+          "classifier_YOLO_probability": 0.9665936231613159,
+          "background_probability": 4.3870564695680514e-05,
+          "YOLO_class_id": 23,
+          "YOLO_confidence": 0.1891011893749237,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.962139904499054,
+          "bbox": [
+            364.61749267578125,
+            342.5143127441406,
+            383.9622802734375,
+            396.9249572753906
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.962139904499054,
+          "classifier_margin": 0.9566759467124939,
+          "classifier_YOLO_probability": 0.962139904499054,
+          "background_probability": 9.871557267615572e-05,
+          "YOLO_class_id": 23,
+          "YOLO_confidence": 0.28846120834350586,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.9310684204101562,
+          "bbox": [
+            345.0147399902344,
+            336.8576354980469,
+            369.56903076171875,
+            399.61517333984375
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.9310684204101562,
+          "classifier_margin": 0.9221529364585876,
+          "classifier_YOLO_probability": 0.9310684204101562,
+          "background_probability": 0.00026229338254779577,
+          "YOLO_class_id": 23,
+          "YOLO_confidence": 0.6193206906318665,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.9157317876815796,
+          "bbox": [
+            307.9085388183594,
+            327.1551818847656,
+            331.7071228027344,
+            390.31402587890625
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.9157317876815796,
+          "classifier_margin": 0.9014986753463745,
+          "classifier_YOLO_probability": 0.9157317876815796,
+          "background_probability": 0.00011926946172025055,
+          "YOLO_class_id": 23,
+          "YOLO_confidence": 0.617362380027771,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.583137035369873,
+          "bbox": [
+            521.1177368164062,
+            214.39610290527344,
+            541.721435546875,
+            266.4297180175781
+          ],
+          "classifier_id": 89,
+          "classifier_probability": 0.11763660609722137,
+          "classifier_margin": 0.015853241086006165,
+          "classifier_YOLO_probability": 0.003259873017668724,
+          "background_probability": 0.0006316462531685829,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.5070586800575256,
+          "bbox": [
+            378.75433349609375,
+            342.3853759765625,
+            399.79400634765625,
+            395.7363586425781
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.8282579183578491,
+          "classifier_margin": 0.7698787450790405,
+          "classifier_YOLO_probability": 0.8282579183578491,
+          "background_probability": 0.0005055220099166036,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 27,
+          "confidence": 0.7699519991874695,
+          "bbox": [
+            396.5214538574219,
+            76.36357116699219,
+            414.47406005859375,
+            126.48858642578125
+          ],
+          "classifier_id": 27,
+          "classifier_probability": 0.27229636907577515,
+          "classifier_margin": 0.11211815476417542,
+          "classifier_YOLO_probability": 0.27229636907577515,
+          "background_probability": 0.0005541054415516555,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 27,
+          "confidence": 0.6630611419677734,
+          "bbox": [
+            383.07855224609375,
+            82.57527923583984,
+            400.52996826171875,
+            131.5802001953125
+          ],
+          "classifier_id": 97,
+          "classifier_probability": 0.16612812876701355,
+          "classifier_margin": 0.045560672879219055,
+          "classifier_YOLO_probability": 0.1205674558877945,
+          "background_probability": 0.00043781849672086537,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 27,
+          "confidence": 0.3287455141544342,
+          "bbox": [
+            490.75982666015625,
+            323.32891845703125,
+            509.9764099121094,
+            361.5428161621094
+          ],
+          "classifier_id": 87,
+          "classifier_probability": 0.27601563930511475,
+          "classifier_margin": 0.09689640998840332,
+          "classifier_YOLO_probability": 0.03920470178127289,
+          "background_probability": 0.0002497017849236727,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 27,
+          "confidence": 0.30061525106430054,
+          "bbox": [
+            72.66020202636719,
+            148.79736328125,
+            87.98273468017578,
+            184.39353942871094
+          ],
+          "classifier_id": 80,
+          "classifier_probability": 0.28311583399772644,
+          "classifier_margin": 0.11349636316299438,
+          "classifier_YOLO_probability": 0.11838988959789276,
+          "background_probability": 0.0003561954072210938,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 29,
+          "confidence": 0.37296587228775024,
+          "bbox": [
+            347.28118896484375,
+            283.7308654785156,
+            367.2872314453125,
+            321.63653564453125
+          ],
+          "classifier_id": 86,
+          "classifier_probability": 0.8176261782646179,
+          "classifier_margin": 0.7369669079780579,
+          "classifier_YOLO_probability": 0.08065929263830185,
+          "background_probability": 4.5773169404128566e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 35,
+          "confidence": 0.9886844754219055,
+          "bbox": [
+            503.3981628417969,
+            214.63877868652344,
+            525.8670654296875,
+            258.3581237792969
+          ],
+          "classifier_id": 35,
+          "classifier_probability": 0.9886844754219055,
+          "classifier_margin": 0.9830487370491028,
+          "classifier_YOLO_probability": 0.00010447180102346465,
+          "background_probability": 5.292658897815272e-06,
+          "YOLO_class_id": 1,
+          "YOLO_confidence": 0.1308564990758896,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 35,
+          "confidence": 0.9809149503707886,
+          "bbox": [
+            494.9127197265625,
+            224.6515655517578,
+            518.8153686523438,
+            261.50408935546875
+          ],
+          "classifier_id": 35,
+          "classifier_probability": 0.9809149503707886,
+          "classifier_margin": 0.9763643145561218,
+          "classifier_YOLO_probability": 0.0008674455457367003,
+          "background_probability": 1.2204043741803616e-05,
+          "YOLO_class_id": 1,
+          "YOLO_confidence": 0.42250511050224304,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 39,
+          "confidence": 0.8619508147239685,
+          "bbox": [
+            575.5824584960938,
+            227.37423706054688,
+            597.7595825195312,
+            275.5675354003906
+          ],
+          "classifier_id": 39,
+          "classifier_probability": 0.8619508147239685,
+          "classifier_margin": 0.8433272242546082,
+          "classifier_YOLO_probability": 0.0022078074980527163,
+          "background_probability": 0.00024198317260015756,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.5252323150634766,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 40,
+          "confidence": 0.9796068072319031,
+          "bbox": [
+            469.770263671875,
+            209.69595336914062,
+            489.640869140625,
+            256.63861083984375
+          ],
+          "classifier_id": 40,
+          "classifier_probability": 0.9796068072319031,
+          "classifier_margin": 0.9779781699180603,
+          "classifier_YOLO_probability": 0.0009849072666838765,
+          "background_probability": 0.00018565909704193473,
+          "YOLO_class_id": 5,
+          "YOLO_confidence": 0.08225448429584503,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 44,
+          "confidence": 0.9793491363525391,
+          "bbox": [
+            577.1945190429688,
+            92.74585723876953,
+            605.8968505859375,
+            168.03468322753906
+          ],
+          "classifier_id": 44,
+          "classifier_probability": 0.9793491363525391,
+          "classifier_margin": 0.9760352969169617,
+          "classifier_YOLO_probability": 6.513426342280582e-05,
+          "background_probability": 0.0002676491276361048,
+          "YOLO_class_id": 61,
+          "YOLO_confidence": 0.3089119493961334,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 46,
+          "confidence": 0.9841426014900208,
+          "bbox": [
+            452.12310791015625,
+            193.48818969726562,
+            471.778564453125,
+            238.39019775390625
+          ],
+          "classifier_id": 46,
+          "classifier_probability": 0.9841426014900208,
+          "classifier_margin": 0.9815284609794617,
+          "classifier_YOLO_probability": 0.0004654012154787779,
+          "background_probability": 0.00010226048470940441,
+          "YOLO_class_id": 5,
+          "YOLO_confidence": 0.08056512475013733,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 46,
+          "confidence": 0.9490386843681335,
+          "bbox": [
+            439.2560729980469,
+            198.64248657226562,
+            460.89752197265625,
+            245.8807830810547
+          ],
+          "classifier_id": 46,
+          "classifier_probability": 0.9490386843681335,
+          "classifier_margin": 0.9446071982383728,
+          "classifier_YOLO_probability": 0.0015334690688177943,
+          "background_probability": 7.932236621854827e-05,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.1324896663427353,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 58,
+          "confidence": 0.9824180006980896,
+          "bbox": [
+            463.7509460449219,
+            108.54837036132812,
+            484.8681335449219,
+            146.23956298828125
+          ],
+          "classifier_id": 58,
+          "classifier_probability": 0.9824180006980896,
+          "classifier_margin": 0.97667396068573,
+          "classifier_YOLO_probability": 0.9824180006980896,
+          "background_probability": 6.809840124333277e-05,
+          "YOLO_class_id": 58,
+          "YOLO_confidence": 0.0775846466422081,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 58,
+          "confidence": 0.9004959464073181,
+          "bbox": [
+            462.03369140625,
+            104.45345306396484,
+            510.9369812011719,
+            150.04306030273438
+          ],
+          "classifier_id": 58,
+          "classifier_probability": 0.9004959464073181,
+          "classifier_margin": 0.8701461553573608,
+          "classifier_YOLO_probability": 0.9004959464073181,
+          "background_probability": 0.0011310562258586287,
+          "YOLO_class_id": 58,
+          "YOLO_confidence": 0.09097763895988464,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.9810015559196472,
+          "bbox": [
+            138.28221130371094,
+            295.0601501464844,
+            158.51893615722656,
+            343.9949035644531
+          ],
+          "classifier_id": 59,
+          "classifier_probability": 0.9810015559196472,
+          "classifier_margin": 0.9775281548500061,
+          "classifier_YOLO_probability": 0.9810015559196472,
+          "background_probability": 3.393264705664478e-05,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.19732962548732758,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.941592812538147,
+          "bbox": [
+            107.31676483154297,
+            291.5911865234375,
+            132.4009552001953,
+            344.6518859863281
+          ],
+          "classifier_id": 59,
+          "classifier_probability": 0.941592812538147,
+          "classifier_margin": 0.9347056746482849,
+          "classifier_YOLO_probability": 0.941592812538147,
+          "background_probability": 0.00016475441225338727,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.3877403736114502,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.6132060289382935,
+          "bbox": [
+            105.6086654663086,
+            221.5603790283203,
+            123.33616638183594,
+            277.4159240722656
+          ],
+          "classifier_id": 94,
+          "classifier_probability": 0.23908349871635437,
+          "classifier_margin": 0.16083885729312897,
+          "classifier_YOLO_probability": 0.06119720637798309,
+          "background_probability": 0.00280012097209692,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.5631318688392639,
+          "bbox": [
+            535.3809204101562,
+            309.2102355957031,
+            552.40478515625,
+            339.65966796875
+          ],
+          "classifier_id": 59,
+          "classifier_probability": 0.4357118606567383,
+          "classifier_margin": 0.14972949028015137,
+          "classifier_YOLO_probability": 0.4357118606567383,
+          "background_probability": 4.14105625168304e-06,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.4424684941768646,
+          "bbox": [
+            218.73194885253906,
+            71.60186767578125,
+            237.79385375976562,
+            109.28192901611328
+          ],
+          "classifier_id": 72,
+          "classifier_probability": 0.6833547949790955,
+          "classifier_margin": 0.6169199347496033,
+          "classifier_YOLO_probability": 0.020764851942658424,
+          "background_probability": 0.00023602561850566417,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.37385326623916626,
+          "bbox": [
+            536.6990966796875,
+            314.52972412109375,
+            555.9962158203125,
+            373.15118408203125
+          ],
+          "classifier_id": 95,
+          "classifier_probability": 0.2964378595352173,
+          "classifier_margin": 0.18631979823112488,
+          "classifier_YOLO_probability": 0.029388772323727608,
+          "background_probability": 0.001039818860590458,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.3348706066608429,
+          "bbox": [
+            318.7073669433594,
+            85.53302001953125,
+            338.93157958984375,
+            122.1129379272461
+          ],
+          "classifier_id": 74,
+          "classifier_probability": 0.7984210848808289,
+          "classifier_margin": 0.6724295020103455,
+          "classifier_YOLO_probability": 0.1259915828704834,
+          "background_probability": 1.4773063412576448e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.31661394238471985,
+          "bbox": [
+            61.579689025878906,
+            54.5911979675293,
+            78.75609588623047,
+            95.77631378173828
+          ],
+          "classifier_id": 99,
+          "classifier_probability": 0.28060755133628845,
+          "classifier_margin": 0.07923609018325806,
+          "classifier_YOLO_probability": 0.01595708355307579,
+          "background_probability": 0.003375988220795989,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.2920476198196411,
+          "bbox": [
+            122.4396743774414,
+            223.67103576660156,
+            141.24221801757812,
+            279.53887939453125
+          ],
+          "classifier_id": 89,
+          "classifier_probability": 0.15536163747310638,
+          "classifier_margin": 0.044878676533699036,
+          "classifier_YOLO_probability": 0.11048296093940735,
+          "background_probability": 0.0012703316751867533,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.9940310120582581,
+          "bbox": [
+            284.7961730957031,
+            323.0780029296875,
+            304.97821044921875,
+            378.0143127441406
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.9940310120582581,
+          "classifier_margin": 0.9932932257652283,
+          "classifier_YOLO_probability": 0.9940310120582581,
+          "background_probability": 2.3347924070549197e-05,
+          "YOLO_class_id": 61,
+          "YOLO_confidence": 0.485446959733963,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.9843232035636902,
+          "bbox": [
+            251.258056640625,
+            325.2107849121094,
+            271.5782165527344,
+            377.4343566894531
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.9616337418556213,
+          "classifier_margin": 0.9565052390098572,
+          "classifier_YOLO_probability": 0.9616337418556213,
+          "background_probability": 2.9240336516522802e-05,
+          "decision": "protected_YOLO"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.8925361633300781,
+          "bbox": [
+            240.584716796875,
+            322.1306457519531,
+            259.1150207519531,
+            375.2972717285156
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.9857956171035767,
+          "classifier_margin": 0.9814887642860413,
+          "classifier_YOLO_probability": 0.9857956171035767,
+          "background_probability": 1.1115494999103248e-05,
+          "decision": "protected_YOLO"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.8695152401924133,
+          "bbox": [
+            267.7674865722656,
+            319.5493469238281,
+            288.4963684082031,
+            378.9820861816406
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.861668586730957,
+          "classifier_margin": 0.8489934206008911,
+          "classifier_YOLO_probability": 0.861668586730957,
+          "background_probability": 0.00016236836381722242,
+          "decision": "protected_YOLO"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.5349034070968628,
+          "bbox": [
+            268.9863586425781,
+            81.01374816894531,
+            286.3835754394531,
+            114.7601318359375
+          ],
+          "classifier_id": 73,
+          "classifier_probability": 0.6528003215789795,
+          "classifier_margin": 0.5941656231880188,
+          "classifier_YOLO_probability": 0.032190483063459396,
+          "background_probability": 1.8453069060342386e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.3686666786670685,
+          "bbox": [
+            158.5594482421875,
+            60.09837341308594,
+            173.63525390625,
+            100.76885986328125
+          ],
+          "classifier_id": 37,
+          "classifier_probability": 0.2356557846069336,
+          "classifier_margin": 0.04881756007671356,
+          "classifier_YOLO_probability": 0.0009209633572027087,
+          "background_probability": 0.00016029206744860858,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.33482304215431213,
+          "bbox": [
+            233.44642639160156,
+            158.68446350097656,
+            248.9063262939453,
+            199.94302368164062
+          ],
+          "classifier_id": 74,
+          "classifier_probability": 0.19395561516284943,
+          "classifier_margin": 4.6133995056152344e-05,
+          "classifier_YOLO_probability": 0.10453259944915771,
+          "background_probability": 3.562354322639294e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 64,
+          "confidence": 0.32322341203689575,
+          "bbox": [
+            198.8404083251953,
+            160.32717895507812,
+            219.26547241210938,
+            204.25221252441406
+          ],
+          "classifier_id": 75,
+          "classifier_probability": 0.6535229682922363,
+          "classifier_margin": 0.5559291243553162,
+          "classifier_YOLO_probability": 0.05442526564002037,
+          "background_probability": 1.7513973944005556e-05,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 72,
+          "confidence": 0.9207068681716919,
+          "bbox": [
+            241.5236053466797,
+            74.14666748046875,
+            260.81048583984375,
+            112.19816589355469
+          ],
+          "classifier_id": 72,
+          "classifier_probability": 0.9207068681716919,
+          "classifier_margin": 0.9021617770195007,
+          "classifier_YOLO_probability": 0.00557757169008255,
+          "background_probability": 0.00019161196541972458,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.26653045415878296,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 73,
+          "confidence": 0.9543416500091553,
+          "bbox": [
+            293.87335205078125,
+            82.8502197265625,
+            312.5225830078125,
+            118.42571258544922
+          ],
+          "classifier_id": 73,
+          "classifier_probability": 0.9543416500091553,
+          "classifier_margin": 0.9480085968971252,
+          "classifier_YOLO_probability": 0.0012597771128639579,
+          "background_probability": 7.3771575443970505e-06,
+          "YOLO_class_id": 61,
+          "YOLO_confidence": 0.3659515678882599,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 74,
+          "confidence": 0.8653155565261841,
+          "bbox": [
+            345.2176513671875,
+            80.15599822998047,
+            368.4169006347656,
+            125.90110778808594
+          ],
+          "classifier_id": 74,
+          "classifier_probability": 0.8653155565261841,
+          "classifier_margin": 0.798175573348999,
+          "classifier_YOLO_probability": 0.00046836186083965003,
+          "background_probability": 1.0045548151538242e-05,
+          "YOLO_class_id": 23,
+          "YOLO_confidence": 0.4277760088443756,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 77,
+          "confidence": 0.9735971093177795,
+          "bbox": [
+            300.651123046875,
+            177.1084747314453,
+            321.09375,
+            220.67562866210938
+          ],
+          "classifier_id": 77,
+          "classifier_probability": 0.9735971093177795,
+          "classifier_margin": 0.9696877002716064,
+          "classifier_YOLO_probability": 0.0039093936793506145,
+          "background_probability": 0.0002234058774774894,
+          "YOLO_class_id": 27,
+          "YOLO_confidence": 0.19987505674362183,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 77,
+          "confidence": 0.9674221873283386,
+          "bbox": [
+            277.6123046875,
+            173.5428466796875,
+            296.0992736816406,
+            216.76507568359375
+          ],
+          "classifier_id": 77,
+          "classifier_probability": 0.9674221873283386,
+          "classifier_margin": 0.9647113084793091,
+          "classifier_YOLO_probability": 0.002097108168527484,
+          "background_probability": 0.00010947598639177158,
+          "YOLO_class_id": 27,
+          "YOLO_confidence": 0.0682830810546875,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 79,
+          "confidence": 0.9165536761283875,
+          "bbox": [
+            42.827003479003906,
+            139.4552459716797,
+            58.74042892456055,
+            179.78665161132812
+          ],
+          "classifier_id": 79,
+          "classifier_probability": 0.9165536761283875,
+          "classifier_margin": 0.9072555303573608,
+          "classifier_YOLO_probability": 0.00929815974086523,
+          "background_probability": 0.00017147153266705573,
+          "YOLO_class_id": 2,
+          "YOLO_confidence": 0.2668178379535675,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 79,
+          "confidence": 0.8502615094184875,
+          "bbox": [
+            26.750125885009766,
+            146.78956604003906,
+            41.2273063659668,
+            178.14862060546875
+          ],
+          "classifier_id": 79,
+          "classifier_probability": 0.8502615094184875,
+          "classifier_margin": 0.8168425559997559,
+          "classifier_YOLO_probability": 0.010442509315907955,
+          "background_probability": 0.00015946417988743633,
+          "YOLO_class_id": 2,
+          "YOLO_confidence": 0.6395083069801331,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 86,
+          "confidence": 0.9652337431907654,
+          "bbox": [
+            330.69244384765625,
+            292.82733154296875,
+            349.5153503417969,
+            326.04736328125
+          ],
+          "classifier_id": 86,
+          "classifier_probability": 0.9652337431907654,
+          "classifier_margin": 0.9470250010490417,
+          "classifier_YOLO_probability": 0.018208717927336693,
+          "background_probability": 5.7781662690103985e-06,
+          "YOLO_class_id": 29,
+          "YOLO_confidence": 0.32344332337379456,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 86,
+          "confidence": 0.9529340863227844,
+          "bbox": [
+            364.74981689453125,
+            275.8131408691406,
+            384.2643737792969,
+            320.6589050292969
+          ],
+          "classifier_id": 86,
+          "classifier_probability": 0.9529340863227844,
+          "classifier_margin": 0.9462274312973022,
+          "classifier_YOLO_probability": 0.004845461342483759,
+          "background_probability": 3.888715582434088e-05,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.2288288176059723,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 86,
+          "confidence": 0.9073273539543152,
+          "bbox": [
+            356.66259765625,
+            299.5306701660156,
+            374.8135681152344,
+            332.6028747558594
+          ],
+          "classifier_id": 86,
+          "classifier_probability": 0.9073273539543152,
+          "classifier_margin": 0.8576505184173584,
+          "classifier_YOLO_probability": 0.049676816910505295,
+          "background_probability": 1.55374964379007e-05,
+          "YOLO_class_id": 29,
+          "YOLO_confidence": 0.39497438073158264,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 86,
+          "confidence": 0.8688639998435974,
+          "bbox": [
+            371.2458190917969,
+            289.2392578125,
+            387.9168701171875,
+            323.8931579589844
+          ],
+          "classifier_id": 86,
+          "classifier_probability": 0.8688639998435974,
+          "classifier_margin": 0.8081480860710144,
+          "classifier_YOLO_probability": 0.01311882771551609,
+          "background_probability": 3.9552629459649324e-05,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.052908942103385925,
+          "decision": "real_appearance_review"
+        },
+        {
+          "class_id": 91,
+          "confidence": 0.32351604104042053,
+          "bbox": [
+            407.4004821777344,
+            191.84872436523438,
+            427.8707580566406,
+            241.4266815185547
+          ],
+          "classifier_id": 45,
+          "classifier_probability": 0.47381556034088135,
+          "classifier_margin": 0.29009854793548584,
+          "classifier_YOLO_probability": 0.1837170124053955,
+          "background_probability": 0.005426445044577122,
+          "decision": "retained_YOLO_classifier_uncertain"
+        },
+        {
+          "class_id": 101,
+          "confidence": 0.8714251518249512,
+          "bbox": [
+            542.439453125,
+            127.16799926757812,
+            563.6504516601562,
+            160.2465362548828
+          ],
+          "classifier_id": 101,
+          "classifier_probability": 0.8714251518249512,
+          "classifier_margin": 0.8304964900016785,
+          "classifier_YOLO_probability": 0.00039386822027154267,
+          "background_probability": 7.36657457309775e-05,
+          "YOLO_class_id": 3,
+          "YOLO_confidence": 0.06632274389266968,
+          "decision": "real_appearance_review"
+        }
+      ],
+      "detections": [
+        {
+          "class_id": 1,
+          "confidence": 0.8977243900299072,
+          "bbox": [
+            219.1299285888672,
+            311.5848693847656,
+            240.410400390625,
+            360.069580078125
+          ],
+          "classifier_id": 1,
+          "classifier_probability": 0.8977243900299072,
+          "classifier_margin": 0.850332498550415,
+          "classifier_YOLO_probability": 0.8977243900299072,
+          "background_probability": 6.978041346883401e-05,
+          "YOLO_class_id": 1,
+          "YOLO_confidence": 0.04084814339876175,
+          "decision": "real_appearance_review",
+          "SKU": "If Coconut"
+        },
+        {
+          "class_id": 2,
+          "confidence": 0.9063059091567993,
+          "bbox": [
+            31.217409133911133,
+            273.71466064453125,
+            51.00876235961914,
+            324.7218933105469
+          ],
+          "classifier_id": 2,
+          "classifier_probability": 0.9063059091567993,
+          "classifier_margin": 0.8925072550773621,
+          "classifier_YOLO_probability": 0.9063059091567993,
+          "background_probability": 0.00027407059678807855,
+          "YOLO_class_id": 2,
+          "YOLO_confidence": 0.7656792402267456,
+          "decision": "real_appearance_review",
+          "SKU": "Tropicana"
+        },
+        {
+          "class_id": 2,
+          "confidence": 0.7719917893409729,
+          "bbox": [
+            61.16453170776367,
+            272.1551208496094,
+            80.10932159423828,
+            324.0790710449219
+          ],
+          "classifier_id": 2,
+          "classifier_probability": 0.6532725095748901,
+          "classifier_margin": 0.6158146262168884,
+          "classifier_YOLO_probability": 0.6532725095748901,
+          "background_probability": 0.0008207453065551817,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Tropicana"
+        },
+        {
+          "class_id": 2,
+          "confidence": 0.7164486646652222,
+          "bbox": [
+            47.28239822387695,
+            272.637451171875,
+            64.90843200683594,
+            324.44830322265625
+          ],
+          "classifier_id": 2,
+          "classifier_probability": 0.8368101119995117,
+          "classifier_margin": 0.8211308121681213,
+          "classifier_YOLO_probability": 0.8368101119995117,
+          "background_probability": 0.0007980074733495712,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Tropicana"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.8102249503135681,
+          "bbox": [
+            34.38833236694336,
+            226.55917358398438,
+            52.98788833618164,
+            260.3255310058594
+          ],
+          "classifier_id": 92,
+          "classifier_probability": 0.30755969882011414,
+          "classifier_margin": 0.07220703363418579,
+          "classifier_YOLO_probability": 0.016031665727496147,
+          "background_probability": 0.0011082992423325777,
+          "decision": "protected_YOLO",
+          "SKU": "Daily C Grape Juice"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.5861837267875671,
+          "bbox": [
+            171.0905303955078,
+            72.74897766113281,
+            189.69808959960938,
+            104.861328125
+          ],
+          "classifier_id": 27,
+          "classifier_probability": 0.16154876351356506,
+          "classifier_margin": 0.05429399758577347,
+          "classifier_YOLO_probability": 0.026197174564003944,
+          "background_probability": 0.0004978503566235304,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Daily C Grape Juice"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.43746015429496765,
+          "bbox": [
+            189.4607391357422,
+            70.07559967041016,
+            212.2244415283203,
+            107.70524597167969
+          ],
+          "classifier_id": 27,
+          "classifier_probability": 0.35722634196281433,
+          "classifier_margin": 0.2673206031322479,
+          "classifier_YOLO_probability": 0.06097855418920517,
+          "background_probability": 0.0001603259879630059,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Daily C Grape Juice"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.43590548634529114,
+          "bbox": [
+            330.66265869140625,
+            190.32630920410156,
+            350.3668212890625,
+            227.583251953125
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.30057114362716675,
+          "classifier_margin": 0.04186496138572693,
+          "classifier_YOLO_probability": 0.0025616849306970835,
+          "background_probability": 0.0012417706893756986,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Daily C Grape Juice"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.4216148257255554,
+          "bbox": [
+            55.59052276611328,
+            146.9727325439453,
+            72.10173797607422,
+            182.4097137451172
+          ],
+          "classifier_id": 57,
+          "classifier_probability": 0.3165273070335388,
+          "classifier_margin": 0.1889762580394745,
+          "classifier_YOLO_probability": 0.022494550794363022,
+          "background_probability": 0.0005549184861592948,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Daily C Grape Juice"
+        },
+        {
+          "class_id": 3,
+          "confidence": 0.29899004101753235,
+          "bbox": [
+            560.3626708984375,
+            126.28968048095703,
+            575.4164428710938,
+            152.6552276611328
+          ],
+          "classifier_id": 101,
+          "classifier_probability": 0.40931400656700134,
+          "classifier_margin": 0.02172553539276123,
+          "classifier_YOLO_probability": 0.001278155716136098,
+          "background_probability": 7.725268369540572e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Daily C Grape Juice"
+        },
+        {
+          "class_id": 4,
+          "confidence": 0.974299967288971,
+          "bbox": [
+            424.7641906738281,
+            294.58746337890625,
+            440.6804504394531,
+            335.89337158203125
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.974299967288971,
+          "classifier_margin": 0.9597657918930054,
+          "classifier_YOLO_probability": 0.974299967288971,
+          "background_probability": 5.370470171328634e-05,
+          "YOLO_class_id": 4,
+          "YOLO_confidence": 0.5914538502693176,
+          "decision": "real_appearance_review",
+          "SKU": "AD Calcium Milk"
+        },
+        {
+          "class_id": 4,
+          "confidence": 0.969148576259613,
+          "bbox": [
+            412.7612609863281,
+            301.9515686035156,
+            431.0028991699219,
+            344.0975036621094
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.969148576259613,
+          "classifier_margin": 0.9655267000198364,
+          "classifier_YOLO_probability": 0.969148576259613,
+          "background_probability": 4.918290505884215e-05,
+          "YOLO_class_id": 4,
+          "YOLO_confidence": 0.31210437417030334,
+          "decision": "real_appearance_review",
+          "SKU": "AD Calcium Milk"
+        },
+        {
+          "class_id": 4,
+          "confidence": 0.9246916174888611,
+          "bbox": [
+            436.6888427734375,
+            285.6168212890625,
+            454.7599182128906,
+            340.1651916503906
+          ],
+          "classifier_id": 4,
+          "classifier_probability": 0.9246916174888611,
+          "classifier_margin": 0.9135375618934631,
+          "classifier_YOLO_probability": 0.9246916174888611,
+          "background_probability": 0.0008249998209066689,
+          "YOLO_class_id": 4,
+          "YOLO_confidence": 0.040351733565330505,
+          "decision": "real_appearance_review",
+          "SKU": "AD Calcium Milk"
+        },
+        {
+          "class_id": 4,
+          "confidence": 0.30315205454826355,
+          "bbox": [
+            542.5199584960938,
+            236.22523498535156,
+            564.17529296875,
+            272.95867919921875
+          ],
+          "classifier_id": 47,
+          "classifier_probability": 0.8153759241104126,
+          "classifier_margin": 0.7701603770256042,
+          "classifier_YOLO_probability": 0.014290258288383484,
+          "background_probability": 0.00035176583332940936,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "AD Calcium Milk"
+        },
+        {
+          "class_id": 7,
+          "confidence": 0.36731061339378357,
+          "bbox": [
+            143.9528045654297,
+            253.8548583984375,
+            161.6304931640625,
+            284.95751953125
+          ],
+          "classifier_id": 7,
+          "classifier_probability": 0.35449743270874023,
+          "classifier_margin": 0.17282404005527496,
+          "classifier_YOLO_probability": 0.35449743270874023,
+          "background_probability": 0.00011982625437667593,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Wanglaoji"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.9856897592544556,
+          "bbox": [
+            305.88153076171875,
+            288.7726745605469,
+            325.3771057128906,
+            322.527099609375
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.9856897592544556,
+          "classifier_margin": 0.9745345711708069,
+          "classifier_YOLO_probability": 0.9856897592544556,
+          "background_probability": 1.6374376627936726e-06,
+          "YOLO_class_id": 15,
+          "YOLO_confidence": 0.6827070116996765,
+          "decision": "real_appearance_review",
+          "SKU": "Sprite"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.9751713275909424,
+          "bbox": [
+            337.09417724609375,
+            272.5505065917969,
+            352.0821228027344,
+            297.8126220703125
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.9751713275909424,
+          "classifier_margin": 0.9682565331459045,
+          "classifier_YOLO_probability": 0.9751713275909424,
+          "background_probability": 3.862176981783705e-06,
+          "YOLO_class_id": 15,
+          "YOLO_confidence": 0.17553585767745972,
+          "decision": "real_appearance_review",
+          "SKU": "Sprite"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.9698681831359863,
+          "bbox": [
+            282.0919189453125,
+            283.34991455078125,
+            301.7170715332031,
+            316.0865478515625
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.9698681831359863,
+          "classifier_margin": 0.9472373127937317,
+          "classifier_YOLO_probability": 0.9698681831359863,
+          "background_probability": 2.2333176730171544e-06,
+          "YOLO_class_id": 15,
+          "YOLO_confidence": 0.3956792652606964,
+          "decision": "real_appearance_review",
+          "SKU": "Sprite"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.9435710310935974,
+          "bbox": [
+            300.04803466796875,
+            275.7132568359375,
+            316.7690734863281,
+            308.0085754394531
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.9435710310935974,
+          "classifier_margin": 0.9115344285964966,
+          "classifier_YOLO_probability": 0.9435710310935974,
+          "background_probability": 3.415653918636963e-05,
+          "YOLO_class_id": 15,
+          "YOLO_confidence": 0.47951245307922363,
+          "decision": "real_appearance_review",
+          "SKU": "Sprite"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.9374094605445862,
+          "bbox": [
+            314.3916015625,
+            267.3077697753906,
+            337.4139709472656,
+            320.0528564453125
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.9374094605445862,
+          "classifier_margin": 0.9136531352996826,
+          "classifier_YOLO_probability": 0.9374094605445862,
+          "background_probability": 1.5464989701285958e-05,
+          "YOLO_class_id": 15,
+          "YOLO_confidence": 0.388532817363739,
+          "decision": "real_appearance_review",
+          "SKU": "Sprite"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.6721617579460144,
+          "bbox": [
+            88.66119384765625,
+            289.1898193359375,
+            108.70162963867188,
+            324.7208557128906
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.5654222965240479,
+          "classifier_margin": 0.30835726857185364,
+          "classifier_YOLO_probability": 0.5654222965240479,
+          "background_probability": 6.204868986969814e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Sprite"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.5929734706878662,
+          "bbox": [
+            71.92534637451172,
+            233.2779083251953,
+            88.93663024902344,
+            269.0317077636719
+          ],
+          "classifier_id": 94,
+          "classifier_probability": 0.8369172215461731,
+          "classifier_margin": 0.8041921257972717,
+          "classifier_YOLO_probability": 0.017493870109319687,
+          "background_probability": 7.355697016464546e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Sprite"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.5231508016586304,
+          "bbox": [
+            77.15715026855469,
+            292.8086242675781,
+            90.62902069091797,
+            322.1535949707031
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.6045565605163574,
+          "classifier_margin": 0.5311897397041321,
+          "classifier_YOLO_probability": 0.6045565605163574,
+          "background_probability": 0.00016474095173180103,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Sprite"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.41835156083106995,
+          "bbox": [
+            323.6061096191406,
+            276.455810546875,
+            339.9538879394531,
+            321.32904052734375
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.8472275137901306,
+          "classifier_margin": 0.7712298035621643,
+          "classifier_YOLO_probability": 0.8472275137901306,
+          "background_probability": 6.435636896640062e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Sprite"
+        },
+        {
+          "class_id": 15,
+          "confidence": 0.2772829830646515,
+          "bbox": [
+            113.58243560791016,
+            157.79859924316406,
+            130.5198516845703,
+            189.62535095214844
+          ],
+          "classifier_id": 15,
+          "classifier_probability": 0.504155695438385,
+          "classifier_margin": 0.3114301860332489,
+          "classifier_YOLO_probability": 0.504155695438385,
+          "background_probability": 0.000187039389857091,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Sprite"
+        },
+        {
+          "class_id": 16,
+          "confidence": 0.8816748261451721,
+          "bbox": [
+            158.06442260742188,
+            306.4957275390625,
+            174.51193237304688,
+            350.4391174316406
+          ],
+          "classifier_id": 16,
+          "classifier_probability": 0.8816748261451721,
+          "classifier_margin": 0.8098727464675903,
+          "classifier_YOLO_probability": 0.0006926554488018155,
+          "background_probability": 3.9329119317699224e-05,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.22985364496707916,
+          "decision": "real_appearance_review",
+          "SKU": "Dahongpao Milk Tea"
+        },
+        {
+          "class_id": 16,
+          "confidence": 0.6311532855033875,
+          "bbox": [
+            170.67308044433594,
+            303.7745056152344,
+            184.70938110351562,
+            353.0482177734375
+          ],
+          "classifier_id": 16,
+          "classifier_probability": 0.46707504987716675,
+          "classifier_margin": 0.19074022769927979,
+          "classifier_YOLO_probability": 0.46707504987716675,
+          "background_probability": 0.0006289345328696072,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Dahongpao Milk Tea"
+        },
+        {
+          "class_id": 16,
+          "confidence": 0.5446786880493164,
+          "bbox": [
+            181.670654296875,
+            299.16448974609375,
+            202.88479614257812,
+            357.42633056640625
+          ],
+          "classifier_id": 16,
+          "classifier_probability": 0.7318617701530457,
+          "classifier_margin": 0.6878828406333923,
+          "classifier_YOLO_probability": 0.7318617701530457,
+          "background_probability": 0.00035177168319933116,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Dahongpao Milk Tea"
+        },
+        {
+          "class_id": 17,
+          "confidence": 0.9541647434234619,
+          "bbox": [
+            284.04864501953125,
+            260.223876953125,
+            300.6657409667969,
+            284.86181640625
+          ],
+          "classifier_id": 17,
+          "classifier_probability": 0.9541647434234619,
+          "classifier_margin": 0.9360788464546204,
+          "classifier_YOLO_probability": 0.9541647434234619,
+          "background_probability": 1.5660338021916687e-06,
+          "YOLO_class_id": 17,
+          "YOLO_confidence": 0.06581391394138336,
+          "decision": "real_appearance_review",
+          "SKU": "Coca-Cola"
+        },
+        {
+          "class_id": 17,
+          "confidence": 0.8599646091461182,
+          "bbox": [
+            257.7063293457031,
+            276.048095703125,
+            278.15789794921875,
+            309.72125244140625
+          ],
+          "classifier_id": 17,
+          "classifier_probability": 0.8599646091461182,
+          "classifier_margin": 0.8422538638114929,
+          "classifier_YOLO_probability": 0.8599646091461182,
+          "background_probability": 2.7156929718330503e-05,
+          "YOLO_class_id": 17,
+          "YOLO_confidence": 0.13406886160373688,
+          "decision": "real_appearance_review",
+          "SKU": "Coca-Cola"
+        },
+        {
+          "class_id": 17,
+          "confidence": 0.3184089958667755,
+          "bbox": [
+            273.7994079589844,
+            264.5442810058594,
+            290.6338806152344,
+            299.7774658203125
+          ],
+          "classifier_id": 17,
+          "classifier_probability": 0.4736781120300293,
+          "classifier_margin": 0.34871992468833923,
+          "classifier_YOLO_probability": 0.4736781120300293,
+          "background_probability": 8.327735122293234e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Coca-Cola"
+        },
+        {
+          "class_id": 17,
+          "confidence": 0.27813097834587097,
+          "bbox": [
+            247.392333984375,
+            263.99554443359375,
+            262.7774963378906,
+            294.4519348144531
+          ],
+          "classifier_id": 17,
+          "classifier_probability": 0.7042934894561768,
+          "classifier_margin": 0.6519162654876709,
+          "classifier_YOLO_probability": 0.7042934894561768,
+          "background_probability": 3.397318869247101e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Coca-Cola"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.9863104820251465,
+          "bbox": [
+            205.55545043945312,
+            267.80908203125,
+            226.52987670898438,
+            299.31915283203125
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.9863104820251465,
+          "classifier_margin": 0.983198881149292,
+          "classifier_YOLO_probability": 0.9863104820251465,
+          "background_probability": 5.6000180848059244e-06,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.35039642453193665,
+          "decision": "real_appearance_review",
+          "SKU": "Pepsi"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.9856292605400085,
+          "bbox": [
+            216.18115234375,
+            246.61968994140625,
+            233.3138885498047,
+            264.397705078125
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.9856292605400085,
+          "classifier_margin": 0.975870668888092,
+          "classifier_YOLO_probability": 0.9856292605400085,
+          "background_probability": 9.905313902436319e-08,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.10155098140239716,
+          "decision": "real_appearance_review",
+          "SKU": "Pepsi"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.9836079478263855,
+          "bbox": [
+            199.57688903808594,
+            255.4016571044922,
+            217.60862731933594,
+            289.4565734863281
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.9836079478263855,
+          "classifier_margin": 0.9799461960792542,
+          "classifier_YOLO_probability": 0.9836079478263855,
+          "background_probability": 5.491132924362319e-06,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.11683179438114166,
+          "decision": "real_appearance_review",
+          "SKU": "Pepsi"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.9674477577209473,
+          "bbox": [
+            183.34764099121094,
+            259.9336242675781,
+            205.4191436767578,
+            294.1201171875
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.9674477577209473,
+          "classifier_margin": 0.9549373388290405,
+          "classifier_YOLO_probability": 0.9674477577209473,
+          "background_probability": 8.06147545517888e-06,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.19996383786201477,
+          "decision": "real_appearance_review",
+          "SKU": "Pepsi"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.959649384021759,
+          "bbox": [
+            235.41754150390625,
+            251.7677764892578,
+            250.36619567871094,
+            279.173828125
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.959649384021759,
+          "classifier_margin": 0.939278244972229,
+          "classifier_YOLO_probability": 0.959649384021759,
+          "background_probability": 5.760042768088169e-06,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.05454038083553314,
+          "decision": "real_appearance_review",
+          "SKU": "Pepsi"
+        },
+        {
+          "class_id": 19,
+          "confidence": 0.8624354004859924,
+          "bbox": [
+            219.18304443359375,
+            259.9876403808594,
+            238.17848205566406,
+            292.61602783203125
+          ],
+          "classifier_id": 19,
+          "classifier_probability": 0.8624354004859924,
+          "classifier_margin": 0.8228845000267029,
+          "classifier_YOLO_probability": 0.8624354004859924,
+          "background_probability": 2.3579425032949075e-05,
+          "YOLO_class_id": 19,
+          "YOLO_confidence": 0.6499154567718506,
+          "decision": "real_appearance_review",
+          "SKU": "Pepsi"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.4093582332134247,
+          "bbox": [
+            54.92399215698242,
+            221.68829345703125,
+            72.31831359863281,
+            265.4418640136719
+          ],
+          "classifier_id": 76,
+          "classifier_probability": 0.31315919756889343,
+          "classifier_margin": 0.14648674428462982,
+          "classifier_YOLO_probability": 0.0026764385402202606,
+          "background_probability": 0.0010685313027352095,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Bottled Coca-Cola"
+        },
+        {
+          "class_id": 22,
+          "confidence": 0.3168281614780426,
+          "bbox": [
+            66.27853393554688,
+            214.08889770507812,
+            86.2447509765625,
+            267.5863342285156
+          ],
+          "classifier_id": 94,
+          "classifier_probability": 0.3854905366897583,
+          "classifier_margin": 0.3180975317955017,
+          "classifier_YOLO_probability": 0.006469112820923328,
+          "background_probability": 0.000649418099783361,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Bottled Coca-Cola"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.9665936231613159,
+          "bbox": [
+            327.444580078125,
+            334.7611999511719,
+            347.5486145019531,
+            391.0076599121094
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.9665936231613159,
+          "classifier_margin": 0.9581488370895386,
+          "classifier_YOLO_probability": 0.9665936231613159,
+          "background_probability": 4.3870564695680514e-05,
+          "YOLO_class_id": 23,
+          "YOLO_confidence": 0.1891011893749237,
+          "decision": "real_appearance_review",
+          "SKU": "Schweppes C"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.962139904499054,
+          "bbox": [
+            364.61749267578125,
+            342.5143127441406,
+            383.9622802734375,
+            396.9249572753906
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.962139904499054,
+          "classifier_margin": 0.9566759467124939,
+          "classifier_YOLO_probability": 0.962139904499054,
+          "background_probability": 9.871557267615572e-05,
+          "YOLO_class_id": 23,
+          "YOLO_confidence": 0.28846120834350586,
+          "decision": "real_appearance_review",
+          "SKU": "Schweppes C"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.9310684204101562,
+          "bbox": [
+            345.0147399902344,
+            336.8576354980469,
+            369.56903076171875,
+            399.61517333984375
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.9310684204101562,
+          "classifier_margin": 0.9221529364585876,
+          "classifier_YOLO_probability": 0.9310684204101562,
+          "background_probability": 0.00026229338254779577,
+          "YOLO_class_id": 23,
+          "YOLO_confidence": 0.6193206906318665,
+          "decision": "real_appearance_review",
+          "SKU": "Schweppes C"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.9157317876815796,
+          "bbox": [
+            307.9085388183594,
+            327.1551818847656,
+            331.7071228027344,
+            390.31402587890625
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.9157317876815796,
+          "classifier_margin": 0.9014986753463745,
+          "classifier_YOLO_probability": 0.9157317876815796,
+          "background_probability": 0.00011926946172025055,
+          "YOLO_class_id": 23,
+          "YOLO_confidence": 0.617362380027771,
+          "decision": "real_appearance_review",
+          "SKU": "Schweppes C"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.583137035369873,
+          "bbox": [
+            521.1177368164062,
+            214.39610290527344,
+            541.721435546875,
+            266.4297180175781
+          ],
+          "classifier_id": 89,
+          "classifier_probability": 0.11763660609722137,
+          "classifier_margin": 0.015853241086006165,
+          "classifier_YOLO_probability": 0.003259873017668724,
+          "background_probability": 0.0006316462531685829,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Schweppes C"
+        },
+        {
+          "class_id": 23,
+          "confidence": 0.5070586800575256,
+          "bbox": [
+            378.75433349609375,
+            342.3853759765625,
+            399.79400634765625,
+            395.7363586425781
+          ],
+          "classifier_id": 23,
+          "classifier_probability": 0.8282579183578491,
+          "classifier_margin": 0.7698787450790405,
+          "classifier_YOLO_probability": 0.8282579183578491,
+          "background_probability": 0.0005055220099166036,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Schweppes C"
+        },
+        {
+          "class_id": 27,
+          "confidence": 0.7699519991874695,
+          "bbox": [
+            396.5214538574219,
+            76.36357116699219,
+            414.47406005859375,
+            126.48858642578125
+          ],
+          "classifier_id": 27,
+          "classifier_probability": 0.27229636907577515,
+          "classifier_margin": 0.11211815476417542,
+          "classifier_YOLO_probability": 0.27229636907577515,
+          "background_probability": 0.0005541054415516555,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Warheads Mixed"
+        },
+        {
+          "class_id": 27,
+          "confidence": 0.6630611419677734,
+          "bbox": [
+            383.07855224609375,
+            82.57527923583984,
+            400.52996826171875,
+            131.5802001953125
+          ],
+          "classifier_id": 97,
+          "classifier_probability": 0.16612812876701355,
+          "classifier_margin": 0.045560672879219055,
+          "classifier_YOLO_probability": 0.1205674558877945,
+          "background_probability": 0.00043781849672086537,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Warheads Mixed"
+        },
+        {
+          "class_id": 27,
+          "confidence": 0.3287455141544342,
+          "bbox": [
+            490.75982666015625,
+            323.32891845703125,
+            509.9764099121094,
+            361.5428161621094
+          ],
+          "classifier_id": 87,
+          "classifier_probability": 0.27601563930511475,
+          "classifier_margin": 0.09689640998840332,
+          "classifier_YOLO_probability": 0.03920470178127289,
+          "background_probability": 0.0002497017849236727,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Warheads Mixed"
+        },
+        {
+          "class_id": 27,
+          "confidence": 0.30061525106430054,
+          "bbox": [
+            72.66020202636719,
+            148.79736328125,
+            87.98273468017578,
+            184.39353942871094
+          ],
+          "classifier_id": 80,
+          "classifier_probability": 0.28311583399772644,
+          "classifier_margin": 0.11349636316299438,
+          "classifier_YOLO_probability": 0.11838988959789276,
+          "background_probability": 0.0003561954072210938,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Warheads Mixed"
+        },
+        {
+          "class_id": 86,
+          "confidence": 0.8782077431678772,
+          "bbox": [
+            347.28118896484375,
+            283.7308654785156,
+            367.2872314453125,
+            321.63653564453125
+          ],
+          "classifier_id": 86,
+          "classifier_probability": 0.8176261782646179,
+          "classifier_margin": 0.7369669079780579,
+          "classifier_YOLO_probability": 0.08065929263830185,
+          "background_probability": 4.5773169404128566e-05,
+          "decision": "nine_view_crop_consensus",
+          "SKU": "Starry Soda"
+        },
+        {
+          "class_id": 35,
+          "confidence": 0.9886844754219055,
+          "bbox": [
+            503.3981628417969,
+            214.63877868652344,
+            525.8670654296875,
+            258.3581237792969
+          ],
+          "classifier_id": 35,
+          "classifier_probability": 0.9886844754219055,
+          "classifier_margin": 0.9830487370491028,
+          "classifier_YOLO_probability": 0.00010447180102346465,
+          "background_probability": 5.292658897815272e-06,
+          "YOLO_class_id": 1,
+          "YOLO_confidence": 0.1308564990758896,
+          "decision": "real_appearance_review",
+          "SKU": "WeatherClock"
+        },
+        {
+          "class_id": 35,
+          "confidence": 0.9809149503707886,
+          "bbox": [
+            494.9127197265625,
+            224.6515655517578,
+            518.8153686523438,
+            261.50408935546875
+          ],
+          "classifier_id": 35,
+          "classifier_probability": 0.9809149503707886,
+          "classifier_margin": 0.9763643145561218,
+          "classifier_YOLO_probability": 0.0008674455457367003,
+          "background_probability": 1.2204043741803616e-05,
+          "YOLO_class_id": 1,
+          "YOLO_confidence": 0.42250511050224304,
+          "decision": "real_appearance_review",
+          "SKU": "WeatherClock"
+        },
+        {
+          "class_id": 39,
+          "confidence": 0.8619508147239685,
+          "bbox": [
+            575.5824584960938,
+            227.37423706054688,
+            597.7595825195312,
+            275.5675354003906
+          ],
+          "classifier_id": 39,
+          "classifier_probability": 0.8619508147239685,
+          "classifier_margin": 0.8433272242546082,
+          "classifier_YOLO_probability": 0.0022078074980527163,
+          "background_probability": 0.00024198317260015756,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.5252323150634766,
+          "decision": "real_appearance_review",
+          "SKU": "PandaTowel"
+        },
+        {
+          "class_id": 40,
+          "confidence": 0.9796068072319031,
+          "bbox": [
+            469.770263671875,
+            209.69595336914062,
+            489.640869140625,
+            256.63861083984375
+          ],
+          "classifier_id": 40,
+          "classifier_probability": 0.9796068072319031,
+          "classifier_margin": 0.9779781699180603,
+          "classifier_YOLO_probability": 0.0009849072666838765,
+          "background_probability": 0.00018565909704193473,
+          "YOLO_class_id": 5,
+          "YOLO_confidence": 0.08225448429584503,
+          "decision": "real_appearance_review",
+          "SKU": "KeyCleanTool"
+        },
+        {
+          "class_id": 44,
+          "confidence": 0.9793491363525391,
+          "bbox": [
+            577.1945190429688,
+            92.74585723876953,
+            605.8968505859375,
+            168.03468322753906
+          ],
+          "classifier_id": 44,
+          "classifier_probability": 0.9793491363525391,
+          "classifier_margin": 0.9760352969169617,
+          "classifier_YOLO_probability": 6.513426342280582e-05,
+          "background_probability": 0.0002676491276361048,
+          "YOLO_class_id": 61,
+          "YOLO_confidence": 0.3089119493961334,
+          "decision": "real_appearance_review",
+          "SKU": "LuckyTowel"
+        },
+        {
+          "class_id": 46,
+          "confidence": 0.9841426014900208,
+          "bbox": [
+            452.12310791015625,
+            193.48818969726562,
+            471.778564453125,
+            238.39019775390625
+          ],
+          "classifier_id": 46,
+          "classifier_probability": 0.9841426014900208,
+          "classifier_margin": 0.9815284609794617,
+          "classifier_YOLO_probability": 0.0004654012154787779,
+          "background_probability": 0.00010226048470940441,
+          "YOLO_class_id": 5,
+          "YOLO_confidence": 0.08056512475013733,
+          "decision": "real_appearance_review",
+          "SKU": "HandFan"
+        },
+        {
+          "class_id": 46,
+          "confidence": 0.9490386843681335,
+          "bbox": [
+            439.2560729980469,
+            198.64248657226562,
+            460.89752197265625,
+            245.8807830810547
+          ],
+          "classifier_id": 46,
+          "classifier_probability": 0.9490386843681335,
+          "classifier_margin": 0.9446071982383728,
+          "classifier_YOLO_probability": 0.0015334690688177943,
+          "background_probability": 7.932236621854827e-05,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.1324896663427353,
+          "decision": "real_appearance_review",
+          "SKU": "HandFan"
+        },
+        {
+          "class_id": 58,
+          "confidence": 0.9824180006980896,
+          "bbox": [
+            463.7509460449219,
+            108.54837036132812,
+            484.8681335449219,
+            146.23956298828125
+          ],
+          "classifier_id": 58,
+          "classifier_probability": 0.9824180006980896,
+          "classifier_margin": 0.97667396068573,
+          "classifier_YOLO_probability": 0.9824180006980896,
+          "background_probability": 6.809840124333277e-05,
+          "YOLO_class_id": 58,
+          "YOLO_confidence": 0.0775846466422081,
+          "decision": "real_appearance_review",
+          "SKU": "Panda Toy"
+        },
+        {
+          "class_id": 58,
+          "confidence": 0.9004959464073181,
+          "bbox": [
+            462.03369140625,
+            104.45345306396484,
+            510.9369812011719,
+            150.04306030273438
+          ],
+          "classifier_id": 58,
+          "classifier_probability": 0.9004959464073181,
+          "classifier_margin": 0.8701461553573608,
+          "classifier_YOLO_probability": 0.9004959464073181,
+          "background_probability": 0.0011310562258586287,
+          "YOLO_class_id": 58,
+          "YOLO_confidence": 0.09097763895988464,
+          "decision": "real_appearance_review",
+          "SKU": "Panda Toy"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.9810015559196472,
+          "bbox": [
+            138.28221130371094,
+            295.0601501464844,
+            158.51893615722656,
+            343.9949035644531
+          ],
+          "classifier_id": 59,
+          "classifier_probability": 0.9810015559196472,
+          "classifier_margin": 0.9775281548500061,
+          "classifier_YOLO_probability": 0.9810015559196472,
+          "background_probability": 3.393264705664478e-05,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.19732962548732758,
+          "decision": "real_appearance_review",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.941592812538147,
+          "bbox": [
+            107.31676483154297,
+            291.5911865234375,
+            132.4009552001953,
+            344.6518859863281
+          ],
+          "classifier_id": 59,
+          "classifier_probability": 0.941592812538147,
+          "classifier_margin": 0.9347056746482849,
+          "classifier_YOLO_probability": 0.941592812538147,
+          "background_probability": 0.00016475441225338727,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.3877403736114502,
+          "decision": "real_appearance_review",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.6132060289382935,
+          "bbox": [
+            105.6086654663086,
+            221.5603790283203,
+            123.33616638183594,
+            277.4159240722656
+          ],
+          "classifier_id": 94,
+          "classifier_probability": 0.23908349871635437,
+          "classifier_margin": 0.16083885729312897,
+          "classifier_YOLO_probability": 0.06119720637798309,
+          "background_probability": 0.00280012097209692,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.5631318688392639,
+          "bbox": [
+            535.3809204101562,
+            309.2102355957031,
+            552.40478515625,
+            339.65966796875
+          ],
+          "classifier_id": 59,
+          "classifier_probability": 0.4357118606567383,
+          "classifier_margin": 0.14972949028015137,
+          "classifier_YOLO_probability": 0.4357118606567383,
+          "background_probability": 4.14105625168304e-06,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.4424684941768646,
+          "bbox": [
+            218.73194885253906,
+            71.60186767578125,
+            237.79385375976562,
+            109.28192901611328
+          ],
+          "classifier_id": 72,
+          "classifier_probability": 0.6833547949790955,
+          "classifier_margin": 0.6169199347496033,
+          "classifier_YOLO_probability": 0.020764851942658424,
+          "background_probability": 0.00023602561850566417,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.37385326623916626,
+          "bbox": [
+            536.6990966796875,
+            314.52972412109375,
+            555.9962158203125,
+            373.15118408203125
+          ],
+          "classifier_id": 95,
+          "classifier_probability": 0.2964378595352173,
+          "classifier_margin": 0.18631979823112488,
+          "classifier_YOLO_probability": 0.029388772323727608,
+          "background_probability": 0.001039818860590458,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 74,
+          "confidence": 0.8617482781410217,
+          "bbox": [
+            318.7073669433594,
+            85.53302001953125,
+            338.93157958984375,
+            122.1129379272461
+          ],
+          "classifier_id": 74,
+          "classifier_probability": 0.7984210848808289,
+          "classifier_margin": 0.6724295020103455,
+          "classifier_YOLO_probability": 0.1259915828704834,
+          "background_probability": 1.4773063412576448e-05,
+          "decision": "nine_view_crop_consensus",
+          "SKU": "Liquid Death Sweet Tea"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.31661394238471985,
+          "bbox": [
+            61.579689025878906,
+            54.5911979675293,
+            78.75609588623047,
+            95.77631378173828
+          ],
+          "classifier_id": 99,
+          "classifier_probability": 0.28060755133628845,
+          "classifier_margin": 0.07923609018325806,
+          "classifier_YOLO_probability": 0.01595708355307579,
+          "background_probability": 0.003375988220795989,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 59,
+          "confidence": 0.2920476198196411,
+          "bbox": [
+            122.4396743774414,
+            223.67103576660156,
+            141.24221801757812,
+            279.53887939453125
+          ],
+          "classifier_id": 89,
+          "classifier_probability": 0.15536163747310638,
+          "classifier_margin": 0.044878676533699036,
+          "classifier_YOLO_probability": 0.11048296093940735,
+          "background_probability": 0.0012703316751867533,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Itoen Oolong"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.9940310120582581,
+          "bbox": [
+            284.7961730957031,
+            323.0780029296875,
+            304.97821044921875,
+            378.0143127441406
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.9940310120582581,
+          "classifier_margin": 0.9932932257652283,
+          "classifier_YOLO_probability": 0.9940310120582581,
+          "background_probability": 2.3347924070549197e-05,
+          "YOLO_class_id": 61,
+          "YOLO_confidence": 0.485446959733963,
+          "decision": "real_appearance_review",
+          "SKU": "Minute Maid Peach"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.9843232035636902,
+          "bbox": [
+            251.258056640625,
+            325.2107849121094,
+            271.5782165527344,
+            377.4343566894531
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.9616337418556213,
+          "classifier_margin": 0.9565052390098572,
+          "classifier_YOLO_probability": 0.9616337418556213,
+          "background_probability": 2.9240336516522802e-05,
+          "decision": "protected_YOLO",
+          "SKU": "Minute Maid Peach"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.8925361633300781,
+          "bbox": [
+            240.584716796875,
+            322.1306457519531,
+            259.1150207519531,
+            375.2972717285156
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.9857956171035767,
+          "classifier_margin": 0.9814887642860413,
+          "classifier_YOLO_probability": 0.9857956171035767,
+          "background_probability": 1.1115494999103248e-05,
+          "decision": "protected_YOLO",
+          "SKU": "Minute Maid Peach"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.8695152401924133,
+          "bbox": [
+            267.7674865722656,
+            319.5493469238281,
+            288.4963684082031,
+            378.9820861816406
+          ],
+          "classifier_id": 61,
+          "classifier_probability": 0.861668586730957,
+          "classifier_margin": 0.8489934206008911,
+          "classifier_YOLO_probability": 0.861668586730957,
+          "background_probability": 0.00016236836381722242,
+          "decision": "protected_YOLO",
+          "SKU": "Minute Maid Peach"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.5349034070968628,
+          "bbox": [
+            268.9863586425781,
+            81.01374816894531,
+            286.3835754394531,
+            114.7601318359375
+          ],
+          "classifier_id": 73,
+          "classifier_probability": 0.6528003215789795,
+          "classifier_margin": 0.5941656231880188,
+          "classifier_YOLO_probability": 0.032190483063459396,
+          "background_probability": 1.8453069060342386e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Minute Maid Peach"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.3686666786670685,
+          "bbox": [
+            158.5594482421875,
+            60.09837341308594,
+            173.63525390625,
+            100.76885986328125
+          ],
+          "classifier_id": 37,
+          "classifier_probability": 0.2356557846069336,
+          "classifier_margin": 0.04881756007671356,
+          "classifier_YOLO_probability": 0.0009209633572027087,
+          "background_probability": 0.00016029206744860858,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Minute Maid Peach"
+        },
+        {
+          "class_id": 61,
+          "confidence": 0.33482304215431213,
+          "bbox": [
+            233.44642639160156,
+            158.68446350097656,
+            248.9063262939453,
+            199.94302368164062
+          ],
+          "classifier_id": 74,
+          "classifier_probability": 0.19395561516284943,
+          "classifier_margin": 4.6133995056152344e-05,
+          "classifier_YOLO_probability": 0.10453259944915771,
+          "background_probability": 3.562354322639294e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Minute Maid Peach"
+        },
+        {
+          "class_id": 64,
+          "confidence": 0.32322341203689575,
+          "bbox": [
+            198.8404083251953,
+            160.32717895507812,
+            219.26547241210938,
+            204.25221252441406
+          ],
+          "classifier_id": 75,
+          "classifier_probability": 0.6535229682922363,
+          "classifier_margin": 0.5559291243553162,
+          "classifier_YOLO_probability": 0.05442526564002037,
+          "background_probability": 1.7513973944005556e-05,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Huayang Soda"
+        },
+        {
+          "class_id": 72,
+          "confidence": 0.9207068681716919,
+          "bbox": [
+            241.5236053466797,
+            74.14666748046875,
+            260.81048583984375,
+            112.19816589355469
+          ],
+          "classifier_id": 72,
+          "classifier_probability": 0.9207068681716919,
+          "classifier_margin": 0.9021617770195007,
+          "classifier_YOLO_probability": 0.00557757169008255,
+          "background_probability": 0.00019161196541972458,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.26653045415878296,
+          "decision": "real_appearance_review",
+          "SKU": "Dr Pepper Zero Sugar"
+        },
+        {
+          "class_id": 73,
+          "confidence": 0.9543416500091553,
+          "bbox": [
+            293.87335205078125,
+            82.8502197265625,
+            312.5225830078125,
+            118.42571258544922
+          ],
+          "classifier_id": 73,
+          "classifier_probability": 0.9543416500091553,
+          "classifier_margin": 0.9480085968971252,
+          "classifier_YOLO_probability": 0.0012597771128639579,
+          "background_probability": 7.3771575443970505e-06,
+          "YOLO_class_id": 61,
+          "YOLO_confidence": 0.3659515678882599,
+          "decision": "real_appearance_review",
+          "SKU": "Liquid Death Peach"
+        },
+        {
+          "class_id": 74,
+          "confidence": 0.8653155565261841,
+          "bbox": [
+            345.2176513671875,
+            80.15599822998047,
+            368.4169006347656,
+            125.90110778808594
+          ],
+          "classifier_id": 74,
+          "classifier_probability": 0.8653155565261841,
+          "classifier_margin": 0.798175573348999,
+          "classifier_YOLO_probability": 0.00046836186083965003,
+          "background_probability": 1.0045548151538242e-05,
+          "YOLO_class_id": 23,
+          "YOLO_confidence": 0.4277760088443756,
+          "decision": "real_appearance_review",
+          "SKU": "Liquid Death Sweet Tea"
+        },
+        {
+          "class_id": 77,
+          "confidence": 0.9735971093177795,
+          "bbox": [
+            300.651123046875,
+            177.1084747314453,
+            321.09375,
+            220.67562866210938
+          ],
+          "classifier_id": 77,
+          "classifier_probability": 0.9735971093177795,
+          "classifier_margin": 0.9696877002716064,
+          "classifier_YOLO_probability": 0.0039093936793506145,
+          "background_probability": 0.0002234058774774894,
+          "YOLO_class_id": 27,
+          "YOLO_confidence": 0.19987505674362183,
+          "decision": "real_appearance_review",
+          "SKU": "Celsius Orange"
+        },
+        {
+          "class_id": 77,
+          "confidence": 0.9674221873283386,
+          "bbox": [
+            277.6123046875,
+            173.5428466796875,
+            296.0992736816406,
+            216.76507568359375
+          ],
+          "classifier_id": 77,
+          "classifier_probability": 0.9674221873283386,
+          "classifier_margin": 0.9647113084793091,
+          "classifier_YOLO_probability": 0.002097108168527484,
+          "background_probability": 0.00010947598639177158,
+          "YOLO_class_id": 27,
+          "YOLO_confidence": 0.0682830810546875,
+          "decision": "real_appearance_review",
+          "SKU": "Celsius Orange"
+        },
+        {
+          "class_id": 79,
+          "confidence": 0.9165536761283875,
+          "bbox": [
+            42.827003479003906,
+            139.4552459716797,
+            58.74042892456055,
+            179.78665161132812
+          ],
+          "classifier_id": 79,
+          "classifier_probability": 0.9165536761283875,
+          "classifier_margin": 0.9072555303573608,
+          "classifier_YOLO_probability": 0.00929815974086523,
+          "background_probability": 0.00017147153266705573,
+          "YOLO_class_id": 2,
+          "YOLO_confidence": 0.2668178379535675,
+          "decision": "real_appearance_review",
+          "SKU": "Izze Orange"
+        },
+        {
+          "class_id": 79,
+          "confidence": 0.8502615094184875,
+          "bbox": [
+            26.750125885009766,
+            146.78956604003906,
+            41.2273063659668,
+            178.14862060546875
+          ],
+          "classifier_id": 79,
+          "classifier_probability": 0.8502615094184875,
+          "classifier_margin": 0.8168425559997559,
+          "classifier_YOLO_probability": 0.010442509315907955,
+          "background_probability": 0.00015946417988743633,
+          "YOLO_class_id": 2,
+          "YOLO_confidence": 0.6395083069801331,
+          "decision": "real_appearance_review",
+          "SKU": "Izze Orange"
+        },
+        {
+          "class_id": 86,
+          "confidence": 0.9652337431907654,
+          "bbox": [
+            330.69244384765625,
+            292.82733154296875,
+            349.5153503417969,
+            326.04736328125
+          ],
+          "classifier_id": 86,
+          "classifier_probability": 0.9652337431907654,
+          "classifier_margin": 0.9470250010490417,
+          "classifier_YOLO_probability": 0.018208717927336693,
+          "background_probability": 5.7781662690103985e-06,
+          "YOLO_class_id": 29,
+          "YOLO_confidence": 0.32344332337379456,
+          "decision": "real_appearance_review",
+          "SKU": "Starry Soda"
+        },
+        {
+          "class_id": 86,
+          "confidence": 0.9529340863227844,
+          "bbox": [
+            364.74981689453125,
+            275.8131408691406,
+            384.2643737792969,
+            320.6589050292969
+          ],
+          "classifier_id": 86,
+          "classifier_probability": 0.9529340863227844,
+          "classifier_margin": 0.9462274312973022,
+          "classifier_YOLO_probability": 0.004845461342483759,
+          "background_probability": 3.888715582434088e-05,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.2288288176059723,
+          "decision": "real_appearance_review",
+          "SKU": "Starry Soda"
+        },
+        {
+          "class_id": 86,
+          "confidence": 0.9073273539543152,
+          "bbox": [
+            356.66259765625,
+            299.5306701660156,
+            374.8135681152344,
+            332.6028747558594
+          ],
+          "classifier_id": 86,
+          "classifier_probability": 0.9073273539543152,
+          "classifier_margin": 0.8576505184173584,
+          "classifier_YOLO_probability": 0.049676816910505295,
+          "background_probability": 1.55374964379007e-05,
+          "YOLO_class_id": 29,
+          "YOLO_confidence": 0.39497438073158264,
+          "decision": "real_appearance_review",
+          "SKU": "Starry Soda"
+        },
+        {
+          "class_id": 86,
+          "confidence": 0.8688639998435974,
+          "bbox": [
+            371.2458190917969,
+            289.2392578125,
+            387.9168701171875,
+            323.8931579589844
+          ],
+          "classifier_id": 86,
+          "classifier_probability": 0.8688639998435974,
+          "classifier_margin": 0.8081480860710144,
+          "classifier_YOLO_probability": 0.01311882771551609,
+          "background_probability": 3.9552629459649324e-05,
+          "YOLO_class_id": 59,
+          "YOLO_confidence": 0.052908942103385925,
+          "decision": "real_appearance_review",
+          "SKU": "Starry Soda"
+        },
+        {
+          "class_id": 91,
+          "confidence": 0.32351604104042053,
+          "bbox": [
+            407.4004821777344,
+            191.84872436523438,
+            427.8707580566406,
+            241.4266815185547
+          ],
+          "classifier_id": 45,
+          "classifier_probability": 0.47381556034088135,
+          "classifier_margin": 0.29009854793548584,
+          "classifier_YOLO_probability": 0.1837170124053955,
+          "background_probability": 0.005426445044577122,
+          "decision": "retained_YOLO_classifier_uncertain",
+          "SKU": "Monster Violet"
+        },
+        {
+          "class_id": 101,
+          "confidence": 0.8714251518249512,
+          "bbox": [
+            542.439453125,
+            127.16799926757812,
+            563.6504516601562,
+            160.2465362548828
+          ],
+          "classifier_id": 101,
+          "classifier_probability": 0.8714251518249512,
+          "classifier_margin": 0.8304964900016785,
+          "classifier_YOLO_probability": 0.00039386822027154267,
+          "background_probability": 7.36657457309775e-05,
+          "YOLO_class_id": 3,
+          "YOLO_confidence": 0.06632274389266968,
+          "decision": "real_appearance_review",
+          "SKU": "Dettol Soap"
+        }
+      ],
+      "changes": [
+        {
+          "bbox": [
+            347.28118896484375,
+            283.7308654785156,
+            367.2872314453125,
+            321.63653564453125
+          ],
+          "old_class_id": 29,
+          "new_class_id": 86,
+          "consensus_votes": 9
+        },
+        {
+          "bbox": [
+            318.7073669433594,
+            85.53302001953125,
+            338.93157958984375,
+            122.1129379272461
+          ],
+          "old_class_id": 59,
+          "new_class_id": 74,
+          "consensus_votes": 9
+        }
+      ],
+      "added": [],
+      "seconds": 1.996164582669735
+    }
+  ]
+}

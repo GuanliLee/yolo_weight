@@ -1,0 +1,246 @@
+{
+  "assistant_visual_review.json": {
+    "bytes": 1491,
+    "sha256": "0eda3929ad7770f77c6bf6582efaa574967033254116b2ea97a39bed55a5bf48"
+  },
+  "release_verification.json": {
+    "bytes": 46997,
+    "sha256": "04a07196f90977900cc65160e021b513f84f0e82f459bb6e6dd471e29045a783"
+  },
+  "measured_results.json": {
+    "bytes": 1013919,
+    "sha256": "c48a7d7c8f5c9e1bf063fbdfb43939192763e518c599b03f90beb3cdf9710eca"
+  },
+  "head104_sku_20261122_recall91_candidate.pth": {
+    "bytes": 16851429,
+    "sha256": "8e9bfdad41f98c9bd0bb3a53ffe52a639a5d7b469abcaedd28efdaefea2326c0"
+  },
+  "head104_box_quality_20261122_best.pth": {
+    "bytes": 17628699,
+    "sha256": "0410e554f02b22d319491e56320c74d053a8faac095f7ce4cc0bacba575d9599"
+  },
+  "specialist_fusion.py": {
+    "bytes": 3228,
+    "sha256": "498902f11045785e2ef766ef50d6ec82cf6bbb65c6567260f2abbedeb4896de9"
+  },
+  "recognition_common.py": {
+    "bytes": 3242,
+    "sha256": "7fb290b240e4aeb22d70b4153ca56af9433cbe5228f9d60c358f284503ebaa26"
+  },
+  "data_counts.json": {
+    "bytes": 11115,
+    "sha256": "3fe648b814ba064a3085a5cdc4839106afc09441b016e049a603b71fdf21a302"
+  },
+  "precision_policy.py": {
+    "bytes": 677,
+    "sha256": "708bef5c807774ab951e1534cad3ad446bc7280f1a0592d0f99edf4a04dbc1a5"
+  },
+  "training_status.json": {
+    "bytes": 203,
+    "sha256": "bec1528093ed8919c87b458d8c03ab7ba2123e677217d2873d64c76bb9f24020"
+  },
+  "README.txt": {
+    "bytes": 1211,
+    "sha256": "ad5e1b7239c81d45181c4dc79b215153f650e409ad45d102f2ab2083daad89c6"
+  },
+  "sku_classifier.py": {
+    "bytes": 1506,
+    "sha256": "47e9d3d8515a17d96e933053caeebdfe8d19019d0912ded6f6d84a0be2e43b6f"
+  },
+  "box_refiner.py": {
+    "bytes": 2827,
+    "sha256": "9339f2d917a3ca63386ee6c9b1fcec82d7f3d5fcf08aa3b8dae275c71181e964"
+  },
+  "inference_config.json": {
+    "bytes": 1019,
+    "sha256": "36c3b3a35769fb1d475a0f5d90e8ff63345852cc76027be5f4c51bdea2bec577"
+  },
+  "approved_label_changes.json": {
+    "bytes": 5827,
+    "sha256": "7ce65e0af41bfb6d29e16dd95be3880288c44a80131af4812e4984919fc3123e"
+  },
+  "yolo26m_head_104sku_20261122_focus4_row_best.pt": {
+    "bytes": 44436777,
+    "sha256": "f21622b4234b3f49309d775a3c0e5ac096dcb40f7964a7cdf596dfa38d5d95cb"
+  },
+  "row_mask_setup.json": {
+    "bytes": 287,
+    "sha256": "4e8887d6816f312c36cb716a39bea4d7287f9772468ae422b0ef9f0785e62c74"
+  },
+  "classes104.json": {
+    "bytes": 2445,
+    "sha256": "a5ca8b292b79d903ec4ea8add1f2eca8857ce5c34df899acdb502fe4d4b57334"
+  },
+  "label_review_summary.json": {
+    "bytes": 535,
+    "sha256": "2d3e486973cbf8e62aef7a0067144a9764cb1d5811ec7da51e956e7cf5045a7a"
+  },
+  "head104_focus4_20261122_confirmation.pth": {
+    "bytes": 16851429,
+    "sha256": "2a4d03ba5f977e99f192a11ee9be3f0b508762dcb908808154128eac135e93ba"
+  },
+  "infer_head104_retention.py": {
+    "bytes": 5055,
+    "sha256": "cb3cb47930d59bd65720da4b597eeb21d44b92e8f875ab6cbb65a96c0e5ac6cc"
+  },
+  "teacher/release_verification.json": {
+    "bytes": 43819,
+    "sha256": "5b9fce718fe6b00d0d88e8fd3b0969e990a998499424761c43b19fa9387f9d1d"
+  },
+  "teacher/yolo26m_head_104sku_20261122_recent_focus_candidate.pt": {
+    "bytes": 44442223,
+    "sha256": "1b2491f1c1810723ded49ed056765eaf09139b6edbb774440ac3555ead792d98"
+  },
+  "teacher/measured_results.json": {
+    "bytes": 6999843,
+    "sha256": "e2311c38484ce8275b330da1ea8158f6c95ffb12f3621ffed30865c10c351ea4"
+  },
+  "teacher/classifier_history.json": {
+    "bytes": 46951,
+    "sha256": "fd26338d81b9074f2168df59d4b3a6b7c19e77a64b0959c2ed4ebb36d2a9d32b"
+  },
+  "teacher/infer_head104_recent.py": {
+    "bytes": 3880,
+    "sha256": "2ab769ca216e1bde78ff639aabd51cdeb55e7eac6ef171324a68b31edb5cd703"
+  },
+  "teacher/data_counts.json": {
+    "bytes": 7896,
+    "sha256": "28f2545d79b8504491daa3f0befdc9a0825de7842399339beaa8cf99e3d55d72"
+  },
+  "teacher/head104_sku_20261122_recent_focus_candidate.pth": {
+    "bytes": 16851429,
+    "sha256": "27ffabd3f9bfabf4ac29645353b39d18592e0d811320a1311668fc69554ee50f"
+  },
+  "teacher/README.txt": {
+    "bytes": 949,
+    "sha256": "1b806d1a6ddfa77709723dcf359a408f2b465da9ee608f3cbbf1c4cf41e1d827"
+  },
+  "teacher/inference_config.json": {
+    "bytes": 995,
+    "sha256": "d5eeb207d6e3fb763a6e7c1d9d7a8dc2f31a1a78710d03f51de73249c90fef12"
+  },
+  "teacher/recent_fusion.py": {
+    "bytes": 3603,
+    "sha256": "64cc0d142fefce2f658b0031b6da860744d05781e95f94fe7fd62686b8582eb4"
+  },
+  "teacher/classes104.json": {
+    "bytes": 2655,
+    "sha256": "0e04fd600f4ce62a7e262a56394dac235d3310b4df58090236a17d33d0f94623"
+  },
+  "teacher/annotation_review_summary.json": {
+    "bytes": 280,
+    "sha256": "034d517c11ece230c2e42fe22c2fb7eb0456fb8061a3cc0b22c19417d70b6fc8"
+  },
+  "teacher/MANIFEST.json": {
+    "bytes": 5556,
+    "sha256": "fd3dd99398c2f65fdd4af5ddbbba478945497125827a919141d2ef72be40b169"
+  },
+  "teacher/base/release_verification.json": {
+    "bytes": 17466,
+    "sha256": "39b11fc31e58db0fda18679b918b5fb150ce582f02f7bd701a6beaefb36ce0e7"
+  },
+  "teacher/base/head_dataset_counts.json": {
+    "bytes": 7921,
+    "sha256": "c1ad119f22074a5bbdc988d0eb643abb374da4083f601cc3972f5bd3795c4681"
+  },
+  "teacher/base/environment_versions.json": {
+    "bytes": 130,
+    "sha256": "32049d025293741b81ec59576dec813030306a83889bf2655cea747348d2324b"
+  },
+  "teacher/base/measured_results.json": {
+    "bytes": 2378388,
+    "sha256": "986de6471ffded1b4ae8f0dcdcba89b2b042ac8bd673d6e6eaafab2ef28a1477"
+  },
+  "teacher/base/head104_box_quality_20261122_best.pth": {
+    "bytes": 17628699,
+    "sha256": "0410e554f02b22d319491e56320c74d053a8faac095f7ce4cc0bacba575d9599"
+  },
+  "teacher/base/full_detector_training.json": {
+    "bytes": 9087,
+    "sha256": "93cfb4f76f8f5b05f7d50474eb27b0d4a5f766d9c566919905069f2aaf93d25e"
+  },
+  "teacher/base/guarded_fusion.py": {
+    "bytes": 1749,
+    "sha256": "3f5f2b1aaef670a44ae59651f021b12f990ef496035fea272062a4bdb3975223"
+  },
+  "teacher/base/recognition_common.py": {
+    "bytes": 3242,
+    "sha256": "7fb290b240e4aeb22d70b4153ca56af9433cbe5228f9d60c358f284503ebaa26"
+  },
+  "teacher/base/precision_policy.py": {
+    "bytes": 677,
+    "sha256": "708bef5c807774ab951e1534cad3ad446bc7280f1a0592d0f99edf4a04dbc1a5"
+  },
+  "teacher/base/box_quality_training_history.json": {
+    "bytes": 3123,
+    "sha256": "bfded05b64a994903b1c1cfe348977e2849ecaa693e97b60b5caaae2f48bb746"
+  },
+  "teacher/base/classifier_dataset_counts.json": {
+    "bytes": 1921,
+    "sha256": "9c41a5973094ffb29b21464fee1c0d8b3b4d46e1a3a76ecce135d2d50ce7952a"
+  },
+  "teacher/base/sku_classifier.py": {
+    "bytes": 1506,
+    "sha256": "47e9d3d8515a17d96e933053caeebdfe8d19019d0912ded6f6d84a0be2e43b6f"
+  },
+  "teacher/base/box_refiner.py": {
+    "bytes": 2827,
+    "sha256": "9339f2d917a3ca63386ee6c9b1fcec82d7f3d5fcf08aa3b8dae275c71181e964"
+  },
+  "teacher/base/release_receipt.json": {
+    "bytes": 173651,
+    "sha256": "a449151d07a3954797de6dccabfecb90660f88eebf55c250315ee33cecd318ee"
+  },
+  "teacher/base/inference_config.json": {
+    "bytes": 1386,
+    "sha256": "d2b5c4420eebad1e1daac0699b1103fc7fcc6d4d5c932766091c6fa9681ff04b"
+  },
+  "teacher/base/head104_sku_20261122_precision_student_best.pth": {
+    "bytes": 16851429,
+    "sha256": "deefbe931abd636943ddec68c31d3462a5dd0c45df9054b5fe6da88f7861abc7"
+  },
+  "teacher/base/early_detector_training.json": {
+    "bytes": 9025,
+    "sha256": "38eddc29b83847cb608461fed4a4a840a027335287fd246cd096f7d3821a040e"
+  },
+  "teacher/base/README.md": {
+    "bytes": 2638,
+    "sha256": "42f980914e60b365a0255c1215196a19c428b401b665974c5ea19a45da63692c"
+  },
+  "teacher/base/classifier_training_history.json": {
+    "bytes": 62602,
+    "sha256": "c522decd8252bc55314d3ba6a272c06529a7cc5d698e480176633f6274ddad77"
+  },
+  "teacher/base/infer_head104_precision.py": {
+    "bytes": 4492,
+    "sha256": "a36015217c59bd3b97f75d48d9f10545a5e8320dcef06da479ed94f09f12727f"
+  },
+  "teacher/base/DELIVERY_INFO.txt": {
+    "bytes": 2252,
+    "sha256": "b9c55767a75b1ee40db807ab7b6e63ac0f2b5a358b40963336cda28bb1d104c5"
+  },
+  "teacher/base/head104_sku_20261122_precision_teacher_best.pth": {
+    "bytes": 16851429,
+    "sha256": "51e2447eb20ad12fa55e03d275cdfb686a7d46a015c1cf4f347cfce4d9cd1220"
+  },
+  "teacher/base/classes104.json": {
+    "bytes": 2655,
+    "sha256": "0e04fd600f4ce62a7e262a56394dac235d3310b4df58090236a17d33d0f94623"
+  },
+  "teacher/base/teacher_recovery.py": {
+    "bytes": 1014,
+    "sha256": "33a7d9403b7c13127f6b5337f67704b5fe98f0ad459aa2f8a7a895733b5f6c49"
+  },
+  "teacher/base/bn_trial_training.json": {
+    "bytes": 9238,
+    "sha256": "d828e42589939f0ce0b075dd1347c69a708130a513ce4904a7edb9524dbe0a2b"
+  },
+  "teacher/base/MANIFEST.json": {
+    "bytes": 3628,
+    "sha256": "5606a306cd0d1521e947b10624632747c8253fd2f9d5c7c555d98d87fcd4db7a"
+  },
+  "teacher/base/yolo26m_head_104sku_20261122_precision_teacher_best.pt": {
+    "bytes": 44442223,
+    "sha256": "371f0a341f15b7d7e3bdbba52c5ac55047f5a2e1f67cc9c4bb2e26182d5bc1e0"
+  }
+}

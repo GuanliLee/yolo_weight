@@ -1,0 +1,851 @@
+{
+  "weight": "/opt/shared_assets/ligl/yingshi_remaining_skus_20261204/models/yolo26m_head_104sku_20261204_shelf_refined_candidate.pt",
+  "scene_count": 6,
+  "total": 485,
+  "counts": {
+    "wrong": 79,
+    "correct": 399,
+    "miss": 7
+  },
+  "scenes": [
+    {
+      "scene": "scene_20261201_104003",
+      "source": "historical_transferred_or_visual_review",
+      "merged_captures": [
+        "20261130_180126",
+        "20261130_181019"
+      ],
+      "same_arrangement_as_training": false,
+      "shelves": {
+        "left": {
+          "wrong": 12,
+          "correct": 34,
+          "miss": 2
+        },
+        "right": {
+          "correct": 56,
+          "wrong": 16
+        }
+      },
+      "errors": [
+        {
+          "shelf": "left",
+          "slot": "001",
+          "SKU": "Monster Violet",
+          "prediction": "Fanta Grape",
+          "confidence": 0.4330434799194336,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "009",
+          "SKU": "Huayang Soda",
+          "prediction": "Ganten",
+          "confidence": 0.4574110209941864,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "010",
+          "SKU": "Arizona Arnold",
+          "prediction": "Ganten",
+          "confidence": 0.48554205894470215,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "016",
+          "SKU": "Arizona Watermelon",
+          "prediction": "RITZ Crackers",
+          "confidence": 0.18166039884090424,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "024",
+          "SKU": "Sprite",
+          "prediction": null,
+          "confidence": null,
+          "status": "miss"
+        },
+        {
+          "shelf": "left",
+          "slot": "029",
+          "SKU": "Yineng Juice",
+          "prediction": "LOT100 Mango",
+          "confidence": 0.706943154335022,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "031",
+          "SKU": "Lays Barbecue",
+          "prediction": "Pocky Chocolate",
+          "confidence": 0.6577664613723755,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "035",
+          "SKU": "Ginger Ale",
+          "prediction": "LeafSpoon",
+          "confidence": 0.37907662987709045,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "036",
+          "SKU": "Pepsi",
+          "prediction": "Ganten",
+          "confidence": 0.5078492760658264,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "040",
+          "SKU": "Schweppes C",
+          "prediction": "LOT100 Mango",
+          "confidence": 0.6466764211654663,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "042",
+          "SKU": "LOT100 Mixed Fruit",
+          "prediction": "RITZ Crackers",
+          "confidence": 0.12855307757854462,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "043",
+          "SKU": "LOT100 Mango",
+          "prediction": null,
+          "confidence": null,
+          "status": "miss"
+        },
+        {
+          "shelf": "left",
+          "slot": "045",
+          "SKU": "Pocky Chocolate",
+          "prediction": "Nongfu Spring",
+          "confidence": 0.176583394408226,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "046",
+          "SKU": "Pocky Chocolate",
+          "prediction": "Arizona Watermelon",
+          "confidence": 0.632944643497467,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "074",
+          "SKU": "Dr Pepper Soda",
+          "prediction": "Ganten",
+          "confidence": 0.2607302963733673,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "075",
+          "SKU": "Dr Pepper Zero Sugar",
+          "prediction": "Dr Pepper Soda",
+          "confidence": 0.7575690150260925,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "084",
+          "SKU": "ClipLight",
+          "prediction": "Celsius Orange",
+          "confidence": 0.41369712352752686,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "086",
+          "SKU": "Lux Soap",
+          "prediction": "AD Calcium Milk",
+          "confidence": 0.3473987281322479,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "087",
+          "SKU": "Safeguard Soap",
+          "prediction": "Lux Soap",
+          "confidence": 0.26967933773994446,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "088",
+          "SKU": "Dettol Soap",
+          "prediction": "RoseSachet",
+          "confidence": 0.7320513725280762,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "093",
+          "SKU": "Izze Blackberry",
+          "prediction": "Wangzai Milk",
+          "confidence": 0.8161478042602539,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "096",
+          "SKU": "Izze Grapefruit",
+          "prediction": "Monster Red",
+          "confidence": 0.8738313317298889,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "098",
+          "SKU": "Liquid Death Blueberry",
+          "prediction": "Spindrift Lemon",
+          "confidence": 0.5344001650810242,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "099",
+          "SKU": "Liquid Death Blueberry",
+          "prediction": "Monster Blue",
+          "confidence": 0.6080584526062012,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "110",
+          "SKU": "WeatherClock",
+          "prediction": "PandaTowel",
+          "confidence": 0.6807787418365479,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "111",
+          "SKU": "DeskMetalStand",
+          "prediction": "Tropicana Pineapple",
+          "confidence": 0.8457753658294678,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "112",
+          "SKU": "FoldCup",
+          "prediction": "Dahongpao Milk Tea",
+          "confidence": 0.4378903806209564,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "128",
+          "SKU": "Starry Soda",
+          "prediction": "Sprite",
+          "confidence": 0.7807340621948242,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "135",
+          "SKU": "Strawberry Ginger Ale",
+          "prediction": "Coca-Cola Cherry",
+          "confidence": 0.9086697101593018,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "137",
+          "SKU": "Warheads Mixed",
+          "prediction": "Premier Protein",
+          "confidence": 0.8000941872596741,
+          "status": "wrong"
+        }
+      ],
+      "counts": {
+        "correct": 90,
+        "wrong": 28,
+        "miss": 2
+      },
+      "total": 120
+    },
+    {
+      "scene": "scene_20261201_140440",
+      "source": "historical_transferred_or_visual_review",
+      "merged_captures": [],
+      "same_arrangement_as_training": false,
+      "shelves": {
+        "left": {
+          "wrong": 9,
+          "correct": 22,
+          "miss": 4
+        },
+        "right": {
+          "wrong": 11,
+          "correct": 24,
+          "miss": 1
+        }
+      },
+      "errors": [
+        {
+          "shelf": "left",
+          "slot": "001",
+          "SKU": "Monster Violet",
+          "prediction": "Fanta Grape",
+          "confidence": 0.5617398619651794,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "034",
+          "SKU": "Coca-Cola",
+          "prediction": "Bubbly Raspberry",
+          "confidence": 0.49315425753593445,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "038",
+          "SKU": "Fanta Strawberry",
+          "prediction": "Wangzai Milk",
+          "confidence": 0.38580891489982605,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "042",
+          "SKU": "LOT100 Mixed Fruit",
+          "prediction": "RITZ Crackers",
+          "confidence": 0.23149330914020538,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "043",
+          "SKU": "LOT100 Mango",
+          "prediction": null,
+          "confidence": null,
+          "status": "miss"
+        },
+        {
+          "shelf": "left",
+          "slot": "045",
+          "SKU": "Pocky Chocolate",
+          "prediction": null,
+          "confidence": null,
+          "status": "miss"
+        },
+        {
+          "shelf": "left",
+          "slot": "046",
+          "SKU": "Pocky Chocolate",
+          "prediction": "Arizona Watermelon",
+          "confidence": 0.6511046886444092,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "T003",
+          "SKU": "Vita Coconut",
+          "prediction": null,
+          "confidence": null,
+          "status": "miss"
+        },
+        {
+          "shelf": "left",
+          "slot": "T008",
+          "SKU": "Wanglaoji",
+          "prediction": "Coca-Cola",
+          "confidence": 0.547336995601654,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "T009",
+          "SKU": "Huayang Soda",
+          "prediction": "Ganten",
+          "confidence": 0.20274153351783752,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "T010",
+          "SKU": "Arizona Arnold",
+          "prediction": "Itoen Oolong",
+          "confidence": 0.6068910360336304,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "T014",
+          "SKU": "Minute Maid Peach",
+          "prediction": "Miranda Peach",
+          "confidence": 0.16562612354755402,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "T016",
+          "SKU": "Ginger Ale",
+          "prediction": null,
+          "confidence": null,
+          "status": "miss"
+        },
+        {
+          "shelf": "right",
+          "slot": "071",
+          "SKU": "Monster Violet",
+          "prediction": "LeafSpoon",
+          "confidence": 0.3102884888648987,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "086",
+          "SKU": "Lux Soap",
+          "prediction": null,
+          "confidence": null,
+          "status": "miss"
+        },
+        {
+          "shelf": "right",
+          "slot": "087",
+          "SKU": "Safeguard Soap",
+          "prediction": "Lux Soap",
+          "confidence": 0.32000496983528137,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "128",
+          "SKU": "Starry Soda",
+          "prediction": "Sprite",
+          "confidence": 0.8728874325752258,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "T028",
+          "SKU": "Monster White",
+          "prediction": "RoseSachet",
+          "confidence": 0.26354721188545227,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "T029",
+          "SKU": "Monster White",
+          "prediction": "Spindrift Lemon",
+          "confidence": 0.8788260221481323,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "T030",
+          "SKU": "Monster Violet",
+          "prediction": "LeafSpoon",
+          "confidence": 0.705085277557373,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "T040",
+          "SKU": "Izze Blackberry",
+          "prediction": "Wangzai Milk",
+          "confidence": 0.5193189382553101,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "T041",
+          "SKU": "Red Bull",
+          "prediction": "Pepsi",
+          "confidence": 0.7148930430412292,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "T043",
+          "SKU": "Izze Grapefruit",
+          "prediction": "Bubbly Raspberry",
+          "confidence": 0.8059183359146118,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "T050",
+          "SKU": "Diet Coke",
+          "prediction": "Monster White",
+          "confidence": 0.8106377720832825,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "T051",
+          "SKU": "Wanglaoji",
+          "prediction": "Izze Grapefruit",
+          "confidence": 0.522036612033844,
+          "status": "wrong"
+        }
+      ],
+      "counts": {
+        "correct": 46,
+        "wrong": 20,
+        "miss": 5
+      },
+      "total": 71
+    },
+    {
+      "scene": "scene_20261201_164611",
+      "source": "historical_transferred_or_visual_review",
+      "merged_captures": [
+        "20261201_181525"
+      ],
+      "same_arrangement_as_training": false,
+      "shelves": {
+        "left": {
+          "wrong": 6,
+          "correct": 5
+        },
+        "right": {
+          "correct": 41,
+          "wrong": 8
+        }
+      },
+      "errors": [
+        {
+          "shelf": "left",
+          "slot": "005",
+          "SKU": "Monster Violet",
+          "prediction": "Aojiru",
+          "confidence": 0.2669103741645813,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "011",
+          "SKU": "Pepsi Real Sugar",
+          "prediction": "Pepsi",
+          "confidence": 0.6215916275978088,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "016",
+          "SKU": "Lays Barbecue",
+          "prediction": "Minute Maid Peach",
+          "confidence": 0.3143536448478699,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "020",
+          "SKU": "Vita Coconut",
+          "prediction": "Ganten",
+          "confidence": 0.39016562700271606,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "035",
+          "SKU": "Dahongpao Milk Tea",
+          "prediction": "If Coconut",
+          "confidence": 0.258261114358902,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "039",
+          "SKU": "Yili Strawberry Yogurt",
+          "prediction": "Dahongpao Milk Tea",
+          "confidence": 0.11934658885002136,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "066",
+          "SKU": "Monster Violet",
+          "prediction": "LeafSpoon",
+          "confidence": 0.7111045718193054,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "072",
+          "SKU": "Izze Grapefruit",
+          "prediction": "Monster Red",
+          "confidence": 0.8558350205421448,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "093",
+          "SKU": "Izze Blackberry",
+          "prediction": "Wangzai Milk",
+          "confidence": 0.9099557399749756,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "118",
+          "SKU": "Monster Red",
+          "prediction": "Izze Grapefruit",
+          "confidence": 0.9040926098823547,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "128",
+          "SKU": "Coca-Cola",
+          "prediction": "Coca-Cola Cherry",
+          "confidence": 0.9504033923149109,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "131",
+          "SKU": "AD Calcium Milk",
+          "prediction": "ClipLight",
+          "confidence": 0.5106609463691711,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "134",
+          "SKU": "Dr Pepper Soda",
+          "prediction": "Wangzai Milk",
+          "confidence": 0.7922512888908386,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "135",
+          "SKU": "Warheads Mixed",
+          "prediction": "Premier Protein",
+          "confidence": 0.8001256585121155,
+          "status": "wrong"
+        }
+      ],
+      "counts": {
+        "correct": 46,
+        "wrong": 14,
+        "miss": 0
+      },
+      "total": 60
+    },
+    {
+      "scene": "scene_20261202_140009_896298",
+      "source": "confirmed_user_table",
+      "merged_captures": [],
+      "same_arrangement_as_training": true,
+      "shelves": {
+        "left": {
+          "correct": 47
+        },
+        "right": {
+          "correct": 47,
+          "wrong": 1
+        }
+      },
+      "errors": [
+        {
+          "shelf": "right",
+          "slot": "RIGHT-r3-c09",
+          "SKU": "Coca-Cola Cherry",
+          "prediction": "Coca-Cola",
+          "confidence": 0.8773095011711121,
+          "status": "wrong"
+        }
+      ],
+      "counts": {
+        "correct": 94,
+        "wrong": 1,
+        "miss": 0
+      },
+      "total": 95
+    },
+    {
+      "scene": "scene_20261202_141037_365034",
+      "source": "confirmed_user_table",
+      "merged_captures": [],
+      "same_arrangement_as_training": false,
+      "shelves": {
+        "right": {
+          "correct": 45,
+          "wrong": 3
+        }
+      },
+      "errors": [
+        {
+          "shelf": "right",
+          "slot": "r2_c13",
+          "SKU": "Safeguard Soap",
+          "prediction": "Lux Soap",
+          "confidence": 0.5534598231315613,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "r2_c16",
+          "SKU": "WeatherClock",
+          "prediction": "PandaTowel",
+          "confidence": 0.8959743976593018,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "r3_c11",
+          "SKU": "Strawberry Ginger Ale",
+          "prediction": "Starry Soda",
+          "confidence": 0.4600747227668762,
+          "status": "wrong"
+        }
+      ],
+      "counts": {
+        "correct": 45,
+        "wrong": 3,
+        "miss": 0
+      },
+      "total": 48
+    },
+    {
+      "scene": "scene_20261204_185823_79f280d58ad6",
+      "source": "new_photo_visual_review",
+      "merged_captures": [
+        "20261204_182459",
+        "20261204_184056",
+        "20261204_185609"
+      ],
+      "same_arrangement_as_training": false,
+      "shelves": {
+        "left": {
+          "correct": 39,
+          "wrong": 7
+        },
+        "right": {
+          "correct": 39,
+          "wrong": 6
+        }
+      },
+      "errors": [
+        {
+          "shelf": "left",
+          "slot": "R1S5",
+          "SKU": "Wanglaoji",
+          "prediction": "Arizona Watermelon",
+          "confidence": 0.7774779796600342,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "R2S4",
+          "SKU": "Tropicana",
+          "prediction": "NEVER Coconut Latte",
+          "confidence": 0.5357123613357544,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "R2S13",
+          "SKU": "Arizona Arnold",
+          "prediction": "Vita Extra Coconut",
+          "confidence": 0.7033429145812988,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "R3S1",
+          "SKU": "Fanta Strawberry",
+          "prediction": "Izze Blackberry",
+          "confidence": 0.6493988037109375,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "R3S2",
+          "SKU": "Ginger Ale",
+          "prediction": "Arizona Arnold",
+          "confidence": 0.6553385853767395,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "R3S3",
+          "SKU": "Dahongpao Milk Tea",
+          "prediction": "Fruit Roll-ups",
+          "confidence": 0.36835089325904846,
+          "status": "wrong"
+        },
+        {
+          "shelf": "left",
+          "slot": "R3S5",
+          "SKU": "Daily C Grape Juice",
+          "prediction": "Panda Toy",
+          "confidence": 0.3951836824417114,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "R1S7",
+          "SKU": "Liquid Death Peach",
+          "prediction": "Dr Pepper Soda",
+          "confidence": 0.6790832877159119,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "R1S8",
+          "SKU": "Liquid Death Sweet Tea",
+          "prediction": "Minute Maid Lemonade",
+          "confidence": 0.7092188000679016,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "R2S11",
+          "SKU": "HandFan",
+          "prediction": "FoldCup",
+          "confidence": 0.1077287346124649,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "R2S12",
+          "SKU": "KeyCleanTool",
+          "prediction": "Celsius Orange",
+          "confidence": 0.10370083898305893,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "R3S9",
+          "SKU": "Wangzai Milk",
+          "prediction": "Bubbly Raspberry",
+          "confidence": 0.339707612991333,
+          "status": "wrong"
+        },
+        {
+          "shelf": "right",
+          "slot": "R3S16",
+          "SKU": "Premier Protein",
+          "prediction": "Nongfu Spring",
+          "confidence": 0.35062047839164734,
+          "status": "wrong"
+        }
+      ],
+      "counts": {
+        "correct": 78,
+        "wrong": 13,
+        "miss": 0
+      },
+      "total": 91
+    }
+  ]
+}

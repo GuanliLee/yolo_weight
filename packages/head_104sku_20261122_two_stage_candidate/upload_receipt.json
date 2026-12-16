@@ -1,0 +1,71 @@
+{
+  "host": "INTERNAL_HOST",
+  "destination": "/srv/projects/shared/yolo_weight/head_104sku_20261122_two_stage_candidate",
+  "files": {
+    "infer_pipeline.py": {
+      "bytes": 6722,
+      "sha256": "f38106a933b7b44256106e5a65a77d64e702ddaa39c73f6936bb75c08447af89"
+    },
+    "release_verification.json": {
+      "bytes": 17367,
+      "sha256": "10989f1aadbcaa34b0ac6478a5effc099ed45bb97e34f0b8a7ec2bc6c840375b"
+    },
+    "measured_results.json": {
+      "bytes": 931817,
+      "sha256": "0f2e8f160b20e72d233381530d1f158b52eec37e9d6a55a4f781bb225ed7ecc3"
+    },
+    "crop_dataset_counts.json": {
+      "bytes": 10185,
+      "sha256": "464f10594e83baf806b036be428087774b5bbf101bf1e3d2d6baf69645b30ae9"
+    },
+    "sku_classifier.py": {
+      "bytes": 1506,
+      "sha256": "47e9d3d8515a17d96e933053caeebdfe8d19019d0912ded6f6d84a0be2e43b6f"
+    },
+    "inference_config.json": {
+      "bytes": 650,
+      "sha256": "c57896f2390ce186415652dc85357f859fc1f3785cefdad8a52d6444f2a84bfe"
+    },
+    "README.md": {
+      "bytes": 2069,
+      "sha256": "2172a8bcb7cb573b3ce46d98838b5ce408e5b0e0786847cf740541858203deb3"
+    },
+    "false_positive_diagnosis.json": {
+      "bytes": 24990,
+      "sha256": "d7f003d52be61f03662d6390fac6e79e33b7579a6b0a1ac01a7eec99daa83514"
+    },
+    "classifier_training_history.json": {
+      "bytes": 110361,
+      "sha256": "4412da0bea0c5d4caa47f816f2273196a9d80eedf5d2284360476f63de7e6da3"
+    },
+    "release_verification_recall.json": {
+      "bytes": 17044,
+      "sha256": "5dff6fd3344ca9df2e46cc6623999eb59f506694186892674d126f45f59c8316"
+    },
+    "head104_sku_classifier_20261122_best.pth": {
+      "bytes": 16851429,
+      "sha256": "51e2447eb20ad12fa55e03d275cdfb686a7d46a015c1cf4f347cfce4d9cd1220"
+    },
+    "yolo26m_head_104sku_20261122_focus_candidate.pt": {
+      "bytes": 44436777,
+      "sha256": "79fa386f85a20635d90c97e957b63cab05e4f02cdb42937d962678dad3d62980"
+    },
+    "classes104.json": {
+      "bytes": 2655,
+      "sha256": "0e04fd600f4ce62a7e262a56394dac235d3310b4df58090236a17d33d0f94623"
+    },
+    "MANIFEST.json": {
+      "bytes": 1964,
+      "sha256": "c5940ab6e31c7f50a4003290f9bc71ed48c622efdae1c4ae44a20c6c10f23192"
+    },
+    "inference_config_recall_priority.json": {
+      "bytes": 630,
+      "sha256": "1c291686d609219eb56ffe7e9ce9de5f7a0e3db5cdf310725f62b29c766caed3"
+    }
+  },
+  "upload_verified": true,
+  "full_image_inference_verified_on100_original129": true,
+  "SKU_classes": 104,
+  "production_activated": false,
+  "old_weights_and_services_unchanged": true
+}

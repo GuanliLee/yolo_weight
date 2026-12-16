@@ -1,0 +1,88 @@
+{
+  "unique_images": 2003,
+  "split_counts": {
+    "train": 1798,
+    "val": 135,
+    "fresh_test": 70
+  },
+  "new_split_counts": {
+    "fresh_test": 70,
+    "val": 29,
+    "train": 187
+  },
+  "new_positives": 174,
+  "new_empty": 112,
+  "train_empty_images": 130,
+  "training_entries_per_epoch": 3575,
+  "empty_entries_per_epoch": 894,
+  "source_group_leaks": 0,
+  "annotation_method": "Direct model-assisted labels plus state and visual QA; no new optical-flow propagation",
+  "fresh_test_used_for_training_or_selection": false,
+  "fresh_test_source_rule": "Sources absent from known 20261027 and round3 manifests and all V2 candidates; cannot establish absence from undocumented older pretraining",
+  "per_focus_class": [
+    {
+      "class_id": 2,
+      "name": "Tropicana",
+      "train": 128,
+      "new_train": 21,
+      "val": 16,
+      "fresh_test": 7
+    },
+    {
+      "class_id": 10,
+      "name": "Daily C Orange Juice",
+      "train": 202,
+      "new_train": 20,
+      "val": 8,
+      "fresh_test": 6
+    },
+    {
+      "class_id": 39,
+      "name": "PandaTowel",
+      "train": 45,
+      "new_train": 5,
+      "val": 4,
+      "fresh_test": 0
+    },
+    {
+      "class_id": 40,
+      "name": "KeyCleanTool",
+      "train": 162,
+      "new_train": 22,
+      "val": 12,
+      "fresh_test": 6
+    },
+    {
+      "class_id": 41,
+      "name": "ClipLight",
+      "train": 269,
+      "new_train": 21,
+      "val": 12,
+      "fresh_test": 6
+    },
+    {
+      "class_id": 44,
+      "name": "LuckyTowel",
+      "train": 65,
+      "new_train": 7,
+      "val": 3,
+      "fresh_test": 2
+    },
+    {
+      "class_id": 48,
+      "name": "Lays Original",
+      "train": 121,
+      "new_train": 10,
+      "val": 4,
+      "fresh_test": 7
+    },
+    {
+      "class_id": 49,
+      "name": "Lays Cucumber",
+      "train": 112,
+      "new_train": 10,
+      "val": 12,
+      "fresh_test": 8
+    }
+  ]
+}

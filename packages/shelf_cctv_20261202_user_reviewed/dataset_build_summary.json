@@ -1,0 +1,217 @@
+{
+  "user_confirmed_scenes": 7,
+  "user_confirmed_positions": 336,
+  "corrected_position_identities": 27,
+  "splits": {
+    "train": 50,
+    "val": 10,
+    "test": 10
+  },
+  "train_views": 200,
+  "train_instance_labels": 4800,
+  "scene_split": {
+    "scene_20261202_140341_127606": "train",
+    "scene_20261202_140723_180831": "train",
+    "scene_20261202_141037_365034": "train",
+    "scene_20261202_141453_852180": "train",
+    "scene_20261202_141722_197992": "train",
+    "scene_20261202_141929_697040": "val",
+    "scene_20261202_142151_197201": "test"
+  },
+  "train_new_classes": 48,
+  "source_frames_overlap_between_splits": false,
+  "all_other_merchandise_masked_in_training": true,
+  "validation_is_partial_front_object_reference": true,
+  "issues": [],
+  "corrections": [
+    {
+      "scene": "scene_20261202_140341_127606",
+      "slot": "r1_c11",
+      "old": 41,
+      "new": 40,
+      "SKU": "KeyCleanTool"
+    },
+    {
+      "scene": "scene_20261202_140341_127606",
+      "slot": "r1_c14",
+      "old": 43,
+      "new": 101,
+      "SKU": "Dettol_Soap"
+    },
+    {
+      "scene": "scene_20261202_140341_127606",
+      "slot": "r2_c11",
+      "old": 40,
+      "new": 41,
+      "SKU": "ClipLight"
+    },
+    {
+      "scene": "scene_20261202_140723_180831",
+      "slot": "r1_c11",
+      "old": 41,
+      "new": 40,
+      "SKU": "KeyCleanTool"
+    },
+    {
+      "scene": "scene_20261202_140723_180831",
+      "slot": "r1_c14",
+      "old": 43,
+      "new": 101,
+      "SKU": "Dettol_Soap"
+    },
+    {
+      "scene": "scene_20261202_140723_180831",
+      "slot": "r2_c09",
+      "old": 40,
+      "new": 41,
+      "SKU": "ClipLight"
+    },
+    {
+      "scene": "scene_20261202_141037_365034",
+      "slot": "r1_c11",
+      "old": 41,
+      "new": 40,
+      "SKU": "KeyCleanTool"
+    },
+    {
+      "scene": "scene_20261202_141037_365034",
+      "slot": "r1_c14",
+      "old": 43,
+      "new": 101,
+      "SKU": "Dettol_Soap"
+    },
+    {
+      "scene": "scene_20261202_141037_365034",
+      "slot": "r1_c16",
+      "old": 35,
+      "new": 39,
+      "SKU": "PandaTowel"
+    },
+    {
+      "scene": "scene_20261202_141037_365034",
+      "slot": "r2_c09",
+      "old": 40,
+      "new": 41,
+      "SKU": "ClipLight"
+    },
+    {
+      "scene": "scene_20261202_141037_365034",
+      "slot": "r2_c11",
+      "old": 99,
+      "new": 43,
+      "SKU": "RoseSachet"
+    },
+    {
+      "scene": "scene_20261202_141037_365034",
+      "slot": "r2_c14",
+      "old": null,
+      "new": 44,
+      "SKU": "LuckyTowel"
+    },
+    {
+      "scene": "scene_20261202_141037_365034",
+      "slot": "r2_c16",
+      "old": 41,
+      "new": 35,
+      "SKU": "WeatherClock"
+    },
+    {
+      "scene": "scene_20261202_141453_852180",
+      "slot": "r1_c11",
+      "old": null,
+      "new": 40,
+      "SKU": "KeyCleanTool"
+    },
+    {
+      "scene": "scene_20261202_141453_852180",
+      "slot": "r2_c09",
+      "old": null,
+      "new": 41,
+      "SKU": "ClipLight"
+    },
+    {
+      "scene": "scene_20261202_141453_852180",
+      "slot": "r2_c15",
+      "old": 46,
+      "new": 47,
+      "SKU": "FoldCup"
+    },
+    {
+      "scene": "scene_20261202_141453_852180",
+      "slot": "r2_c16",
+      "old": 47,
+      "new": 35,
+      "SKU": "WeatherClock"
+    },
+    {
+      "scene": "scene_20261202_141722_197992",
+      "slot": "r1_c14",
+      "old": 43,
+      "new": 101,
+      "SKU": "Dettol_Soap"
+    },
+    {
+      "scene": "scene_20261202_141722_197992",
+      "slot": "r2_c06",
+      "old": null,
+      "new": 72,
+      "SKU": "Dr_Pepper_Zero_Sugar"
+    },
+    {
+      "scene": "scene_20261202_141722_197992",
+      "slot": "r2_c11",
+      "old": 99,
+      "new": 43,
+      "SKU": "RoseSachet"
+    },
+    {
+      "scene": "scene_20261202_141722_197992",
+      "slot": "r2_c16",
+      "old": 41,
+      "new": 99,
+      "SKU": "Lux_Soap"
+    },
+    {
+      "scene": "scene_20261202_141722_197992",
+      "slot": "r3_c16",
+      "old": null,
+      "new": 41,
+      "SKU": "ClipLight"
+    },
+    {
+      "scene": "scene_20261202_141929_697040",
+      "slot": "r2_c14",
+      "old": 40,
+      "new": 41,
+      "SKU": "ClipLight"
+    },
+    {
+      "scene": "scene_20261202_141929_697040",
+      "slot": "r2_c16",
+      "old": 41,
+      "new": 40,
+      "SKU": "KeyCleanTool"
+    },
+    {
+      "scene": "scene_20261202_142151_197201",
+      "slot": "r1_c14",
+      "old": 100,
+      "new": 99,
+      "SKU": "Lux_Soap"
+    },
+    {
+      "scene": "scene_20261202_142151_197201",
+      "slot": "r2_c14",
+      "old": 40,
+      "new": 41,
+      "SKU": "ClipLight"
+    },
+    {
+      "scene": "scene_20261202_142151_197201",
+      "slot": "r2_c16",
+      "old": 41,
+      "new": 40,
+      "SKU": "KeyCleanTool"
+    }
+  ]
+}

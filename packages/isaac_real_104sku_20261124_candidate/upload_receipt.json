@@ -1,0 +1,11 @@
+{
+  "host": "INTERNAL_HOST",
+  "weight": "/srv/projects/shared/yolo_weight/yolo26m_isaac_real_104sku_20261124_best.pt",
+  "folder": "/srv/projects/shared/yolo_weight/isaac_real_104sku_20261124_candidate",
+  "sha256": "f379ec4e256798a53258bec47f5dd0a97065a989d442b052ebda03cc576921dd",
+  "classes": 104,
+  "new_real_classes": 24,
+  "verified": true,
+  "original_generic_and_sim_weights_unchanged": true,
+  "production_activated": false
+}
